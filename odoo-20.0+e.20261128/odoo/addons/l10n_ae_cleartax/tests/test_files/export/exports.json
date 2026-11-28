@@ -1,0 +1,268 @@
+{
+    "customizationID": "urn:peppol:pint:billing-1@ae-1",
+    "profileID": "urn:peppol:bis:billing",
+    "profileExecutionID": "00000001",
+    "id": "INV/2025/00001",
+    "uuid": "___ignore___",
+    "issueDate": "2025-03-05",
+    "invoiceTypeCode": {
+        "value": "380"
+    },
+    "documentCurrencyCode": "USD",
+    "accountingSupplierParty": {
+        "party": {
+            "endPointID": {
+                "schemeID": "0235",
+                "value": "9900000097"
+            },
+            "postalAddress": {
+                "streetName": "Al Maktoum Road",
+                "cityName": "Dubai",
+                "postalZone": "00000",
+                "countrySubentity": "DXB",
+                "country": {
+                    "identificationCode": {
+                        "countryCode": "AE"
+                    }
+                }
+            },
+            "partyLegalEntity": {
+                "registrationName": "company_1_data",
+                "companyID": {
+                    "value": "112345678900001",
+                    "schemeAgencyID": "TL",
+                    "schemeAgencyName": "Trade License issuing Authority"
+                }
+            },
+            "partyTaxScheme": [
+                {
+                    "companyID": "100099099000003",
+                    "taxScheme": {
+                        "id": {
+                            "value": "VAT"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "accountingCustomerParty": {
+        "party": {
+            "endPointID": {
+                "schemeID": "0235",
+                "value": "9900000099"
+            },
+            "postalAddress": {
+                "streetName": "Sheikh Zayed Road",
+                "cityName": "Dubai",
+                "postalZone": "11111",
+                "countrySubentity": "DXB",
+                "country": {
+                    "identificationCode": {
+                        "countryCode": "AE"
+                    }
+                }
+            },
+            "partyLegalEntity": {
+                "registrationName": "AE Partner",
+                "companyID": {
+                    "value": "112345678900003",
+                    "schemeAgencyID": "TL",
+                    "schemeAgencyName": "Trade License issuing Authority"
+                }
+            },
+            "partyTaxScheme": [
+                {
+                    "companyID": "100501099000003",
+                    "taxScheme": {
+                        "id": {
+                            "value": "VAT"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "taxTotal": [
+        {
+            "taxAmount": {
+                "value": 0.0,
+                "currencyID": "USD"
+            },
+            "taxSubtotal": [
+                {
+                    "taxableAmount": {
+                        "value": 1000.0,
+                        "currencyID": "USD"
+                    },
+                    "taxAmount": {
+                        "value": 0.0,
+                        "currencyID": "USD"
+                    },
+                    "taxCategory": {
+                        "id": "Z",
+                        "taxScheme": {
+                            "id": {
+                                "value": "VAT"
+                            }
+                        },
+                        "percent": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "taxAmount": {
+                "value": 0.0,
+                "currencyID": "AED"
+            }
+        }
+    ],
+    "legalMonetaryTotal": {
+        "lineExtensionAmount": {
+            "value": 1000.0,
+            "currencyID": "USD"
+        },
+        "taxExclusiveAmount": {
+            "value": 1000.0,
+            "currencyID": "USD"
+        },
+        "taxInclusiveAmount": {
+            "value": 1000.0,
+            "currencyID": "USD"
+        },
+        "payableAmount": {
+            "value": 1000.0,
+            "currencyID": "USD"
+        }
+    },
+    "invoiceLine": [
+        {
+            "id": "___ignore___",
+            "invoicedQuantity": {
+                "quantity": 1.0,
+                "unitCode": "C62"
+            },
+            "lineExtensionAmount": {
+                "value": 1000.0,
+                "currencyID": "USD"
+            },
+            "item": {
+                "description": "product_a",
+                "name": "product_a",
+                "classifiedTaxCategory": [
+                    {
+                        "id": "Z",
+                        "taxScheme": {
+                            "id": {
+                                "value": "VAT"
+                            }
+                        },
+                        "percent": 0.0
+                    }
+                ],
+                "commodityClassification": [
+                    {
+                        "commodityCode": {
+                            "value": "G"
+                        }
+                    },
+                    {
+                        "itemClassificationCode": {
+                            "listID": "HS",
+                            "value": "7214"
+                        }
+                    }
+                ]
+            },
+            "price": {
+                "priceAmount": {
+                    "value": 1000.0,
+                    "currencyID": "USD"
+                },
+                "baseQuantity": {
+                    "quantity": 1,
+                    "unitCode": "C62"
+                },
+                "allowanceCharge": {
+                    "chargeIndicator": false,
+                    "amount": {
+                        "value": 0,
+                        "currencyID": "USD"
+                    },
+                    "baseAmount": {
+                        "value": 1000.0,
+                        "currencyID": "USD"
+                    }
+                }
+            },
+            "itemPriceExtension": {
+                "amount": {
+                    "value": 3672.5,
+                    "currencyID": "AED"
+                },
+                "taxTotal": {
+                    "taxAmount": {
+                        "value": 0.0,
+                        "currencyID": "AED"
+                    }
+                }
+            },
+            "taxTotal": {
+                "taxAmount": {
+                    "value": 0.0,
+                    "currencyID": "USD"
+                }
+            }
+        }
+    ],
+    "dueDate": "2025-03-05",
+    "paymentMeans": {
+        "paymentMeansCode": {
+            "value": "1",
+            "name": "Instrument not defined"
+        }
+    },
+    "delivery": {
+        "deliveryLocation": {
+            "address": {
+                "streetName": "Sheikh Zayed Road",
+                "cityName": "Dubai",
+                "postalZone": "11111",
+                "countrySubentity": "DXB",
+                "country": {
+                    "identificationCode": {
+                        "countryCode": "AE"
+                    }
+                }
+            }
+        },
+        "deliveryParty": {
+            "postalAddress": {
+                "streetName": "Sheikh Zayed Road",
+                "cityName": "Dubai",
+                "postalZone": "11111",
+                "countrySubentity": "DXB",
+                "country": {
+                    "identificationCode": {
+                        "countryCode": "AE"
+                    }
+                }
+            }
+        }
+    },
+    "taxCurrencyCode": "AED",
+    "taxExchangeRate": {
+        "sourceCurrencyCode": "USD",
+        "targetCurrencyCode": "AED",
+        "calculationRate": 3.6725,
+        "date": "2025-03-05"
+    },
+    "additionalDocumentReference": [
+        {
+            "id": "aedtotal-incl-vat",
+            "documentTypeCode": "aedtotal-incl-vat",
+            "documentDescription": "3672.50"
+        }
+    ]
+}

@@ -1,0 +1,191 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_social
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:55+0000\n"
+"PO-Revision-Date: 2026-11-04 06:28+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/ai_social/"
+"lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: ai_social
+#: model:ir.actions.server,ai_tool_description:ai_social.ir_actions_server_add_human
+msgid ""
+"\n"
+"            Adds an available human operator to the current conversation\n"
+"            and stops the AI agent from handling new user messages.\n"
+"            Use this tool when the user asks for a human,\n"
+"            or when the conversation must be escalated to a person.\n"
+"            If no operator is available, the AI agent remains in the "
+"conversation.\n"
+"        "
+msgstr ""
+"\n"
+"            ເພີ່ມພະນັກງານທີ່ພ້ອມໃຫ້ບໍລິການເຂົ້າໃນການສົນທະນາປະຈຸບັນ\n"
+"            ແລະ ຢຸດຕົວແທນ AI ຈາກການຈັດການຂໍ້ຄວາມໃໝ່ຂອງຜູ້ໃຊ້.\n"
+"            ໃຊ້ເຄື່ອງມືນີ້ເມື່ອຜູ້ໃຊ້ຮ້ອງຂໍພົບພະນັກງານ,\n"
+"            ຫຼື ເມື່ອການສົນທະນາຕ້ອງສົ່ງຕໍ່ໃຫ້ກັບພະນັກງານຕົວຈິງ.\n"
+"            ຖ້າບໍ່ມີພະນັກງານຫວ່າງ, ຕົວແທນ AI ຈະຍັງຄົງຢູ່ໃນການສົນທະນາຕໍ່ໄປ.\n"
+"        "
+
+#. module: ai_social
+#. odoo-python
+#: code:addons/ai_social/models/ai_agent.py:0
+msgid ""
+"A human operator has been added to the conversation. Let the user know that "
+"a human will take over."
+msgstr ""
+"ພະນັກງານໄດ້ຖືກເພີ່ມເຂົ້າໃນການສົນທະນາແລ້ວ. ແຈ້ງໃຫ້ຜູ້ໃຊ້ຊາບວ່າຈະມີພະນັກງານເຂົ້າມາຮັບຜິດຊອບຕໍ່."
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_ai_agent
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__ai_social_livechat_agent_id
+msgid "AI Agent"
+msgstr "ຕົວແທນ AI"
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr "ການກຳນົດຄ່າໂມເດວ AI (ຄຳສັ່ງເລີ່ມຕົ້ນ) ສຳລັບການຮ່າງຂໍ້ຄວາມ."
+
+#. module: ai_social
+#: model:ir.actions.server,name:ai_social.ir_actions_server_add_human
+msgid "AI: Social Live Chat Add Human Operator"
+msgstr "AI: ສົນທະນາສົດສື່ສັງຄົມ ເພີ່ມພະນັກງານ"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_composer__interface_key
+msgid "Action"
+msgstr "ການດຳເນີນການ"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__ai_social_livechat_channel_ids
+msgid "Ai Social Livechat Channel"
+msgstr "ຊ່ອງທາງສົນທະນາສົດສື່ສັງຄົມ AI"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__im_livechat_channel__ai_social_livechat_enabled_condition__always
+msgid "Always"
+msgstr "ຕະຫຼອດເວລາ"
+
+#. module: ai_social
+#: model_terms:ir.ui.view,arch_db:ai_social.im_livechat_channel_view_form
+msgid "Connect an AI Agent..."
+msgstr "ເຊື່ອມຕໍ່ຕົວແທນ AI..."
+
+#. module: ai_social
+#: model:ir.actions.server,ai_tool_thinking_text:ai_social.ir_actions_server_add_human
+msgid "Contacting an operator"
+msgstr "ກຳລັງຕິດຕໍ່ຫາພະນັກງານ"
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "ຊ່ອງທາງການສົນທະນາ"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_social.field_ai_composer__display_name
+#: model:ir.model.fields,field_description:ai_social.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__ai_social_livechat_enabled_condition
+msgid "Enable ChatBot"
+msgstr "ເປີດໃຊ້ງານ ChatBot"
+
+#. module: ai_social
+#. odoo-python
+#: code:addons/ai_social/models/ai_agent.py:0
+msgid "Error: Cannot use this tool in this conversation"
+msgstr "ຂໍ້ຜິດພາດ: ບໍ່ສາມາດໃຊ້ເຄື່ອງມືນີ້ໃນການສົນທະນານີ້ໄດ້"
+
+#. module: ai_social
+#. odoo-python
+#: code:addons/ai_social/models/ai_agent.py:0
+msgid "Error: Failed to add a human, no human operator online."
+msgstr "ຂໍ້ຜິດພາດ: ເພີ່ມພະນັກງານບໍ່ສຳເລັດ, ບໍ່ມີພະນັກງານອອນລາຍ."
+
+#. module: ai_social
+#: model_terms:ai.prompt.button,prompt:ai_social.ai_prompt_button_social_post_idea
+msgid "Find originals ideas to post on the social medias."
+msgstr "ຊອກຫາແນວຄິດໃໝ່ໆເພື່ອໂພສລົງໃນສື່ສັງຄົມອອນລາຍ."
+
+#. module: ai_social
+#. odoo-javascript
+#: code:addons/ai_social/static/src/social_post_message_field/social_post_message_field.xml:0
+msgid "Generate a Post with AI"
+msgstr "ສ້າງໂພສດ້ວຍ AI"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_social.field_ai_composer__id
+#: model:ir.model.fields,field_description:ai_social.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: ai_social
+#: model_terms:ai.prompt.button,prompt:ai_social.ai_prompt_button_generate_an_image
+msgid ""
+"If a reference image is available, treat it as the strict visual anchor for "
+"the subject only. If no reference image exists,\n"
+"use the textual description and available context to precisely define the "
+"subject's appearance. Your task is to generate a high-fidelity,\n"
+"visually explicit image that reinterprets the same subject within a new, "
+"contextually meaningful scenario."
+msgstr ""
+"ຖ້າມີຮູບພາບອ້າງອີງ, ໃຫ້ຖືວ່າມັນເປັນຫຼັກຍຶດສາຍຕາທີ່ເຄັ່ງຄັດສຳລັບຫົວຂໍ້ນັ້ນເທົ່ານັ້ນ. ຖ້າບໍ່ມີຮູບພາບອ້າງອີງ,\n"
+"ໃຫ້ໃຊ້ຄຳອະທິບາຍຂໍ້ຄວາມ ແລະ ບໍລິບົດທີ່ມີຢູ່ເພື່ອກຳນົດລັກສະນະຂອງຫົວຂໍ້ຢ່າງຊັດເຈນ. ໜ້າທີ່ຂອງທ່ານແມ່ນສ້າງຮູບພາ"
+"ບທີ່ມີຄວາມລະອຽດສູງ,\n"
+"ແລະ ຊັດເຈນທາງສາຍຕາ ເຊິ່ງຕີຄວາມໝາຍຫົວຂໍ້ດຽວກັນນັ້ນຄືນໃໝ່ພາຍໃນສະຖານະການໃໝ່ທີ່ມີຄວາມໝາຍຕາມບໍລິບົດ."
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_im_livechat_channel
+msgid "Livechat Channel"
+msgstr "ຊ່ອງທາງສົນທະນາສົດ"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__im_livechat_channel__ai_social_livechat_enabled_condition__only_if_operator
+msgid "Only when an operator is available"
+msgstr "ສະເພາະຕອນທີ່ມີພະນັກງານພ້ອມໃຫ້ບໍລິການເທົ່ານັ້ນ"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__im_livechat_channel__ai_social_livechat_enabled_condition__only_if_no_operator
+msgid "Only when no operator is available"
+msgstr "ສະເພາະຕອນທີ່ບໍ່ມີພະນັກງານພ້ອມໃຫ້ບໍລິການເທົ່ານັ້ນ"
+
+#. module: ai_social
+#: model:ir.module.module,shortdesc:base.module_ai_social
+msgid "Social AI"
+msgstr "AI ສື່ສັງຄົມ"
+
+#. module: ai_social
+#. odoo-javascript
+#: code:addons/ai_social/static/src/social_post_message_field/social_post_message_field.js:0
+msgid "Social Post Editor"
+msgstr "ເຄື່ອງມືແກ້ໄຂໂພສສື່ສັງຄົມ"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__ai_composer__interface_key__text_field_social
+msgid "Write a social post"
+msgstr "ຂຽນໂພສສື່ສັງຄົມ"
+
+#. module: ai_social
+#: model:ir.module.module,description:base.module_ai_social
+#: model:ir.module.module,summary:base.module_ai_social
+msgid "Write social post using AI."
+msgstr "ຂຽນໂພສສື່ສັງຄົມໂດຍໃຊ້ AI."

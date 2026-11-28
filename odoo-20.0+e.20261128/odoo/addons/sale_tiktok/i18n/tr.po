@@ -1,0 +1,1517 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sale_tiktok
+#
+# Burkay Yıldızhan <seyil@odoo.com>, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 17:47+0000\n"
+"PO-Revision-Date: 2026-11-12 13:39+0000\n"
+"Last-Translator: Burkay Yıldızhan <seyil@odoo.com>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/"
+"sale_tiktok/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: sale_tiktok
+#: model:ir.module.module,description:base.module_sale_tiktok
+msgid ""
+"\n"
+"Import your TikTok Shop orders in Odoo and synchronize deliveries\n"
+"=================================================================\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Import orders from multiple shops\n"
+"* Orders are matched with Odoo products based on their internal reference\n"
+"  (SKU in TikTok Shop)\n"
+"* Support for Fulfillment by Seller (FBS)\n"
+msgstr ""
+"\n"
+"TikTok Shop siparişlerinizi Odoo'ya aktarın ve teslimatları senkronize edin\n"
+"=================================================================\n"
+"\n"
+"Temel Özellikler\n"
+"------------\n"
+"* Birden fazla mağazadan sipariş aktarımı\n"
+"* Siparişler, Odoo ürünleri ile dahili referanslarına göre eşleştirilir\n"
+"  (TikTok Shop'taki SKU)\n"
+"* Satıcı Tarafından Gönderim (FBS) desteği\n"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/wizard/tiktok_shop_create_wizard.py:0
+msgid "(Pending Authorization)"
+msgstr "(Yetkilendirme Bekleniyor)"
+
+#. module: sale_tiktok
+#: model:mail.template,body_html:sale_tiktok.order_sync_failure
+msgid ""
+"<div>\n"
+"                <p>\n"
+"                    The synchronization of the TikTok Shop order with "
+"reference\n"
+"                    <t t-out=\"ctx.get('tiktok_order_ref') or ''\">REF</t>\n"
+"                    encountered an error and was not completed.\n"
+"                </p>\n"
+"                <p>\n"
+"                    Unless the order is canceled in TikTok Shop, no other "
+"synchronization will be attempted.\n"
+"                </p>\n"
+"                <p>\n"
+"                    To schedule a new synchronization attempt, proceed as "
+"follows:\n"
+"                    </p><ol>\n"
+"                        <li>Enter the Developer Tools.</li>\n"
+"                        <li>Open the form of the TikTok Shop on which the "
+"order was placed.</li>\n"
+"                        <li>Navigate to the Order Follow-up tab.</li>\n"
+"                        <li>\n"
+"                            Set a date for <em>Last Order Synchronization "
+"Date</em> that is before the last status update of the order.\n"
+"                        </li>\n"
+"                        <li>Save the changes and click on the <em>SYNC "
+"ORDERS</em> button.</li>\n"
+"                    </ol>\n"
+"                \n"
+"                <p>\n"
+"                    If the problem persists, contact\n"
+"                    <a href=\"https://www.odoo.com/help/\">Odoo support</"
+"a>.\n"
+"                </p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"                <p>\n"
+"                    TikTok Shop siparişinin referans numarasıyla "
+"senkronizasyonu\n"
+"                   <t t-out=\"ctx.get('tiktok_order_ref') or ''\"> REF</t>\n"
+"                    bir hata ile karşılaştı ve tamamlanamadı.\n"
+"               </p>\n"
+"                <p> \n"
+"                    Sipariş TikTok Shop'ta iptal edilmedikçe, başka bir "
+"senkronizasyon denemesi yapılmayacaktır.\n"
+"               </p>\n"
+"                <p> \n"
+"                    Yeni bir senkronizasyon denemesi planlamak için "
+"aşağıdaki adımları izleyin:\n"
+"                   </p><ol> \n"
+"                       <li> Geliştirici Araçları'na girin.</li>\n"
+"                        <li>Siparişin verildiği TikTok Shop formunu açın.</"
+"li>\n"
+"                        <li>\"Sipariş Takibi\" sekmesine gidin.</li>\n"
+"                        <li>\n"
+"                            \" <em>\" (Son Sipariş Senkronizasyon Tarihi)</"
+"em> için, siparişin son durum güncellemesinden önceki bir tarih belirleyin.\n"
+"                       </li>\n"
+"                        <li> Değişiklikleri kaydedin ve \" <em>\" "
+"(Siparişleri Senkronize Et)</em> düğmesine tıklayın.</li>\n"
+"                    </ol>\n"
+"                \n"
+"               <p> \n"
+"                    Sorun devam ederse,\n"
+"                   <a href=\"https://www.odoo.com/help/\"> Odoo destek "
+"ekibiyle</a> iletişime geçin.\n"
+"               </p>\n"
+"            </div> \n"
+"        "
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid ""
+"<strong>Authorization Failed: </strong>\n"
+"                    An unexpected error occurred during authorization. "
+"Please try again."
+msgstr ""
+"<strong>Yetkilendirme Başarısız: </strong>\n"
+"                    Yetkilendirme sırasında beklenmedik bir hata oluştu. "
+"Lütfen tekrar deneyin."
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_create_wizard_view_form
+msgid ""
+"<strong>Where to find your API credentials:</strong><br/>\n"
+"                    1. Go to TikTok Shop Partner Center<br/>\n"
+"                    2. Navigate to Apps &amp; Service → Create New App or "
+"use existing<br/>\n"
+"                    3. Grant the App permissions to access your shop data<br/"
+">\n"
+"                    4. Get your Service ID, App key and App secret<br/>"
+msgstr ""
+"<strong>API kimlik bilgilerinizi nereden bulabilirsiniz:</strong><br/>\n"
+"                    1. TikTok Shop İş Ortağı Merkezi'ne gidin<br/>\n"
+"                    2. Uygulamalar &amp; Hizmeti → Yeni Uygulama Oluştur "
+"seçeneğine gidin veya mevcut bir uygulamayı kullanın<br/>\n"
+"                    3. Uygulamaya mağaza verilerinize erişim izni verin<br/>"
+"\n"
+"                    4. Hizmet Kimliğinizi, Uygulama anahtarınızı ve Uygulama "
+"gizli anahtarınızı alın<br/>"
+
+#. module: sale_tiktok
+#: model:mail.template,body_html:sale_tiktok.inventory_sync_failure
+msgid ""
+"<style>\n"
+"                .tiktok_table {\n"
+"                    width: 100%;\n"
+"                    max-width: 900px;\n"
+"                    border-collapse: collapse;\n"
+"                }\n"
+"\n"
+"                .tiktok_table th,\n"
+"                .tiktok_table td {\n"
+"                    border: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .tiktok_table th {\n"
+"                    white-space: nowrap;\n"
+"                }\n"
+"\n"
+"                .tiktok_table thead th {\n"
+"                    padding: 0.5em 0.5em;\n"
+"                    text-align: center;\n"
+"                    border-bottom: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .tiktok_table tbody th,\n"
+"                .tiktok_table tbody td {\n"
+"                    padding: 0.5em 0.5em 1em;\n"
+"                    vertical-align: top;\n"
+"                }\n"
+"            </style>\n"
+"            <body><div>\n"
+"                <p>\n"
+"                    The synchronization of the inventory for TikTok Shop\n"
+"                    <b><t t-out=\"ctx.get('tiktok_shop') or ''\">REF</t></"
+"b>\n"
+"                    encountered some errors and was not completed.\n"
+"                </p>\n"
+"                <p>Here are the errors sent by TikTok Shop:</p>\n"
+"                <table class=\"tiktok_table\">\n"
+"                    <thead>\n"
+"                        <tr>\n"
+"                            <th>Product Internal Reference(s)</th>\n"
+"                            <th>Message</th>\n"
+"                        </tr>\n"
+"                    </thead>\n"
+"                    <tbody>\n"
+"                        <tr t-foreach=\"ctx.get('error_messages')\" t-"
+"as=\"error\">\n"
+"                            <th>\n"
+"                                <t t-out=\"', '.join(error['default_codes'])"
+"\"></t>\n"
+"                            </th>\n"
+"                            <td>\n"
+"                                <t t-if=\"error['message']\" t-"
+"out=\"error['message']\"></t>\n"
+"                                <t t-else=\"\">\n"
+"                                    An unknown error occurred during the "
+"synchronisation with TikTok Shop.\n"
+"                                    Unfortunately you need to manually check "
+"if the available quantity for the product is correct or not.\n"
+"                                    If the problem persists, contact\n"
+"                                    <a href=\"https://www.odoo.com/help/"
+"\">Odoo support</a>.\n"
+"                                </t>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                    </tbody>\n"
+"                </table>\n"
+"            </div>\n"
+"        </body>"
+msgstr ""
+"<style>\n"
+"                .tiktok_table {\n"
+"                    width: 100%;\n"
+"                    max-width: 900px;\n"
+"                    border-collapse: collapse;\n"
+"                }\n"
+"\n"
+"                .tiktok_table th,\n"
+"                .tiktok_table td {\n"
+"                    border: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .tiktok_table th {\n"
+"                    white-space: nowrap;\n"
+"                }\n"
+"\n"
+"                .tiktok_table thead th {\n"
+"                    padding: 0.5em 0.5em;\n"
+"                    text-align: center;\n"
+"                    border-bottom: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .tiktok_table tbody th,\n"
+"                .tiktok_table tbody td {\n"
+"                    padding: 0.5em 0.5em 1em;\n"
+"                    vertical-align: top;\n"
+"                }\n"
+"            </style>\n"
+"            <body><div>\n"
+"                <p>\n"
+"                    TikTok Mağazası için stok senkronizasyonu\n"
+"                    <b><t t-out=\"ctx.get('tiktok_shop') or ''\">REF</t></b>"
+"\n"
+"                    bazı hatalarla karşılaştı ve tamamlanamadı.\n"
+"                </p>\n"
+"                <p>TikTok Mağazası tarafından gönderilen hatalar şunlardır:</"
+"p>\n"
+"                <table class=\"tiktok_table\">\n"
+"                    <thead>\n"
+"                        <tr>\n"
+"                            <th>Ürün Dahili Referans(lar)ı</th>\n"
+"                            <th>Mesaj</th>\n"
+"                        </tr>\n"
+"                    </thead>\n"
+"                    <tbody>\n"
+"                        <tr t-foreach=\"ctx.get('error_messages')\" t-"
+"as=\"error\">\n"
+"                            <th>\n"
+"                                <t t-out=\"', '.join(error['default_codes'])"
+"\"></t>\n"
+"                            </th>\n"
+"                            <td>\n"
+"                                <t t-if=\"error['message']\" t-"
+"out=\"error['message']\"></t>\n"
+"                                <t t-else=\"\">\n"
+"                                    TikTok Mağazası ile senkronizasyon "
+"sırasında bilinmeyen bir hata oluştu.\n"
+"                                    Maalesef, ürün için mevcut miktarın "
+"doğru olup olmadığını manuel olarak kontrol etmeniz gerekiyor.\n"
+"                                    Sorun devam ederse, \n"
+"                                    <a href=\"https://www.odoo.com/help/\">"
+"Odoo desteği</a> ile iletişime geçin.\n"
+"                                </t>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                    </tbody>\n"
+"                </table>\n"
+"            </div>\n"
+"        </body>"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__access_token
+msgid "Access Token"
+msgstr "Erişim Anahtarı"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__access_token_expire_datetime
+msgid "Access Token Expiration"
+msgstr "Erişim Belirteci Son Kullanma Tarihi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__active
+msgid "Active"
+msgstr "Etkin"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "An unexpected error occurred during authorization."
+msgstr "Yetkilendirme sırasında beklenmedik bir hata oluştu."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__tiktok_cipher
+msgid "An unique identifier as an input parameter in shop related APIs."
+msgstr ""
+"Mağaza ile ilgili API'lerde bir giriş parametresi olarak benzersiz bir "
+"tanımlayıcı."
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_create_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "App Credentials"
+msgstr "Uygulama Kimlik Bilgileri"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__app_key
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__app_key
+msgid "App key"
+msgstr "Uygulama anahtarı"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__app_secret
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__app_secret
+msgid "App secret"
+msgstr "Uygulama gizli anahtarı"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_search
+msgid "Archived"
+msgstr "Arşivlendi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields.selection,name:sale_tiktok.selection__sale_order__tiktok_delivery_status__confirmed
+msgid "Awaiting Collection on TikTok Shop"
+msgstr "TikTok Shop'ta Toplanmayı Bekliyor"
+
+#. module: sale_tiktok
+#: model:ir.model.fields.selection,name:sale_tiktok.selection__sale_order__tiktok_delivery_status__draft
+msgid "Awaiting Shipment on TikTok Shop"
+msgstr "TikTok Shop'ta Gönderilmeyi Bekliyor"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_picking_ship_wizard_form
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_create_wizard_view_form
+msgid "Cancel"
+msgstr "İptal"
+
+#. module: sale_tiktok
+#: model:ir.model.fields.selection,name:sale_tiktok.selection__sale_order__tiktok_delivery_status__canceled
+msgid "Canceled on TikTok Shop"
+msgstr "TikTok Shop'ta İptal Edildi"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_picking_ship_wizard_form
+msgid "Collection Period"
+msgstr "Toplama Dönemi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__company_id
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__company_id
+msgid "Company"
+msgstr "Firma"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_list
+msgid "Connect New Shop"
+msgstr "Yeni Mağaza Bağla"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_create_wizard_view_form
+msgid "Connect Shop & Authorize"
+msgstr "Mağazayı Bağla ve Yetkilendir"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_res_partner
+msgid "Contact"
+msgstr "Kontak"
+
+#. module: sale_tiktok
+#: model:ir.actions.act_window,name:sale_tiktok.action_tiktok_shop_create_wizard
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_create_wizard_view_form
+msgid "Create TikTok Shop"
+msgstr "TikTok Mağazası Oluştur"
+
+#. module: sale_tiktok
+#: model:ir.model,website_form_label:sale_tiktok.model_res_partner
+msgid "Create a Customer"
+msgstr "Müşteri Oluşturun"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__create_uid
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__create_uid
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__create_uid
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__create_uid
+msgid "Created by"
+msgstr "Tarafından oluşturuldu"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__create_date
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__create_date
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__create_date
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__create_date
+msgid "Created on"
+msgstr "Oluşturuldu"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Credentials"
+msgstr "Kimlik bilgileri"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__team_id
+msgid "Default Sales Team"
+msgstr "Varsayılan Satış Ekibi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__user_id
+msgid "Default Salesperson"
+msgstr "Varsayılan Satış Personeli"
+
+#. module: sale_tiktok
+#: model:ir.model.fields.selection,name:sale_tiktok.selection__sale_order__tiktok_delivery_status__done
+msgid "Delivered on TikTok Shop"
+msgstr "TikTok Shop'ta Teslim Edildi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_product_product__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__display_name
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.stock_picking_form
+msgid "Download TikTok Label"
+msgstr "TikTok Etiketini İndir"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__synchronize_inventory
+msgid "Enable Inventory Synchronization"
+msgstr "Stok Senkronizasyonunu Etkinleştir"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_item__sync_to_tiktok
+msgid ""
+"Enable this to allow pushing the product inventory quantities from Odoo to "
+"TikTok."
+msgstr ""
+"Ürün stok miktarlarının Odoo'dan TikTok'a gönderilmesini sağlamak için bunu "
+"etkinleştirin."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__synchronize_inventory
+msgid ""
+"Enable this to keep this shop's product quantities synchronized with TikTok "
+"Shop."
+msgstr ""
+"Bu mağazanın ürün miktarlarını TikTok Shop ile senkronize tutmak için bunu "
+"etkinleştirin."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__fbs_warehouse_id
+msgid "FBS Warehouse"
+msgstr "FBS Deposu"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid ""
+"Failed to download the shipping label. Use the provided link:\n"
+"%(link)s"
+msgstr ""
+"Gönderim etiketi indirilemedi. Sağlanan bağlantıyı kullanın:\n"
+"%(link)s"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "Failed to fetch label. Please wait and try again later. %s"
+msgstr ""
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "Failed to fetch the detail of TikTok order %(ref)s: %(error)s"
+msgstr "TikTok siparişi ayrıntıları getirilemedi %(ref)s: %(error)s"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "Failed to ship order: %s"
+msgstr "Sipariş gönderilemedi: %s"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_product_product__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_stock_picking__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__id
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.sale_order_form
+msgid ""
+"If the sale is locked, you can not modify it anymore. However, you will "
+"still be able to invoice or deliver."
+msgstr ""
+"Satış kesinleştikten sonra, üzerinde değişiklik yapamazsınız. Buna karşın "
+"faturalandırma ve teslim yapabilirsiniz."
+
+#. module: sale_tiktok
+#: model:ir.module.module,summary:base.module_sale_tiktok
+msgid "Import TikTok Shop orders and sync deliveries"
+msgstr ""
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/utils.py:0
+msgid ""
+"In TikTok Shop '%(shop_name)s', an error %(error_code)s occurred during the "
+"TikTok API operation '%(operation)s' with request ID '%(request_id)s':\n"
+"%(error_message)s"
+msgstr ""
+"TikTok Shop '%(shop_name)s' uygulamasında, istek kimliği '%(request_id)s' "
+"olan TikTok API işlemi '%(operation)s' sırasında ' %(error_code)s ' hatası "
+"oluştu:\n"
+"%(error_message)s"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/utils.py:0
+msgid "Invalid JSON response received from TikTok."
+msgstr ""
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "Invalid OAuth state."
+msgstr "Geçersiz OAuth durumu"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "Invalid TikTok document URL"
+msgstr "Geçersiz TikTok belge URL'si"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "Invalid authorization signature"
+msgstr "Geçersiz yetkilendirme imzası"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Inventory Synchronization"
+msgstr "Stok Eşitleme"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__tiktok_item_count
+msgid "Item Count"
+msgstr "Öğe Sayısı"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__tiktok_item_extern_id
+msgid "Item ID"
+msgstr "Öğe Kimliği"
+
+#. module: sale_tiktok
+#: model:ir.model.constraint,message:sale_tiktok.constraint_tiktok_item_unique_tiktok_item_and_sku_external_ids
+msgid "Item and SKU external IDs must be unique for a given shop."
+msgstr ""
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__tiktok_item_ids
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Items"
+msgstr "Öğeler"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__last_product_catalog_sync_date
+msgid "Last Catalog Synchronization"
+msgstr "Son Katalog Senkronizasyonu"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__last_orders_sync_date
+msgid "Last Order Synchronization"
+msgstr "Son Sipariş Senkronizasyonu"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__last_inventory_sync_date
+msgid "Last Sync Date"
+msgstr "Son Senkronizasyon Tarihi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__write_uid
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__write_uid
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__write_uid
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Son Güncelleyen"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__write_date
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__write_date
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__write_date
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__write_date
+msgid "Last Updated on"
+msgstr "Son Güncelleme"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.sale_order_form
+msgid "Lock"
+msgstr "Kilitle"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "Malformed OAuth state."
+msgstr "Hatalı OAuth durumu."
+
+#. module: sale_tiktok
+#: model:ir.model.fields.selection,name:sale_tiktok.selection__sale_order__tiktok_delivery_status__manual
+msgid "Manual handling required"
+msgstr "Manuel işlem gerekli"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "Missing OAuth state."
+msgstr "OAuth durumu eksik."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__name
+msgid "Name"
+msgstr "Adı"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "No TikTok shop found for this order."
+msgstr ""
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/utils.py:0
+msgid "No authorization code or refresh token found for shop %(shop_name)s."
+msgstr ""
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__order_count
+msgid "Order Count"
+msgstr "Sipariş Sayımı"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Order Synchronization"
+msgstr "Sipariş Senkronizasyonu"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__order_ids
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Orders"
+msgstr "Siparişler"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "Original price: %(price)s"
+msgstr "Orijinal fiyat: %(price)s"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__picking_id
+msgid "Picking"
+msgstr "Toplama"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__pickup_end
+msgid "Pickup End Time"
+msgstr "Teslim Alma Bitiş Saati"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/wizard/tiktok_picking_ship_wizard.py:0
+msgid "Pickup End Time must be after Pickup Start Time."
+msgstr ""
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_picking_ship_wizard__pickup_start
+msgid "Pickup Start Time"
+msgstr "Teslim Alma Başlangıç Saati"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/wizard/tiktok_picking_ship_wizard.py:0
+msgid "Please provide both Pickup Start and Pickup End times."
+msgstr ""
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__product_id
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_item_search
+msgid "Product"
+msgstr "Ürün"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__product_tmpl_id
+msgid "Product Template"
+msgstr "Ürün Şablonu"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_product_product
+msgid "Product Variant"
+msgstr "Ürün Varyantı"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/wizard/tiktok_picking_ship_wizard.py:0
+msgid "Rate limit reached. Please try again later."
+msgstr "İstek limiti aşıldı. Lütfen daha sonra tekrar deneyin."
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Re-authorize Shop"
+msgstr "Mağazayı yeniden yetkilendir"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__refresh_token
+msgid "Refresh Token"
+msgstr "Token Yenile"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__refresh_token_expire_datetime
+msgid "Refresh Token Expiration"
+msgstr "Yenileme Belirteci (Token) Geçerlilik Süresi"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/utils.py:0
+msgid "Request exception during TikTok Shop API operation"
+msgstr "TikTok Shop API işlemi sırasında istek istisnası oluştu"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__tiktok_sku_extern_id
+msgid "SKU ID"
+msgstr "SKU Kimliği"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "Sale Orders"
+msgstr "Satış Siparişleri"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_sale_order
+msgid "Sales Order"
+msgstr "Satış Siparişi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__tiktok_seller_sku
+msgid "Seller SKU"
+msgstr "Satıcı SKU"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__service_extern_id
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop_create_wizard__service_extern_id
+msgid "Service ID"
+msgstr "Hizmet Kimliği"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_picking_ship_wizard_form
+msgid "Ship Order"
+msgstr "Siparişi Gönder"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/wizard/tiktok_picking_ship_wizard.py:0
+msgid "Ship Orders Result"
+msgstr "Sipariş Gönderme Sonucu"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_picking_ship_wizard_form
+msgid "Ship TikTok Orders"
+msgstr "TikTok Siparişlerini Gönder"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.stock_picking_form
+msgid "Ship on TikTok"
+msgstr "TikTok Üzerinden Gönder"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "Shipping: %(carrier)s"
+msgstr "Gönderim: %(carrier)s"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__shop_id
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_search
+msgid "Shop"
+msgstr "Mağaza"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__tiktok_shop_ref
+msgid "Shop ID"
+msgstr "Mağaza Kimliği"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Shop Information"
+msgstr "Mağaza Bilgileri"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Shop Name"
+msgstr "Mağaza Adı"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__country_id
+msgid "Shop Region"
+msgstr "Mağaza Bölgesi"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Shop Settings"
+msgstr "Mağaza Ayarları"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Shop Tokens"
+msgstr "Mağaza Belirteçleri (Token)"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "Shop not found."
+msgstr "Mağaza bulunamadı."
+
+#. module: sale_tiktok
+#: model:ir.ui.menu,name:sale_tiktok.shops_menu
+msgid "Shops"
+msgstr "Mağazalar"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_sale_order__tiktok_delivery_status
+#: model:ir.model.fields,help:sale_tiktok.field_stock_picking__tiktok_delivery_status
+msgid ""
+"Status of the delivery order on TikTok Shop:\n"
+"- Awaiting Shipment: The order is ready for shipment, but nothing is shipped "
+"yet.\n"
+"- Awaiting Collection: The shipment is arranged and awaits carrier pickup.\n"
+"- Delivered: The package has been collected by the carrier and is shipped.\n"
+"- Canceled: The package has been cancelled.\n"
+"- Manual handling required: Shipment must be rearranged and checked again in "
+"TikTok Shop."
+msgstr ""
+"TikTok Shop'taki teslimat siparişinin durumu:\n"
+"- Sevkiyat Bekleniyor: Sipariş sevkiyata hazır, ancak henüz hiçbir şey "
+"gönderilmedi.\n"
+"- Teslim Alınması Bekleniyor: Sevkiyat ayarlandı ve kargo şirketi tarafından "
+"alınmasını bekliyor.\n"
+"- Teslim Edildi: Paket kargo şirketi tarafından alındı ve gönderildi.\n"
+"- İptal Edildi: Paket iptal edildi.\n"
+"- Manuel işlem gerekiyor: Sevkiyatın TikTok Shop'ta yeniden ayarlanması ve "
+"tekrar kontrol edilmesi gerekiyor."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/wizard/tiktok_picking_ship_wizard.py:0
+msgid "Successfully shipped orders."
+msgstr "Siparişler başarıyla gönderildi."
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Sync Catalog"
+msgstr "Katalogu Eşitle"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Sync Inventory"
+msgstr "Stoğu Senkronize Et"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_item__sync_to_tiktok
+msgid "Sync Inventory to TikTok"
+msgstr "Stoğu TikTok ile Senkronize Et"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Sync Orders"
+msgstr "Siparişleri Senkronize Et"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "Synchronization Information"
+msgstr "Senkronizasyon Bilgileri"
+
+#. module: sale_tiktok
+#: model:mail.template,subject:sale_tiktok.inventory_sync_failure
+msgid "Synchronization of TikTok Shop inventory has failed"
+msgstr "TikTok Shop stok senkronizasyonu başarısız oldu"
+
+#. module: sale_tiktok
+#: model:mail.template,subject:sale_tiktok.order_sync_failure
+msgid ""
+"Synchronization of TikTok Shop order {{ ctx.get('tiktok_order_ref') }} has "
+"failed"
+msgstr ""
+"TikTok Shop siparişi {{ ctx.get('tiktok_order_ref') }} senkronizasyonu "
+"başarısız oldu"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_sale_order__tiktok_order_ref
+#: model:ir.model.fields,help:sale_tiktok.field_stock_picking__tiktok_order_ref
+msgid "The TikTok Shop-defined order reference."
+msgstr "TikTok Shop tarafından tanımlanan sipariş referansı."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_sale_order__tiktok_packing_ref
+#: model:ir.model.fields,help:sale_tiktok.field_stock_picking__tiktok_packing_ref
+msgid "The TikTok Shop-defined packing reference."
+msgstr "TikTok Shop tarafından tanımlanan paketleme referansı."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_sale_order__tiktok_shop_id
+msgid "The TikTok shop from which the order was placed."
+msgstr "Siparişin verildiği TikTok mağazası."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__access_token
+msgid ""
+"The access token for the TikTok Shop API. This token expires in 7 days and "
+"needs to be refreshed with the refresh token. You don't have to manage this "
+"field manually."
+msgstr ""
+"TikTok Shop API'si için erişim jetonu. Bu jetonun geçerlilik süresi 7 gündür "
+"ve yenileme jetonu ile yenilenmesi gerekir. Bu alanı manuel olarak "
+"yönetmenize gerek yoktur."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_stock_picking__tiktok_label_attachment_id
+msgid "The attachment related to the TikTok shipping label."
+msgstr "TikTok gönderim etiketi ile ilgili ek."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "The collection of this order was already scheduled."
+msgstr "Bu siparişin toplaması zaten planlanmıştı."
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_picking_ship_wizard_form
+msgid ""
+"The collection period is optional. Leave empty to follow courier pickup "
+"schedule."
+msgstr ""
+"Toplama süresi isteğe bağlıdır. Kurye teslim alma programını takip etmek "
+"için boş bırakın."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__access_token_expire_datetime
+msgid ""
+"The date when the access token expires. Odoo will automatically refresh the "
+"token before it expires."
+msgstr ""
+"Erişim belirtecinin süresinin dolacağı tarih. Odoo, belirteç süresi dolmadan "
+"önce otomatik olarak yenileyecektir."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__refresh_token_expire_datetime
+msgid ""
+"The date when the refresh token expires. Odoo will automatically refresh the "
+"token before it expires."
+msgstr ""
+"Yenileme belirtecinin süresinin dolacağı tarih. Odoo, belirteç süresi "
+"dolmadan önce otomatik olarak yenileyecektir."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__team_id
+msgid "The default Sales Team assigned to TikTok Shop orders for reporting"
+msgstr ""
+"Raporlama için TikTok Mağaza siparişlerine atanan varsayılan Satış Ekibi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__user_id
+msgid "The default salesperson assigned to TikTok Shop orders"
+msgstr "TikTok Mağaza siparişlerine atanan varsayılan satış temsilcisi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__last_orders_sync_date
+msgid ""
+"The last time orders were synchronized with TikTok Shop. Orders whose status "
+"has not changed since this date are not created nor updated in Odoo."
+msgstr ""
+"Siparişlerin TikTok Shop ile en son senkronize edildiği tarih. Bu tarihten "
+"bu yana durumu değişmemiş siparişler, Odoo'da oluşturulmaz veya güncellenmez."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__last_product_catalog_sync_date
+msgid "The last time the TikTok Shop catalog was synchronized with Odoo."
+msgstr "TikTok Mağaza kataloğunun Odoo ile en son senkronize edildiği zaman."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__refresh_token
+msgid ""
+"The refresh token for the TikTok Shop API. This token expires in 30 days and "
+"needs to be refreshed with the access token. You don't have to manage this "
+"field manually."
+msgstr ""
+"TikTok Shop API'si için yenileme jetonu. Bu jetonun geçerlilik süresi 30 "
+"gündür ve erişim jetonu ile yenilenmesi gerekir. Bu alanı manuel olarak "
+"yönetmenize gerek yoktur."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_item__tiktok_seller_sku
+msgid ""
+"The seller SKU in TikTok. A Seller SKU in TikTok is equivalent to the "
+"product default code in Odoo."
+msgstr ""
+"TikTok'taki satıcı SKU'su. TikTok'taki bir satıcı SKU'su, Odoo'daki ürün "
+"varsayılan koduna eşdeğerdir."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__service_extern_id
+msgid ""
+"The service ID for the TikTok Shop API. This ID is used to identify the shop "
+"in the TikTok Shop API. You can find this in your TikTok Partner Center "
+"after creating an application."
+msgstr ""
+"TikTok Mağaza API'si için hizmet kimliği. Bu kimlik, mağazayı TikTok Mağaza "
+"API'sinde tanımlamak için kullanılır. Bunu bir uygulama oluşturduktan sonra "
+"TikTok İş Ortağı Merkezi'nizde bulabilirsiniz."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_item__tiktok_sku_extern_id
+msgid ""
+"The unique identifier for a SKU in TikTok. A SKU in TikTok is equivalent to "
+"a product variant in Odoo."
+msgstr ""
+"TikTok'taki bir Stok Kodu (SKU) için benzersiz tanımlayıcı. TikTok'taki bir "
+"SKU, Odoo'daki bir ürün varyantına eşdeğerdir."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_item__tiktok_item_extern_id
+msgid ""
+"The unique identifier for an item in TikTok. An item in TikTok is equivalent "
+"to a product in Odoo."
+msgstr ""
+"TikTok'taki bir öğenin benzersiz tanımlayıcısı. TikTok'taki bir öğe, "
+"Odoo'daki bir ürüne eşdeğerdir."
+
+#. module: sale_tiktok
+#: model:ir.model.constraint,message:sale_tiktok.constraint_sale_order_unique_tiktok_order_ref_tiktok_shop_id
+msgid ""
+"There can only exist one sale order for a given TikTok Shop Order Reference "
+"per Shop."
+msgstr ""
+"Mağaza başına belirli bir TikTok Mağaza Sipariş Referansı için yalnızca bir "
+"satış siparişi bulunabilir."
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.sale_order_form
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.stock_picking_form
+msgid ""
+"This order contains unsupported TikTok Shop delivery status.\n"
+"                    Please process the order manually on TikTok Shop."
+msgstr ""
+"Bu sipariş, desteklenmeyen bir TikTok Mağaza teslimat durumu içeriyor.\n"
+"                    Lütfen siparişi TikTok Mağaza üzerinden manuel olarak "
+"işleyin."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "This order has no TikTok package yet. Please try again later."
+msgstr ""
+"Bu siparişin henüz bir TikTok paketi yok. Lütfen daha sonra tekrar deneyin."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "This picking is not linked to a TikTok order."
+msgstr "Bu toplama, bir TikTok siparişine bağlı değil."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "TikTok API rate limit reached. Please try again later."
+msgstr "TikTok API hız sınırına ulaşıldı. Lütfen daha sonra tekrar deneyin."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+#: model:product.template,name:sale_tiktok.default_adjustment_product_product_template
+msgid "TikTok Amount Adjustment"
+msgstr "TikTok Tutar Düzeltmesi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_res_partner__tiktok_buyer_extern_id
+#: model:ir.model.fields,field_description:sale_tiktok.field_res_users__tiktok_buyer_extern_id
+msgid "TikTok Buyer ID"
+msgstr "TikTok Alıcı Kimliği"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_sale_order__tiktok_packing_ref
+#: model:ir.model.fields,field_description:sale_tiktok.field_stock_picking__tiktok_packing_ref
+msgid "TikTok Packing Reference"
+msgstr "TikTok Paketleme Referansı"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_tiktok_picking_ship_wizard
+msgid "TikTok Picking Ship Wizard"
+msgstr "TikTok Toplama Gönderim Sihirbazı"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_sale_order__tiktok_order_ref
+#: model:ir.model.fields,field_description:sale_tiktok.field_stock_picking__tiktok_order_ref
+msgid "TikTok Reference"
+msgstr "TikTok Referansı"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_tiktok_shop
+#: model:ir.model.fields,field_description:sale_tiktok.field_sale_order__tiktok_shop_id
+#: model:ir.ui.menu,name:sale_tiktok.root_menu
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.sale_order_search
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_item_search
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "TikTok Shop"
+msgstr "TikTok Mağaza"
+
+#. module: sale_tiktok
+#: model:ir.actions.act_window,name:sale_tiktok.action_tiktok_shop_authorization_error
+msgid "TikTok Shop Authorization Error"
+msgstr "TikTok Mağaza Yetkilendirme Hatası"
+
+#. module: sale_tiktok
+#: model:ir.module.module,shortdesc:base.module_sale_tiktok
+msgid "TikTok Shop Connector"
+msgstr "TikTok Shop Bağlayıcısı"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_tiktok_shop_create_wizard
+msgid "TikTok Shop Creation Wizard"
+msgstr "TikTok Shop Oluşturma Sihirbazı"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_tiktok_item
+msgid "TikTok Shop Item"
+msgstr "TikTok Shop Öğesi"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_item_list
+msgid "TikTok Shop Items"
+msgstr "TikTok Shop Öğeleri"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/stock_picking.py:0
+msgid "TikTok Shop Label"
+msgstr "TikTok Shop Etiketi"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/tests/test_tiktok.py:0
+msgid "TikTok Shop Order %(order)s"
+msgstr "TikTok Shop Siparişi %(order)s"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "TikTok Shop Order %(tiktok_order_ref)s"
+msgstr "TikTok Shop Siparişi %(tiktok_order_ref)s"
+
+#. module: sale_tiktok
+#: model:product.template,name:sale_tiktok.default_sale_product_product_template
+msgid "TikTok Shop Sale"
+msgstr "TikTok Shop Satışı"
+
+#. module: sale_tiktok
+#: model:product.template,name:sale_tiktok.default_shipping_product_product_template
+msgid "TikTok Shop Shipping"
+msgstr "TikTok Shop Nakliyesi"
+
+#. module: sale_tiktok
+#: model:ir.actions.server,name:sale_tiktok.ir_cron_sync_tiktok_inventory_ir_actions_server
+msgid "TikTok Shop: sync inventory"
+msgstr "TikTok Shop: stok senkronizasyonu"
+
+#. module: sale_tiktok
+#: model:ir.actions.server,name:sale_tiktok.ir_cron_sync_tiktok_orders_ir_actions_server
+msgid "TikTok Shop: sync orders"
+msgstr "TikTok Shop: sipariş senkronizasyonu"
+
+#. module: sale_tiktok
+#: model:ir.actions.act_window,name:sale_tiktok.action_tiktok_shop_list
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_list
+msgid "TikTok Shops"
+msgstr "TikTok Mağazaları"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_sale_order__tiktok_delivery_status
+#: model:ir.model.fields,field_description:sale_tiktok.field_stock_picking__tiktok_delivery_status
+msgid "TikTok Status"
+msgstr "TikTok Durumu"
+
+#. module: sale_tiktok
+#: model:mail.template,name:sale_tiktok.inventory_sync_failure
+msgid "TikTok: Inventory Synchronization Failure"
+msgstr "TikTok: Stok Senkronizasyon Hatası"
+
+#. module: sale_tiktok
+#: model:mail.template,name:sale_tiktok.order_sync_failure
+msgid "TikTok: Order Synchronization Failure"
+msgstr "TikTok: Sipariş Senkronizasyon Hatası"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_tiktok_shop__tiktok_cipher
+msgid "Tiktok Cipher"
+msgstr "Tiktok Şifrelemesi"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,field_description:sale_tiktok.field_stock_picking__tiktok_label_attachment_id
+msgid "Tiktok Label Attachment"
+msgstr "Tiktok Etiket Eki"
+
+#. module: sale_tiktok
+#: model:ir.model,name:sale_tiktok.model_stock_picking
+msgid "Transfer"
+msgstr "Aktarım"
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__fbs_warehouse_id
+msgid ""
+"Warehouse synchronized with TikTok Shop under the Fulfilled by Seller (FBS) "
+"program. Select the warehouse where you store products that you ship "
+"directly to customers. If not set, your company's default warehouse will be "
+"used."
+msgstr ""
+"Fulfilled by Seller (FBS) programı kapsamında TikTok Shop ile senkronize "
+"edilen depo. Doğrudan müşterilere gönderdiğiniz ürünleri sakladığınız depoyu "
+"seçin. Ayarlanmazsa, şirketinizin varsayılan deposu kullanılır."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_item.py:0
+msgid ""
+"We do not support syncing services or combo products to TikTok Shop. Only "
+"storable products are supported."
+msgstr ""
+"Hizmetleri veya karma ürünleri TikTok Shop'a senkronize etmeyi "
+"desteklemiyoruz. Yalnızca stoklanabilir ürünler desteklenmektedir."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/controllers/onboarding.py:0
+msgid "You are not allowed to access this page."
+msgstr "Bu sayfaya erişiminize izin verilmemektedir."
+
+#. module: sale_tiktok
+#: model:ir.model.constraint,message:sale_tiktok.constraint_tiktok_shop_unique_active_shop
+msgid ""
+"You cannot connect the same shop twice. Consider archiving the existing shop "
+"first."
+msgstr ""
+"Aynı mağazayı iki kez bağlayamazsınız. Öncelikle mevcut mağazayı arşivlemeyi "
+"düşünün."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__app_key
+msgid ""
+"Your TikTok Shop application key. You can find this in your TikTok Partner "
+"Center after creating an application. Enter this before authorizing the "
+"connection."
+msgstr ""
+"TikTok Shop uygulama anahtarınız. Bunu, bir başvuru oluşturduktan sonra "
+"TikTok Ortaklık Merkezi'nde bulabilirsiniz. Bağlantıyı yetkilendirmeden önce "
+"bunu girin."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop__app_secret
+msgid ""
+"Your TikTok Shop application secret. You can find this in your TikTok "
+"Partner Center after creating an application. Enter this before authorizing "
+"the connection."
+msgstr ""
+"TikTok Shop başvuru şifreniz. Bunu, başvurunuzu oluşturduktan sonra TikTok "
+"Ortaklık Merkezi'nde bulabilirsiniz. Bağlantıyı yetkilendirmeden önce bu "
+"şifreyi girin."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop_create_wizard__app_key
+msgid ""
+"Your TikTok application key. You can find this in your TikTok Shop Partner "
+"Center → Apps/Service after creating an application. Enter this before "
+"authorizing the connection."
+msgstr ""
+"TikTok uygulama anahtarınız. Bunu, bir uygulama oluşturduktan sonra TikTok "
+"Shop İş Ortağı Merkezi → Uygulamalar/Hizmetler bölümünde bulabilirsiniz. "
+"Bağlantıyı yetkilendirmeden önce bunu girin."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop_create_wizard__app_secret
+msgid ""
+"Your TikTok application secret. This is provided alongside your App Key in "
+"the TikTok Shop Partner Center → Apps/Service. Keep this confidential and "
+"enter it before authorizing the connection."
+msgstr ""
+"TikTok uygulama şifreniz. Bu bilgi, TikTok Shop İş Ortağı Merkezi → "
+"Uygulamalar/Hizmet bölümünde Uygulama Anahtarınızla birlikte verilir. Bu "
+"bilgiyi gizli tutun ve bağlantıyı yetkilendirmeden önce girin."
+
+#. module: sale_tiktok
+#: model:ir.model.fields,help:sale_tiktok.field_tiktok_shop_create_wizard__service_extern_id
+msgid ""
+"Your TikTok service ID. You can find this in your TikTok Shop Partner Center "
+"→ Apps/Service at the top of the page called ID. Enter this before "
+"authorizing the connection."
+msgstr ""
+"TikTok hizmet kimliğiniz. Bunu TikTok Shop İş Ortağı Merkezi → Uygulamalar/"
+"Hizmet bölümünde, sayfanın üst kısmında \"Kimlik\" olarak bulabilirsiniz. "
+"Bağlantıyı yetkilendirmeden önce bunu girin."
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "[%(sku)s] %(product_name)s"
+msgstr "[%(sku)s] %(product_name)s"
+
+#. module: sale_tiktok
+#: model_terms:ir.ui.view,arch_db:sale_tiktok.tiktok_shop_form
+msgid "e.g. Indonesian Shop"
+msgstr "örn. Endonezya Mağazası"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "shop_id"
+msgstr "shop_id"
+
+#. module: sale_tiktok
+#. odoo-python
+#: code:addons/sale_tiktok/models/tiktok_shop.py:0
+msgid "tiktok_shop_id"
+msgstr "tiktok_shop_id"
+
+#~ msgid ""
+#~ "<style>\n"
+#~ "                .tiktok_table {\n"
+#~ "                    width: 100%;\n"
+#~ "                    max-width: 900px;\n"
+#~ "                    border-collapse: collapse;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table th,\n"
+#~ "                .tiktok_table td {\n"
+#~ "                    border: 1px solid #888;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table th {\n"
+#~ "                    white-space: nowrap;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table thead th {\n"
+#~ "                    padding: 0.5em 0.5em;\n"
+#~ "                    text-align: center;\n"
+#~ "                    border-bottom: 1px solid #888;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table tbody th,\n"
+#~ "                .tiktok_table tbody td {\n"
+#~ "                    padding: 0.5em 0.5em 1em;\n"
+#~ "                    vertical-align: top;\n"
+#~ "                }\n"
+#~ "            </style>\n"
+#~ "            <body><div>\n"
+#~ "                <p>\n"
+#~ "                    The synchronization of the inventory for TikTok Shop\n"
+#~ "                    <b><t t-out=\"ctx.get('tiktok_shop') or ''\">REF</t></"
+#~ "b>\n"
+#~ "                    encountered some errors and was not completed.\n"
+#~ "                </p>\n"
+#~ "                <p>Here are the errors sent by TikTok Shop:</p>\n"
+#~ "                <table class=\"tiktok_table\">\n"
+#~ "                    <thead>\n"
+#~ "                        <tr>\n"
+#~ "                            <th>Product Internal Reference(s)</th>\n"
+#~ "                            <th>Message</th>\n"
+#~ "                        </tr>\n"
+#~ "                    </thead>\n"
+#~ "                    <tbody>\n"
+#~ "                        <tr t-foreach=\"ctx.get('error_messages')\" t-"
+#~ "as=\"error\">\n"
+#~ "                            <th>\n"
+#~ "                                <t t-out=\"', "
+#~ "'.join(error['default_codes'])\"/>\n"
+#~ "                            </th>\n"
+#~ "                            <td>\n"
+#~ "                                <t t-if=\"error['message']\" t-"
+#~ "out=\"error['message']\"/>\n"
+#~ "                                <t t-else=\"\">\n"
+#~ "                                    An unknown error occurred during the "
+#~ "synchronisation with TikTok Shop.\n"
+#~ "                                    Unfortunately you need to manually "
+#~ "check if the available quantity for the product is correct or not.\n"
+#~ "                                    If the problem persists, contact\n"
+#~ "                                    <a href=\"https://www.odoo.com/help/"
+#~ "\">Odoo support</a>.\n"
+#~ "                                </t>\n"
+#~ "                            </td>\n"
+#~ "                        </tr>\n"
+#~ "                    </tbody>\n"
+#~ "                </table>\n"
+#~ "            </div>\n"
+#~ "        </body>"
+#~ msgstr ""
+#~ "<style>\n"
+#~ "                .tiktok_table {\n"
+#~ "                    width: 100%;\n"
+#~ "                    max-width: 900px;\n"
+#~ "                    border-collapse: collapse;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table th,\n"
+#~ "                .tiktok_table td {\n"
+#~ "                    border: 1px solid #888;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table th {\n"
+#~ "                    white-space: nowrap;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table thead th {\n"
+#~ "                    padding: 0.5em 0.5em;\n"
+#~ "                    text-align: center;\n"
+#~ "                    border-bottom: 1px solid #888;\n"
+#~ "                }\n"
+#~ "\n"
+#~ "                .tiktok_table tbody th,\n"
+#~ "                .tiktok_table tbody td {\n"
+#~ "                    padding: 0.5em 0.5em 1em;\n"
+#~ "                    vertical-align: top;\n"
+#~ "                }\n"
+#~ "           </style>\n"
+#~ "            <body> <div>\n"
+#~ "                <p> \n"
+#~ "                    TikTok Shop için Stok senkronizasyonu\n"
+#~ "                   <b><t t-out=\"ctx.get('tiktok_shop') or ''\"> REF</t></"
+#~ "b>\n"
+#~ "                    bazı hatalarla karşılaştı ve tamamlanamadı.\n"
+#~ "               </p>\n"
+#~ "                <p> TikTok Shop tarafından gönderilen hatalar şunlardır:</"
+#~ "p>\n"
+#~ "                <table class=\"tiktok_table\">\n"
+#~ "                   <thead>\n"
+#~ "                        <tr> \n"
+#~ "                           <th> Ürün İç Referansı/Referansları</th>\n"
+#~ "                            <th>Mesaj</th>\n"
+#~ "                        </tr>\n"
+#~ "                   </thead>\n"
+#~ "                    <tbody> \n"
+#~ "                       <tr t-foreach=\"ctx.get('error_messages')\" t-"
+#~ "as=\"error\">\n"
+#~ "                            <th> \n"
+#~ "                               <t t-out=\"', "
+#~ "'.join(error['default_codes'])\"/>\n"
+#~ "                            </th> \n"
+#~ "                           <td>\n"
+#~ "                                <t t-if=\"error['message']\" t-"
+#~ "out=\"error['message']\"/> \n"
+#~ "                               <t t-else=\"\"> \n"
+#~ "                                    TikTok Shop ile senkronizasyon "
+#~ "sırasında bilinmeyen bir hata oluştu.\n"
+#~ "                                    Maalesef, ürünün mevcut miktarının "
+#~ "doğru olup olmadığını manuel olarak kontrol etmeniz gerekiyor.\n"
+#~ "                                    Sorun devam ederse,\n"
+#~ "                                   <a href=\"https://www.odoo.com/help/"
+#~ "\"> Odoo destek ekibiyle</a> iletişime geçin.\n"
+#~ "                               </t>\n"
+#~ "                            </td> \n"
+#~ "                       </tr>\n"
+#~ "                    </tbody> \n"
+#~ "               </table>\n"
+#~ "            </div> \n"
+#~ "       </body>"

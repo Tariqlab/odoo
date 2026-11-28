@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="l10n_ro_purchase_tax_report" model="account.report">
+        <field name="name">Tax Purchase Report</field>
+        <field name="filter_date_range" eval="True"/>
+        <field name="filter_unfold_all" eval="True"/>
+        <field name="load_more_limit" eval="80"/>
+        <field name="availability_condition">country</field>
+        <field name="country_id" ref="base.ro"/>
+        <field name="custom_handler_model_id" ref="model_l10n_ro_tax_report_handler"/>
+        <field name="column_ids">
+            <record id="purchase_tax_report_journal_name" model="account.report.column">
+                <field name="name">Journal</field>
+                <field name="expression_label">journal_name</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="purchase_tax_report_invoice_date" model="account.report.column">
+                <field name="name">Invoice Date</field>
+                <field name="expression_label">invoice_date</field>
+                <field name="figure_type">date</field>
+                <field name="sortable" eval="True"/>
+            </record>
+            <record id="purchase_tax_report_partner" model="account.report.column">
+                <field name="name">Vendor</field>
+                <field name="expression_label">partner</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="purchase_tax_report_partner_vat" model="account.report.column">
+                <field name="name">Vendor Vat</field>
+                <field name="expression_label">partner_vat</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="purchase_tax_report_vat_total" model="account.report.column">
+                <field name="name">Vat Total</field>
+                <field name="expression_label">vat_total</field>
+                <field name="figure_type">monetary</field>
+            </record>
+            <record id="purchase_tax_report_invoice_total" model="account.report.column">
+                <field name="name">Invoice total</field>
+                <field name="expression_label">invoice_total</field>
+                <field name="figure_type">monetary</field>
+            </record>
+        </field>
+        <field name="line_ids">
+            <record id="purchase_tax_report_line" model="account.report.line">
+                <field name="name">Purchase Tax Journal</field>
+                <field name="code">l10n_ro_purchase_tax</field>
+                <field name="groupby">move_id</field>
+                <field name="expression_ids">
+                    <record id="purchase_tax_journal_name" model="account.report.expression">
+                        <field name="label">journal_name</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_purchase_tax</field>
+                        <field name="subformula">journal_name</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="purchase_tax_invoice_date" model="account.report.expression">
+                        <field name="label">invoice_date</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_purchase_tax</field>
+                        <field name="subformula">invoice_date</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="purchase_tax_partner" model="account.report.expression">
+                        <field name="label">partner</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_purchase_tax</field>
+                        <field name="subformula">partner_name</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="purchase_tax_partner_vat" model="account.report.expression">
+                        <field name="label">partner_vat</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_purchase_tax</field>
+                        <field name="subformula">partner_vat</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="purchase_tax_vat_total" model="account.report.expression">
+                        <field name="label">vat_total</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_purchase_tax</field>
+                        <field name="subformula">tax_amount</field>
+                    </record>
+                    <record id="purchase_tax_invoice_total" model="account.report.expression">
+                        <field name="label">invoice_total</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_purchase_tax</field>
+                        <field name="subformula">base_amount</field>
+                    </record>
+                </field>
+            </record>
+        </field>
+    </record>
+
+    <record id="l10n_ro_sale_tax_report" model="account.report">
+        <field name="name">Tax Sale Report</field>
+        <field name="filter_date_range" eval="True"/>
+        <field name="filter_unfold_all" eval="True"/>
+        <field name="load_more_limit" eval="80"/>
+        <field name="availability_condition">country</field>
+        <field name="country_id" ref="base.ro"/>
+        <field name="custom_handler_model_id" ref="model_l10n_ro_tax_report_handler"/>
+        <field name="column_ids">
+            <record id="sale_tax_report_journal_name" model="account.report.column">
+                <field name="name">Journal</field>
+                <field name="expression_label">journal_name</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="sale_tax_report_invoice_date" model="account.report.column">
+                <field name="name">Invoice Date</field>
+                <field name="expression_label">invoice_date</field>
+                <field name="figure_type">date</field>
+                <field name="sortable" eval="True"/>
+            </record>
+            <record id="sale_tax_report_partner" model="account.report.column">
+                <field name="name">Customer</field>
+                <field name="expression_label">partner</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="sale_tax_report_partner_vat" model="account.report.column">
+                <field name="name">Customer Vat</field>
+                <field name="expression_label">partner_vat</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="sale_tax_report_vat_total" model="account.report.column">
+                <field name="name">Vat Total</field>
+                <field name="expression_label">vat_total</field>
+                <field name="figure_type">monetary</field>
+            </record>
+            <record id="sale_tax_report_invoice_total" model="account.report.column">
+                <field name="name">Invoice total</field>
+                <field name="expression_label">invoice_total</field>
+                <field name="figure_type">monetary</field>
+            </record>
+        </field>
+        <field name="line_ids">
+            <record id="sale_tax_report_line" model="account.report.line">
+                <field name="name">Sale Tax Journal</field>
+                <field name="code">l10n_ro_sale_tax</field>
+                <field name="groupby">move_id</field>
+                <field name="expression_ids">
+                    <record id="sale_tax_journal_name" model="account.report.expression">
+                        <field name="label">journal_name</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_sale_tax</field>
+                        <field name="subformula">journal_name</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="sale_tax_invoice_date" model="account.report.expression">
+                        <field name="label">invoice_date</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_sale_tax</field>
+                        <field name="subformula">invoice_date</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="sale_tax_partner" model="account.report.expression">
+                        <field name="label">partner</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_sale_tax</field>
+                        <field name="subformula">partner_name</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="sale_tax_partner_vat" model="account.report.expression">
+                        <field name="label">partner_vat</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_sale_tax</field>
+                        <field name="subformula">partner_vat</field>
+                        <field name="auditable" eval="False"/>
+                    </record>
+                    <record id="sale_tax_vat_total" model="account.report.expression">
+                        <field name="label">vat_total</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_sale_tax</field>
+                        <field name="subformula">tax_amount</field>
+                    </record>
+                    <record id="sale_tax_invoice_total" model="account.report.expression">
+                        <field name="label">invoice_total</field>
+                        <field name="engine">custom</field>
+                        <field name="formula">_report_engine_ro_sale_tax</field>
+                        <field name="subformula">base_amount</field>
+                    </record>
+                </field>
+            </record>
+        </field>
+    </record>
+</odoo>

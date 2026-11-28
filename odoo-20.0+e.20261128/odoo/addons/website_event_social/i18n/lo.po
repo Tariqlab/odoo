@@ -1,0 +1,94 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * website_event_social
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.3a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 18:00+0000\n"
+"PO-Revision-Date: 2026-11-11 05:37+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"website_event_social/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: website_event_social
+#. odoo-javascript
+#: code:addons/website_event_social/static/src/interactions/website_event_registration_complete.js:0
+msgid "Allow push notifications?"
+msgstr "ອະນຸຍາດການແຈ້ງເຕືອນ Push ບໍ່?"
+
+#. module: website_event_social
+#: model:ir.module.module,summary:base.module_website_event_social
+msgid "Bridge module to push notifications to event attendees"
+msgstr "ໂມດູນເຊື່ອມຕໍ່ເພື່ອສົ່ງການແຈ້ງເຕືອນ Push ຫາຜູ້ເຂົ້າຮ່ວມງານ"
+
+#. module: website_event_social
+#: model:ir.model,name:website_event_social.model_res_partner
+msgid "Contact"
+msgstr "ຜູ້ຕິດຕໍ່"
+
+#. module: website_event_social
+#: model:ir.model,website_form_label:website_event_social.model_res_partner
+msgid "Create a Customer"
+msgstr "ສ້າງລູກຄ້າ"
+
+#. module: website_event_social
+#: model:ir.model.fields,field_description:website_event_social.field_event_event__display_name
+#: model:ir.model.fields,field_description:website_event_social.field_res_partner__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: website_event_social
+#: model:ir.model.fields,field_description:website_event_social.field_event_event__enable_push_notifications
+msgid "Enable Web Push Notifications"
+msgstr "ເປີດໃຊ້ງານການແຈ້ງເຕືອນ Web Push"
+
+#. module: website_event_social
+#: model:ir.model,name:website_event_social.model_event_event
+msgid "Event"
+msgstr "ງານ"
+
+#. module: website_event_social
+#: model:ir.model.fields,field_description:website_event_social.field_res_partner__registration_ids
+#: model:ir.model.fields,field_description:website_event_social.field_res_users__registration_ids
+msgid "Event Registrations"
+msgstr "ການລົງທະບຽນງານ"
+
+#. module: website_event_social
+#: model:ir.model.fields,field_description:website_event_social.field_event_event__id
+#: model:ir.model.fields,field_description:website_event_social.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_event_social
+#: model:ir.module.module,shortdesc:base.module_website_event_social
+msgid "Schedule push notifications on attendees"
+msgstr "ກຳນົດເວລາສົ່ງການແຈ້ງເຕືອນ Push ຫາຜູ້ເຂົ້າຮ່ວມ"
+
+#. module: website_event_social
+#: model_terms:ir.ui.view,arch_db:website_event_social.event_event_view_form
+msgid "Send Push"
+msgstr "ສົ່ງ Push"
+
+#. module: website_event_social
+#. odoo-python
+#: code:addons/website_event_social/models/event.py:0
+msgid "You do not have access to this action."
+msgstr "ທ່ານບໍ່ມີສິດເຂົ້າເຖິງການກະທຳນີ້."
+
+#. module: website_event_social
+#. odoo-javascript
+#: code:addons/website_event_social/static/src/interactions/website_event_registration_complete.js:0
+msgid ""
+"You have to enable push notifications to get reminders for your favorite "
+"tracks."
+msgstr ""
+"ທ່ານຕ້ອງເປີດໃຊ້ງານການແຈ້ງເຕືອນ Push ເພື່ອຮັບການເຕືອນສຳລັບຫົວຂໍ້ທີ່ທ່ານມັກ."

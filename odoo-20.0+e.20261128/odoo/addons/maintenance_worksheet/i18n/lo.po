@@ -1,0 +1,135 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * maintenance_worksheet
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:54+0000\n"
+"PO-Revision-Date: 2026-11-09 03:38+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"maintenance_worksheet/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: maintenance_worksheet
+#: model:ir.module.module,description:base.module_maintenance_worksheet
+msgid ""
+"\n"
+"Create customizable worksheet templates for Maintenance\n"
+"=======================================================\n"
+"\n"
+msgstr ""
+"\n"
+"ສ້າງແມ່ແບບໃບວຽກທີ່ສາມາດກຳນົດເອງໄດ້ສຳລັບການບຳລຸງຮັກສາ\n"
+"=======================================================\n"
+"\n"
+
+#. module: maintenance_worksheet
+#: model:ir.actions.report,print_report_name:maintenance_worksheet.maintenance_request_report
+msgid ""
+"'Maintenance Request Worksheet - %s - %s' % (object.name, ', "
+"'.join(object.user_ids.mapped('name')))"
+msgstr ""
+"'ໃບວຽກຄຳຮ້ອງຂໍບຳລຸງຮັກສາ - %s - %s' % (object.name, ', '.join"
+"(object.user_ids.mapped('name')))"
+
+#. module: maintenance_worksheet
+#: model:ir.module.module,summary:base.module_maintenance_worksheet
+msgid "Create custom worksheets for Maintenance"
+msgstr "ສ້າງໃບວຽກກຳນົດເອງສຳລັບການບຳລຸງຮັກສາ"
+
+#. module: maintenance_worksheet
+#: model:ir.model.fields,help:maintenance_worksheet.field_maintenance_request__worksheet_template_id
+msgid ""
+"Create templates for each type of request you have and customize their "
+"content with your own custom fields."
+msgstr ""
+"ສ້າງແມ່ແບບສຳລັບແຕ່ລະປະເພດຄຳຮ້ອງຂໍຂອງທ່ານ ແລະ ກຳນົດເນື້ອໃນດ້ວຍຊ່ອງຂໍ້ມູນກຳນົດເອງຂອງທ່ານ."
+
+#. module: maintenance_worksheet
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_maintenance_request__currency_id
+msgid "Currency"
+msgstr "ສະກຸນເງິນ"
+
+#. module: maintenance_worksheet
+#: model_terms:ir.actions.act_window,help:maintenance_worksheet.maintenance_worksheet_action_settings
+msgid "Customize worksheet templates for each type of request.<br>"
+msgstr "ກຳນົດແມ່ແບບໃບວຽກເອງສຳລັບແຕ່ລະປະເພດຄຳຮ້ອງຂໍ.<br>"
+
+#. module: maintenance_worksheet
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_maintenance_request__display_name
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_report_maintenance_worksheet_maintenance_worksheet__display_name
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_worksheet_template__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: maintenance_worksheet
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_maintenance_request__id
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_report_maintenance_worksheet_maintenance_worksheet__id
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_worksheet_template__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: maintenance_worksheet
+#: model:ir.model,name:maintenance_worksheet.model_maintenance_request
+msgid "Maintenance Request"
+msgstr "ຄຳຮ້ອງຂໍບຳລຸງຮັກສາ"
+
+#. module: maintenance_worksheet
+#: model:ir.model,name:maintenance_worksheet.model_report_maintenance_worksheet_maintenance_worksheet
+msgid "Maintenance Request Worksheet Custom Report"
+msgstr "ລາຍງານກຳນົດເອງໃບວຽກຄຳຮ້ອງຂໍບຳລຸງຮັກສາ"
+
+#. module: maintenance_worksheet
+#: model_terms:ir.ui.view,arch_db:maintenance_worksheet.worksheet_page
+msgid "Maintenance Request:"
+msgstr "ຄຳຮ້ອງຂໍບຳລຸງຮັກສາ:"
+
+#. module: maintenance_worksheet
+#: model_terms:ir.actions.act_window,help:maintenance_worksheet.maintenance_worksheet_action_settings
+msgid "No worksheet templates found. Let's create one!"
+msgstr "ບໍ່ພົບແມ່ແບບໃບວຽກ. ມາສ້າງໃໝ່ກັນເລີຍ!"
+
+#. module: maintenance_worksheet
+#: model_terms:ir.ui.view,arch_db:maintenance_worksheet.maintenance_request_view_form_inherit_worksheet
+msgid "Worksheet"
+msgstr "ໃບວຽກ"
+
+#. module: maintenance_worksheet
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_maintenance_request__worksheet_properties
+msgid "Worksheet Properties"
+msgstr "ຄຸນສົມບັດໃບວຽກ"
+
+#. module: maintenance_worksheet
+#: model:ir.actions.report,name:maintenance_worksheet.maintenance_request_report
+msgid "Worksheet Report"
+msgstr "ລາຍງານໃບວຽກ"
+
+#. module: maintenance_worksheet
+#: model:ir.model.fields,field_description:maintenance_worksheet.field_maintenance_request__worksheet_template_id
+msgid "Worksheet Template"
+msgstr "ແມ່ແບບໃບວຽກ"
+
+#. module: maintenance_worksheet
+#: model:ir.actions.act_window,name:maintenance_worksheet.maintenance_worksheet_action_settings
+#: model:ir.ui.menu,name:maintenance_worksheet.menu_maintenance_configuration_worksheet_templates
+msgid "Worksheet Templates"
+msgstr "ແມ່ແບບໃບວຽກ"
+
+#. module: maintenance_worksheet
+#: model:ir.module.module,shortdesc:base.module_maintenance_worksheet
+msgid "Worksheet for Maintenance"
+msgstr "ໃບວຽກສຳລັບການບຳລຸງຮັກສາ"
+
+#. module: maintenance_worksheet
+#: model:ir.model,name:maintenance_worksheet.model_worksheet_template
+msgid "Worksheet template using properties field"
+msgstr "ແມ່ແບບໃບວຽກທີ່ນຳໃຊ້ຊ່ອງຂໍ້ມູນຄຸນສົມບັດ"

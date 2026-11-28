@@ -1,0 +1,627 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_lt_hr_payroll
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 18:18+0000\n"
+"PO-Revision-Date: 2026-11-20 18:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.module.module,description:base.module_l10n_lt_hr_payroll
+msgid ""
+"\n"
+"Lithuanian Payroll Rules.\n"
+"=========================\n"
+"\n"
+"    * Employee Details\n"
+"    * Employee Contracts\n"
+"    * Passport based Contract\n"
+"    * Allowances/Deductions\n"
+"    * Allow to configure Basic/Gross/Net Salary\n"
+"    * Employee Payslip\n"
+"    * Integrated with Leaves Management\n"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.actions.report,print_report_name:l10n_lt_hr_payroll.action_report_payslip_lt
+msgid "'Payslip - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "1 Onsite Interview"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "1 Phone Call"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "12 days / year, including <br>6 of your choice."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "2 open days"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "4 Days after Interview"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid ""
+"<a href=\"/\" class=\"btn btn-primary o_translate_inline\" "
+"target=\"_blank\"><small><b>READ</b></small></a>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_lt_hr_payroll.res_config_settings_view_form
+msgid "<span class=\"o_form_label\">Company Information</span>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<span class=\"text-muted small\">Days to get an Offer</span>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<span class=\"text-muted small\">Process</span>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,job_details:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<span class=\"text-muted small\">Time to Answer</span>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Administrative Work</strong>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Autonomy</strong>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Customer Relationship</strong>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Personal Evolution</strong>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Technical Expertise</strong>"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "A full-time position <br>Attractive salary package."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Achieve monthly sales objectives"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Additional languages"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid ""
+"As an employee of our company, you will <b>collaborate with each department\n"
+"to create and deploy disruptive products.</b> Come work at a growing company\n"
+"that offers great benefits with opportunities to moving forward and learn\n"
+"alongside accomplished leaders. We're seeking an experienced and outstanding\n"
+"member of staff.\n"
+"<br><br>\n"
+"This position is both <b>creative and rigorous</b> by nature you need to think\n"
+"outside the box. We expect the candidate to be proactive and have a \"get it done\"\n"
+"spirit. To be successful, you will have solid solving problem skills."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_assignment_of_salary_rule
+msgid "Assignment of Salary"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_attachment_of_salary_rule
+msgid "Attachment of Salary"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Bachelor Degree or Higher"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_basic_salary_rule
+msgid "Basic Salary"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_bik
+msgid "Benefit in Kind"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_child_support
+msgid "Child Support"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model,name:l10n_lt_hr_payroll.model_res_company
+msgid "Company"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model,name:l10n_lt_hr_payroll.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Create content that will help our users on a daily basis"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_deduction_salary_rule
+msgid "Deduction"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model.fields,help:l10n_lt_hr_payroll.field_hr_employee__l10n_lt_working_capacity
+#: model:ir.model.fields,help:l10n_lt_hr_payroll.field_hr_version__l10n_lt_working_capacity
+msgid ""
+"Disability working capacity level. Determines the tax-exempt amount for "
+"permanent residents with disabilities."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Discover our products."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_payroll_structure_type__display_name
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_version__display_name
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_work_entry_type__display_name
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid ""
+"Each employee has a chance to see the impact of his work.\n"
+"                    You can make a real contribution to the success of the company.\n"
+"                    <br>\n"
+"                    Several activities are often organized all over the year, such as weekly\n"
+"                    sports sessions, team building events, monthly drink, and much more"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Eat &amp; Drink"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model,name:l10n_lt_hr_payroll.model_hr_version
+msgid "Employee Contract"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Expand your knowledge of various business industries"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_expenses_reimbursement
+msgid "Expenses Reimbursement"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Experience in writing online content"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.job,name:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Experienced Developer"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Fruit, coffee and <br>snacks provided."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Google Adwords experience"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Great team of smart people, in a friendly and open culture"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Highly creative and autonomous"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_payroll_structure_type__id
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_version__id
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_work_entry_type__id
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.actions.report,name:l10n_lt_hr_payroll.action_report_payslip_lt
+msgid "LT: Payslip"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Lead the entire sales cycle"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_lt_hr_payroll.l10n_lt_hr_version_form_view
+msgid "Lithuania"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.module.module,shortdesc:base.module_l10n_lt_hr_payroll
+msgid "Lithuania - Payroll"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.payroll.structure.type,name:l10n_lt_hr_payroll.structure_type_employee_lt
+msgid "Lithuania: Employee"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_pit_rate_high
+msgid "Lithuania: PIT Rate High"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_pit_rate_low
+msgid "Lithuania: PIT Rate Low"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_pit_rate_sick
+msgid "Lithuania: PIT Rate Sick"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_pit_threshold
+msgid "Lithuania: PIT Threshold"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_pension_rate
+msgid "Lithuania: Pension rate"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.payroll.structure,name:l10n_lt_hr_payroll.hr_payroll_structure_lt_employee_salary
+msgid "Lithuania: Regular Pay"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_ssc_rate
+msgid "Lithuania: SSC rate"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_ssc_rate_high
+msgid "Lithuania: SSC rate high"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_sscemp_rate
+msgid "Lithuania: SSCEMP rate"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_sscemp_rate_high
+msgid "Lithuania: SSCEMP rate high"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_tax_exempt_0_25
+msgid "Lithuania: Tax Exempt 0-25% Working Capacity"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_tax_exempt_30_55
+msgid "Lithuania: Tax Exempt 30-55% Working Capacity"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_tax_exempt_basic_amount
+msgid "Lithuania: Tax Exempt Basic Amount"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_tax_exempt_high
+msgid "Lithuania: Tax Exempt High"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_tax_exempt_low
+msgid "Lithuania: Tax Exempt Low"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.rule.parameter,name:l10n_lt_hr_payroll.rule_parameter_tax_exempt_rate
+msgid "Lithuania: Tax Exempt Rate"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_lt_hr_payroll.res_config_settings_view_form
+msgid "Lithuanian Localization"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Master demos of our software"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Must Have"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Negotiate and contract"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_net_salary
+msgid "Net Salary"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Nice to have"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "No dumb managers, no stupid tools to use, no rigid working hours"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid ""
+"No waste of time in enterprise processes, real responsibilities and autonomy"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_lt_hr_payroll.res_config_settings_view_form
+msgid "Offical Company Information"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Our Product"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Passion for software products"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model,name:l10n_lt_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_pension
+msgid "Pension Scheme"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Perfect written English"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Perks"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_pit
+msgid "Personal Income Tax (PIT)"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_pit_last_year
+msgid "Personal Income Tax Last Year (PIT)"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_pit_sick
+msgid "Personal Income Tax Sick Days (PIT)"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Play any sport with colleagues, <br>the bill is covered."
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Qualify the customer needs"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.department,name:l10n_lt_hr_payroll.lt_hr_department_rd
+msgid "R&D LT"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Real responsibilities and challenges in a fast evolving company"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_reimbursement_salary_rule
+msgid "Reimbursement"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Responsibilities"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_social_contribution_company_1
+msgid "SSCEMP.1"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_social_contribution_company_2
+msgid "SSCEMP.2"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_lt_hr_payroll.hr_salary_rule_category_ssc_employer_tmp
+msgid "SSCEMPTMP"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model,name:l10n_lt_hr_payroll.model_hr_payroll_structure_type
+msgid "Salary Structure Type"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_sick_amount
+#: model:hr.salary.rule.category,name:l10n_lt_hr_payroll.hr_salary_rule_category_sick_amount
+msgid "Sick Amount"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_social_contribution_company
+msgid "Social Contribution (Employer)"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_social_contribution
+msgid "Social Security Contribution"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_lt_hr_payroll.hr_salary_rule_category_ssc_employer
+msgid "Social Security Contribution (Employer)"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_res_company__l10n_lt_official_social_security
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_res_config_settings__l10n_lt_official_social_security
+msgid "Social Security Number"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Sport Activity"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Strong analytical skills"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_taxable_amount
+#: model:hr.salary.rule.category,name:l10n_lt_hr_payroll.hr_salary_rule_category_taxable_amount
+msgid "Taxable Amount"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_employees_salary_taxable_amount_disabled
+msgid "Taxable Amount Disabled Deduction"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule,name:l10n_lt_hr_payroll.l10n_lt_hr_payroll_structure_lt_employee_salary_gross_salary_rule
+msgid "Taxable Salary"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_lt_hr_payroll.hr_salary_rule_category_taxable_disabled
+msgid "Taxable disabled deduction"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model,name:l10n_lt_hr_payroll.model_hr_work_entry_type
+msgid "Time Type"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Trainings"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "Valid work permit for Belgium"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "What We Offer"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model_terms:hr.job,website_description:l10n_lt_hr_payroll.lt_hr_job_developer
+msgid "What's great in the job?"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_employee__l10n_lt_working_capacity
+#: model:ir.model.fields,field_description:l10n_lt_hr_payroll.field_hr_version__l10n_lt_working_capacity
+msgid "Working Capacity"
+msgstr ""
+
+#. module: l10n_lt_hr_payroll
+#. odoo-python
+#: code:addons/l10n_lt_hr_payroll/models/hr_payroll_structure_type.py:0
+msgid "month"
+msgstr ""

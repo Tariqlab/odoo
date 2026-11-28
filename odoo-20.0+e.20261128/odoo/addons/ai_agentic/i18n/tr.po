@@ -1,0 +1,1215 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_agentic
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025, 2026.
+# DeepL <noreply-mt-deepl@weblate.org>, 2025.
+# Odoo Turkish Import <dyki+tr@odoo.com>, 2025.
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-02 17:46+0000\n"
+"PO-Revision-Date: 2026-11-09 16:35+0000\n"
+"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/"
+"ai_agentic/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid ""
+"\n"
+"            Create and update persistent automations for actions you should "
+"perform later, repeatedly or in response to record event. Use this tool when "
+"the user asks you to perform an action or send a reminder at a future time, "
+"on a recurring schedule, or when records are created, changed, deleted, "
+"messaged, or meet specified conditions.\n"
+"            When creating a new automation, `name`, `description`, "
+"`trigger`, `ai_action_prompt` and `explanation` are required.\n"
+"            When editing an existing automation, `automation_id` and "
+"`explanation` are required. For the other parameters, only provide the ones "
+"that need to be updated.\n"
+"            ## Trigger type\n"
+"            Prefer the time-based triggers (`on_time_created`, "
+"`on_time_updated`, `on_time`) over the synchronous ones (`on_create`, "
+"`on_create_or_write`): they run shortly after the event instead of during "
+"the user's save. \"When a ticket is created, …\" is `on_time_created` with a "
+"1 minute delay; \"whenever a lead is updated, …\" is `on_time_updated`. Use "
+"`on_create` / `on_create_or_write` only when the user explicitly asks for an "
+"immediate, synchronous action, or for a transition on specific fields that "
+"needs `filter_pre_domain`.\n"
+"            ## Trigger examples\n"
+"            - Tag every new ticket (preferred creation trigger): "
+"`{\"trigger\": {\"type\": \"on_time_created\", \"target_model\": "
+"\"helpdesk.ticket\", \"date_offset_or_interval\": {\"amount\": 1, \"unit\": "
+"\"minutes\"}}}`\n"
+"            - Trigger when the tag \"Bug\" is added on my tasks (a field "
+"transition, hence `on_create_or_write`): `{\"trigger\": {\"type\": "
+"\"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], "
+"\"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", "
+"\"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` "
+"(if the ID of the user is 3).\n"
+"            - Trigger the day before the expected closing date: "
+"`{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": "
+"\"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", "
+"\"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Trigger on creation if the record is unassigned: "
+"`{\"trigger\": {\"type\": \"on_time_created\", \"filter_domain\": "
+"\"[('user_id', '=', False)]\", \"date_offset_or_interval\": {\"amount\": 5, "
+"\"unit\": \"minutes\"}}}`\n"
+"            - Trigger on each Monday: `{\"trigger\": {\"type\": "
+"\"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": "
+"\"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (if next Monday "
+"is 2026-08-24)\n"
+"        "
+msgstr ""
+"\n"
+"            Daha sonra, tekrar tekrar veya kayıt olayına yanıt olarak "
+"gerçekleştirmeniz gereken eylemler için kalıcı otomasyonlar oluşturun ve "
+"güncelleyin. Bu aracı, kullanıcı sizden gelecekte bir zamanda, yinelenen bir "
+"takvimde veya kayıtlar oluşturulduğunda, değiştirildiğinde, silindiğinde, "
+"mesajlaşıldığında veya belirtilen koşullar karşılandığında bir eylem "
+"gerçekleştirmenizi veya bir hatırlatıcı göndermenizi istediğinde kullanın.\n"
+"            Yeni bir otomasyon oluştururken `name` (ad), `description` "
+"(açıklama), `trigger` (tetikleyici), `ai_action_prompt` (YZ eylem istemi) ve "
+"`explanation` (açıklama) zorunludur.\n"
+"            Mevcut bir otomasyonu düzenlerken `automation_id` ve "
+"`explanation` zorunludur. Diğer parametreler için yalnızca güncellenmesi "
+"gerekenleri sağlayın.\n"
+"            ## Tetikleyici türü\n"
+"            Zaman tabanlı tetikleyicileri (`on_time_created`, "
+"`on_time_updated`, `on_time`), senkron olanlara (`on_create`, "
+"`on_create_or_write`) tercih edin: bunlar kullanıcının kaydı sırasında "
+"değil, olaydan kısa süre sonra çalışır. \"Bir destek talebi "
+"oluşturulduğunda...\" 1 dakikalık gecikmeyle `on_time_created` şeklindedir; "
+"\"bir aday kaydı güncellendiğinde...\" `on_time_updated` şeklindedir. "
+"`on_create` / `on_create_or_write` ı yalnızca kullanıcı açıkça acil, senkron "
+"bir eylem istediğinde veya `filter_pre_domain` gerektiren belirli "
+"alanlardaki geçişler için kullanın.\n"
+"            ## Tetikleyici örnekleri\n"
+"            - Her yeni destek talebini etiketle (tercih edilen oluşturma "
+"tetikleyicisi): `{\"trigger\": {\"type\": \"on_time_created\", "
+"\"target_model\": \"helpdesk.ticket\", \"date_offset_or_interval\": "
+"{\"amount\": 1, \"unit\": \"minutes\"}}}`\n"
+"            - Görevlerime \"Hata\" etiketi eklendiğinde tetikle (bir alan "
+"geçişi, dolayısıyla `on_create_or_write`): `{\"trigger\": {\"type\": "
+"\"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], "
+"\"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", "
+"\"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` "
+"(kullanıcı kimliği 3 ise).\n"
+"            - Beklenen kapanış tarihinden bir gün önce tetikle: `"
+"{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": "
+"\"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", "
+"\"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Kayıt atanmamışsa oluşturma anında tetikle: `{\"trigger\": "
+"{\"type\": \"on_time_created\", \"filter_domain\": \"[('user_id', '=', False)"
+"]\", \"date_offset_or_interval\": {\"amount\": 5, \"unit\": \"minutes\"}}}`\n"
+"            - Her Pazartesi tetikle: `{\"trigger\": {\"type\": "
+"\"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": "
+"\"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (bir sonraki "
+"Pazartesi 2026-08-24 ise)\n"
+"        "
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_run_automation
+msgid ""
+"\n"
+"            Runs a time-based automation right now, exactly as its schedule "
+"would: spawns an duplicate of the agent that executes the actions "
+"instructions in a headless run, and shows the result of it in the chat.\n"
+"            Use it when the user asks to run, test or try an automation now, "
+"instead of ever executing the automation's steps yourself in the "
+"conversation. Only time-based automations (scheduled actions and time rules) "
+"can run on demand; an event-based rule is tested by creating or updating a "
+"record that matches its trigger.\n"
+"            After creating a time-based automation, offer the user to run it "
+"once by CALLING this tool right away: its confirmation card (\"Run\" / \"Not "
+"now\") is the offer. Never ask \"should I run it?\" in your message text "
+"instead, that leaves the user without the Run button.\n"
+"        "
+msgstr ""
+"\n"
+"            Zaman tabanlı bir otomasyonu tam olarak planlandığı gibi hemen "
+"çalıştırır: eylem talimatlarını başsız bir çalışmada yürüten temsilcinin bir "
+"kopyasını oluşturur ve sonucunu sohbette gösterir.\n"
+"            Kullanıcı bir otomasyonu hemen çalıştırmak, test etmek veya "
+"denemek istediğinde kullanın; otomasyonun adımlarını sohbet sırasında "
+"kendiniz uygulamayın. Yalnızca zaman tabanlı otomasyonlar (planlanmış "
+"eylemler ve zaman kuralları) isteğe bağlı olarak çalıştırılabilir; olay "
+"tabanlı bir kural, tetikleyicisiyle eşleşen bir kayıt oluşturularak veya "
+"güncellenerek test edilir.\n"
+"            Zaman tabanlı bir otomasyon oluşturduktan sonra, kullanıcıya bu "
+"aracı hemen ÇAĞIRARAK bir kez çalıştırmayı teklif edin: onay kartı "
+"(\"Çalıştır\" / \"Şimdi değil\") tekliftir. Bunun yerine mesaj metninizde "
+"asla \"çalıştırmalı mıyım?\" diye sormayın, bu kullanıcıyı Çalıştır düğmesi "
+"olmadan bırakır.\n"
+"        "
+
+#. module: ai_agentic
+#: model:ir.module.module,description:base.module_ai_agentic
+msgid ""
+"\n"
+"* Create and manage AI agents for various business tasks\n"
+"* Integrate with popular AI models and services\n"
+"* Process documents and extract information automatically\n"
+"* Enhance customer service with AI-powered responses\n"
+"* Automate routine tasks with intelligent workflows\n"
+msgstr ""
+"\n"
+"* Çeşitli iş görevleri için yapay zeka aracıları oluşturun ve yönetin\n"
+"* Popüler yapay zeka modelleri ve hizmetleri ile entegre olun\n"
+"* Belgeleri işleyin ve bilgileri otomatik olarak çıkarın\n"
+"* Yapay zeka destekli yanıtlarla müşteri hizmetlerini geliştirin\n"
+"* Akıllı iş akışları ile rutin görevleri otomatikleştirin\n"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid ""
+"\"%s\" ran. The full transcript is in its own chat, under the Automation tab."
+msgstr ""
+"\"%s\" çalıştırıldı. Tam döküm, Otomasyon sekmesi altında kendi sohbetinde "
+"bulunur."
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/base_automation.py:0
+msgid "%(agent)s: %(automation)s"
+msgstr "%(agent)s: %(automation)s"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"archive\"/>Archive"
+msgstr ""
+"<i class=\"oi me-1\" role=\"img\" data-icon=\"archive\"/>Ar\\u015hive Kaldır"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"delete\"/>Delete"
+msgstr "<i class=\"oi me-1\" role=\"img\" data-icon=\"delete\"/>Sil"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"unarchive\"/>Unarchive"
+msgstr ""
+"<i class=\"oi me-1\" role=\"img\" data-icon=\"unarchive\"/>Ar\\u015hivden "
+"Çıkar"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid ""
+"<span class=\"text-muted\" invisible=\"(not is_system_default or "
+"focused_model_id) and interface_key != 'systray_ai_button'\">All Models</"
+"span>"
+msgstr ""
+"<span class=\"text-muted\" invisible=\"(not is_system_default or "
+"focused_model_id) and interface_key != 'systray_ai_button'\">Tüm Modeller</"
+"span>"
+
+#. module: ai_agentic
+#: model:ir.module.module,summary:base.module_ai_agentic
+msgid ""
+"A powerful suite of AI tools and agents integrated directly into your Odoo "
+"environment"
+msgstr ""
+"Odoo ortamınıza doğrudan entegre edilmiş güçlü bir Yapay Zeka araçları ve "
+"aracıları paketi"
+
+#. module: ai_agentic
+#: model:ir.module.module,shortdesc:base.module_ai_agentic
+#: model:ir.ui.menu,name:ai_agentic.ai_menu_root
+msgid "AI"
+msgstr "Yapay Zeka"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_agent
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_agent_id
+msgid "AI Agent"
+msgstr "Yapay Zeka Aracısı"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_agent_source
+msgid "AI Agent Source"
+msgstr "Yapay Zeka Aracı Kaynağı"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_automation_trigger
+msgid "AI Automation Trigger"
+msgstr "Yapay Zeka Otomasyon Tetikleyicisi"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_automation_trigger_ids
+msgid "AI Automation Triggers"
+msgstr "Yapay Zeka Otomasyon Tetikleyicileri"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_session
+msgid "AI Session"
+msgstr "Yapay Zeka Oturumu"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_tool
+msgid "AI Tool"
+msgstr "Yapay Zeka Aracı"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid "AI Tool: Create or Update Automation"
+msgstr "Yapay Zeka Aracı: Otomasyon Oluştur veya Güncelle"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ir_actions_server_ai_run_automation
+msgid "AI Tool: Run Automation"
+msgstr "Yapay Zeka Aracı: Otomasyonu Çalıştır"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_list
+msgid "AI Tools"
+msgstr "Yapay Zeka Araçları"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ir_actions_server_view_form
+msgid "Actions"
+msgstr "Aksiyonlar"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_list.xml:0
+msgid "Add"
+msgstr "Ekle"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add Links"
+msgstr "Bağlantı Ekle"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add Sources"
+msgstr "Kaynak Ekleme"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Add a Link"
+msgstr "Bağlantı Ekle"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.js:0
+msgid "Add skills to expand what your agent can do."
+msgstr "Aracınızın yapabileceklerini genişletmek için beceriler ekleyin."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_panel_sources.js:0
+msgid ""
+"Add sources to give your agent the information it needs to answer accurately."
+msgstr ""
+"Aracınızın doğru yanıt vermesi için ihtiyaç duyduğu bilgileri sağlamak üzere "
+"kaynaklar ekleyin."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add sources to your AI Agent to get answers based on specific content."
+msgstr ""
+"Belirli içeriklere dayalı yanıtlar almak için AI Agent'ınıza kaynaklar "
+"ekleyin."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid ""
+"Add triggers to let your agent run automatically on a schedule or when key "
+"events happen."
+msgstr ""
+"Aracınızın bir programa göre veya önemli Etkinlikler gerçekleştiğinde "
+"otomatik olarak çalışmasını sağlamak için tetikleyiciler ekleyin."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Adding sources..."
+msgstr "Kaynak ekleme..."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "After Creation"
+msgstr "Oluşturma Sonrası"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "After Update"
+msgstr "Güncelleme Sonrası"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Agent"
+msgstr "Ajan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Agent Name"
+msgstr "Temsilci Adı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Agent Subtitle"
+msgstr "Aracı Alt Başlığı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/thread_actions_patch.js:0
+msgid "Agent configuration"
+msgstr "Aracı yapılandırması"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_base_automation__ai_agent_id
+msgid ""
+"Agent that runs the AI actions of this automation rule. Its tool calls are "
+"auto-confirmed and each run is kept in a chat for inspection."
+msgstr ""
+"Bu otomasyon kuralının Yapay Zeka eylemlerini çalıştıran aracı. Araç "
+"çağrıları otomatik olarak onaylanır ve her çalıştırma, inceleme için bir "
+"sohbette tutulur."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/command_palette.js:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_agent_action
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__agent_ids
+#: model:ir.ui.menu,name:ai_agentic.ai_agent_menu_action
+msgid "Agents"
+msgstr "Temsilciler"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_agent_action
+msgid "Agents help you manage and organize your AI operations."
+msgstr ""
+"Temsilciler, yapay zeka operasyonlarınızı yönetmenize ve düzenlemenize "
+"yardımcı olur."
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_action_prompt
+msgid "Ai Action Prompt"
+msgstr "YZ Eylem İstemi"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_next_trigger_date
+msgid "Ai Next Trigger Date"
+msgstr "YZ Sonraki Tetikleme Tarihi"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "All Models"
+msgstr "Tüm Modeller"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_allowed_agents.js:0
+msgid "Allow this Agent to ask for help to other Agents"
+msgstr "Bu Temsilcinin diğer Temsilcilerden yardım istemesine izin ver"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__architect
+msgid "Architect"
+msgstr "Mimar"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Archive"
+msgstr "Arşivle"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Archived"
+msgstr "Arşivlendi"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Are you sure that you want to archive this agent?"
+msgstr "Bu temsilciyi ar\\u015hive kaldırmak istediğinizden emin misiniz?"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Are you sure that you want to delete this agent?"
+msgstr "Bu temsilciyi silmek istediğinizden emin misiniz?"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__artist
+msgid "Artist"
+msgstr "Sanatçı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__automation_id
+msgid "Automation"
+msgstr "Otomasyon"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_base_automation
+msgid "Automation Rule"
+msgstr "Otomasyon Kuralları"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Automation Rule %(name)s"
+msgstr "Otomasyon Kuralı %(name)s"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__automation_ids
+msgid "Automation rules that run this agent by themselves."
+msgstr "Bu aracı kendiliğinden çalıştıran otomasyon kuralları."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid "Automation triggered!"
+msgstr "Otomasyon tetiklendi!"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__avatar_role
+msgid "Avatar Role"
+msgstr "Avatar Rolü"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Based on a Date Field"
+msgstr "Tarih Alanına Dayalı"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Buttons"
+msgstr "Butonlar"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Call the Agent"
+msgstr "Acenteyi Arayın"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_discuss_channel__from_ai_automation
+msgid "Channel opened by an automation rule or scheduled action."
+msgstr "Otomasyon kuralı veya zamanlanmış eylem tarafından açılan kanal."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "Close"
+msgstr "Kapat"
+
+#. module: ai_agentic
+#: model:ir.ui.menu,name:ai_agentic.ai_config_menu
+msgid "Configuration"
+msgstr "Ayarlar"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ai_agent_action_create
+msgid "Create Agent"
+msgstr "Aracı Oluştur"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_skill
+msgid ""
+"Create a skill that leverages instructions and tools to direct Odoo AI in "
+"assisting the user with their tasks."
+msgstr ""
+"Odoo Yapay Zeka'nın, kullanıcının görevlerine yardımcı olması için "
+"talimatlardan ve araçlardan yararlanan bir beceri oluşturun."
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_agent_action
+msgid "Create your first Agent!"
+msgstr "İlk Acentenizi oluşturun!"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_skill_action
+msgid "Create your first skill!"
+msgstr "İlk becerinizi oluşturun!"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Created a Trigger"
+msgstr "Bir Tetikleyici Oluşturuldu"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__create_uid
+msgid "Created by"
+msgstr "Tarafından oluşturuldu"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__create_date
+msgid "Created on"
+msgstr "Oluşturuldu"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "Custom Rules"
+msgstr "Özel Kurallar"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__custom_skill_ids
+msgid "Custom Skills"
+msgstr "Özel Beceriler"
+
+#. module: ai_agentic
+#: model:ir.actions.act_window,name:ai_agentic.ai_composer_action
+#: model:ir.ui.menu,name:ai_agentic.menu_ai_composer
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_tree
+msgid "Default Prompts"
+msgstr "Varsayılan İstemler"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid ""
+"Define your agent's operating framework:\n"
+"- Which role should it take?\n"
+"- What can it do?\n"
+"- How should it work?"
+msgstr ""
+"Temsilcinizin işleyiş çerçevesini tanımlayın:\n"
+"- Hangi rolü üstlenmeli?\n"
+"- Neler yapabilir?\n"
+"- Nasıl çalışmalı?"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Delete"
+msgstr "Sil"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__detective
+msgid "Detective"
+msgstr "Dedektif"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Disable"
+msgstr "Devre dışı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Discard"
+msgstr "İptal"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "Mesajlaşma Kanalı"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_tool__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ir_actions_server__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.xml:0
+msgid "Dropdown menu"
+msgstr "Aşağı Açılır Menü"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+msgid "Edit"
+msgstr "Düzenle"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "Explain to the Agent what they need to do..."
+msgstr "Acenteye ne yapmaları gerektiğini açıklayın..."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_icons.js:0
+msgid "File"
+msgstr "Dosya"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__from_ai_automation
+msgid "From AI Automation"
+msgstr "Yapay Zeka Otomasyonundan"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__headset
+msgid "Headset"
+msgstr "Kulaklık"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__hoodie
+msgid "Hoodie"
+msgstr "Sweatshirt"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "I need help to choose"
+msgstr "Seçim yapmak için yardıma ihtiyacım var"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_tool__id
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__id
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ir_actions_server__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Instructions"
+msgstr "Açıklamalar"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Interval"
+msgstr "Aralık"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__avatar_role
+msgid ""
+"Job role the agent depicts. Setting it redraws the avatar in the agent's own "
+"color."
+msgstr ""
+"Temsilcinin canlandırdığı iş rolü. Bu ayar, avatarı temsilcinin kendi "
+"renginde yeniden çizer."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "Key"
+msgstr "Anahtar"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Knowledge"
+msgstr "Bilgi Birikimi"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__prev_trigger_date
+msgid "Last Trigger Date"
+msgstr "Son Tetikleme Tarihi"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__write_uid
+msgid "Last Updated by"
+msgstr "Son Güncelleyen"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__write_date
+msgid "Last Updated on"
+msgstr "Son Güncelleme"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid ""
+"Let's create a new Trigger together, I'm not sure what setup is best for my "
+"use case."
+msgstr ""
+"Birlikte yeni bir Tetikleyici oluşturalım, durumum için en iyi ayarın ne "
+"olduğundan emin değilim."
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__librarian
+msgid "Librarian"
+msgstr "Kütüphaneci"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_icons.js:0
+msgid "Link"
+msgstr "Bağlantı"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Mail Template extra prompt"
+msgstr "Posta Şablonu ekstra istemi"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_agent.py:0
+msgid "My agent"
+msgstr "Temsilcim"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_tree
+msgid "Name"
+msgstr "Adı"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__next_trigger_date
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Next Trigger Date"
+msgstr "Sonraki Tetikleme Tarihi"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_composer_action
+msgid "No Default Prompts found!"
+msgstr "Varsayılan İstemler bulunamadı!"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_tool_action
+msgid "No Tools found!"
+msgstr "Araç bulunamadı!"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "No automation runs yet."
+msgstr "Henüz otomasyon çalıştırılmadı."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "No valid URLs found to process."
+msgstr "İşlenecek geçerli URL bulunamadı."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"No valid files to upload. Only PDF, Word, PowerPoint, Excel, Text, CSV, "
+"OpenDocument, and Markdown files are allowed."
+msgstr ""
+"Yüklenecek geçerli dosya yok. Yalnızca PDF, Word, PowerPoint, Excel, Metin, "
+"CSV, OpenDocument ve Markdown dosyalarına izin verilir."
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Not now"
+msgstr "Şimdi değil"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__file_sources_count
+msgid "Number of file sources"
+msgstr "Dosya kaynaklarının sayısı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "On a Schedule"
+msgstr "Zamanlanmış Olarak"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "On the Model"
+msgstr "Model Üzerinde"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Paste your links, one per line"
+msgstr "Bağlantılarınızı her satıra bir tane olacak şekilde yapıştırın"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Prompt"
+msgstr "İstem"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+msgid "Properties"
+msgstr "Özellikler"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Ran the trigger %(name)s"
+msgstr "Tetikleyici çalıştırıldı %(name)s"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__system_prompt_rendered
+msgid ""
+"Read-only rendering of the Markdown instructions, shown in the agent panel."
+msgstr ""
+"Temsilci panelinde gösterilen, Markdown talimatların salt okunur görünümü."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.xml:0
+msgid "Remove"
+msgstr "Kaldır"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__system_prompt_rendered
+msgid "Rendered Instructions"
+msgstr "Oluşturulmuş Talimatlar"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Reprocess"
+msgstr "Yeniden işleme"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_panel_sources.xml:0
+msgid "Restrict answers to Sources"
+msgstr "Yanıtları Kaynaklarla sınırla"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Retry"
+msgstr "Yeniden Denemek"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Rule Name"
+msgstr "Kural Adı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.xml:0
+msgid "Run"
+msgstr "Çalıştır"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run automatically at a set frequency, e.g. on Mondays 8AM"
+msgstr ""
+"Belirli bir sıklıkta otomatik olarak çalıştır, örn. Pazartesi günleri saat "
+"08:00'de"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run once per record, when a specific date is reached"
+msgstr "Belirli bir tarihe ulaşıldığında, kayıt başına bir kez çalıştır"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Run this automation now?"
+msgstr "Bu otomasyonu şimdi çalıştır?"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run whenever a new record is added"
+msgstr "Yeni bir kayıt eklendiğinde çalıştır"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run whenever a specific field gets updated"
+msgstr "Belirli bir alan güncellendiğinde çalıştır"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_thinking_text:ai_agentic.ir_actions_server_ai_run_automation
+msgid "Running the automation"
+msgstr "Otomasyon çalışıyor"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__sales
+msgid "Sales"
+msgstr "Satış"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Save"
+msgstr "Kaydet"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Select an action..."
+msgstr "Bir eylem seçin..."
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ir_actions_server
+msgid "Server Action"
+msgstr "Sunucu İşlemi"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_search
+msgid "Skill"
+msgstr "Yetenek"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_skill_action
+#: model:ir.ui.menu,name:ai_agentic.ai_skill_menu_action
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+msgid "Skills"
+msgstr "Yetenekler"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__custom_skill_ids
+msgid "Skills configured by the user, excluding built-in native skills."
+msgstr "Kullanıcı tarafından yapılandırılan, yerel beceriler hariç yetenekler."
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_skill_action
+msgid "Skills help you manage and organize your AI operations."
+msgstr ""
+"Beceriler, Yapay Zeka işlemlerinizi yönetmenize ve organize etmenize "
+"yardımcı olur."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"Some URLs are invalid and were skipped. URLs must start with http://, "
+"https://, or ftp://"
+msgstr ""
+"Bazı URL'ler geçersizdir ve atlanmıştır. URL'ler http://, https:// veya "
+"ftp:// ile başlamalıdır"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"Some files have invalid formats and were skipped: %s. Only PDF, Word, "
+"PowerPoint, Excel, Text, CSV, and OpenDocument files are allowed."
+msgstr ""
+"Bazı dosyalar geçersiz biçimlere sahiptir ve atlanmıştır: %s. Yalnızca PDF, "
+"Word, PowerPoint, Excel, Metin, CSV ve OpenDocument dosyalarına izin verilir."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Sources"
+msgstr "Kaynaklar"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_allowed_agents.xml:0
+msgid "Subagents"
+msgstr "Alt temsilciler"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+msgid "Summarize the chatter"
+msgstr "Sohbeti özetleyin"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "Summarize what this skill does"
+msgstr "Bu becerinin ne yaptığını özetleyin"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "System Rules"
+msgstr "Sistem Kuralları"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_composer_action
+msgid ""
+"Those are used to configure when to call a specific agent, or to add an "
+"extra prompt to your request."
+msgstr ""
+"Bunlar, belirli bir temsilcinin ne zaman aranacağını yapılandırmak veya "
+"talebinize ekstra bir istem eklemek için kullanılır."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_list
+msgid "Title"
+msgstr "Başlık"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_native_skills.xml:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_tool_action
+#: model:ir.ui.menu,name:ai_agentic.ai_tool_menu_action
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "Tools"
+msgstr "Araçlar"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_tool_action
+msgid ""
+"Tools are the specific actions an AI agent can take in your database (like \n"
+"                generating an image or updating a record) when called by an "
+"Agent."
+msgstr ""
+"Araçlar, bir Temsilci tarafından arandığında yapay zeka temsilcisinin "
+"veritabanınızda (görsel oluşturmak veya kayıt güncellemek gibi) "
+"gerçekleştirebileceği belirli eylemlerdir."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__automation_ids
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "Triggers"
+msgstr "Tetikleyiciler"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Unarchive"
+msgstr "Arşivden geri al"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Unread"
+msgstr "Okunmamış"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Updated a Trigger"
+msgstr "Tetikleyici güncellendi"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Upload a File"
+msgstr "Dosya Yükleme"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_tool_view_search
+msgid "Use in AI is set"
+msgstr "Yapay zekada kullanım ayarlandı"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "When should your agent be triggered?"
+msgstr "Temsilciniz ne zaman tetiklenmeli?"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "When users need to"
+msgstr "Kullanıcılar ihtiyaç duyduğunda"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__worker
+msgid "Worker"
+msgstr "İşçi"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_thinking_text:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid "Working on your automation"
+msgstr "Otomasyonunuz üzerinde çalışılıyor"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Write your prompt..."
+msgstr "İsteğinizi yazın..."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "e.g. Chat with customers"
+msgstr "Örn. Müşterilerle sohbet"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "e.g. Get tips to close more sales"
+msgstr "Örn. Daha fazla satış yapmak için ipuçları alın"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "e.g. SDR Advisor"
+msgstr "örneğin SDR Danışmanı"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+msgid "e.g. write a one paragraph summary of the chatter conversation"
+msgstr "Örneğin, sohbetin bir paragraflık özetini yazın"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "has run %s"
+msgstr "çalıştırıldı %s"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "self-updated its configuration"
+msgstr "yapılandırmasını kendisi güncelledi"
+
+#~ msgid "Model"
+#~ msgstr "Model"
+
+#~ msgid "Providers"
+#~ msgstr "Sağlayıcılar"
+
+#~ msgid "Settings"
+#~ msgstr "Ayarlar"
+
+#~ msgid ""
+#~ "<i class=\"oi me-2\" data-icon=\"schedule\"/>\n"
+#~ "                            <span>Processing your sources, it might take "
+#~ "a few minutes...</span>"
+#~ msgstr ""
+#~ "<i class=\"oi me-2\" data-icon=\"schedule\"/>\n"
+#~ "                            <span>Kaynaklarınızı işlemek birkaç "
+#~ "dakikanızı alabilir...</span>"
+
+#~ msgid ""
+#~ "<span class=\"me-1\">Refresh</span>\n"
+#~ "                            <i class=\"oi me-1\" data-icon=\"refresh\"/>"
+#~ msgstr ""
+#~ "<span class=\"me-1\">Yenile</span>\n"
+#~ "                            <i class=\"oi me-1\" data-icon=\"refresh\"/>"

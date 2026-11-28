@@ -1,0 +1,224 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * website_studio
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:59+0000\n"
+"PO-Revision-Date: 2026-11-01 11:33+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"website_studio/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: website_studio
+#: model:ir.module.module,description:base.module_website_studio
+msgid ""
+"\n"
+"Studio - Customize Odoo\n"
+"=======================\n"
+"\n"
+"This addon allows the user to display all the website forms linked to a "
+"certain\n"
+"model. Furthermore, you can create a new website form or edit an existing "
+"one.\n"
+"\n"
+msgstr ""
+"\n"
+"Studio - ປັບແຕ່ງ Odoo\n"
+"=======================\n"
+"\n"
+"ສ່ວນເສີມນີ້ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ສະແດງທຸກແບບຟອມເວັບໄຊທ໌ທີ່ເຊື່ອມໂຍງກັບໂມເດວໃດໜຶ່ງ.\n"
+"ນອກຈາກນັ້ນ, ທ່ານຍັງສາມາດສ້າງແບບຟອມເວັບໄຊທ໌ໃໝ່ ຫຼື ແກ້ໄຂແບບຟອມທີ່ມີຢູ່ແລ້ວໄດ້.\n"
+"\n"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.website_controller_page_form_dialog
+msgid "<span class=\"bg-300 align-self-baseline\">/model/</span>"
+msgstr "<span class=\"bg-300 align-self-baseline\">/model/</span>"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_form_field_name
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                            <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">ຊື່</span>\n"
+"                                            <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.website_controller_page_form_dialog
+msgid "<span invisible=\"name_slugified\" class=\"bg-300\">...</span>"
+msgstr "<span invisible=\"name_slugified\" class=\"bg-300\">...</span>"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.website_controller_page_form_dialog
+msgid "Advanced"
+msgstr "ຂັ້ນສູງ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.website_controller_page_form_dialog
+msgid "Basic parameters"
+msgstr "ຄ່າກຳນົດພື້ນຖານ"
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/plugins/form_option_plugin.js:0
+msgid "Create %s"
+msgstr "ສ້າງ %s"
+
+#. module: website_studio
+#: model:ir.model.fields,field_description:website_studio.field_website_controller_page__auto_single_page
+msgid "Create Single Page"
+msgstr "ສ້າງໜ້າດ່ຽວ"
+
+#. module: website_studio
+#: model:ir.model.fields,field_description:website_studio.field_website_controller_page__use_menu
+msgid "Create Website Menu"
+msgstr "ສ້າງເມນູເວັບໄຊທ໌"
+
+#. module: website_studio
+#: model:ir.model.fields,field_description:website_studio.field_website_controller_page__display_name
+msgid "Display Name"
+msgstr "ຊື່ທີ່ສະແດງ"
+
+#. module: website_studio
+#: model:ir.module.module,summary:base.module_website_studio
+msgid "Display Website Elements in Studio"
+msgstr "ສະແດງອົງປະກອບເວັບໄຊທ໌ໃນ Studio"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_record_page
+msgid "Drag building blocks to customize the footer of single record pages"
+msgstr "ລາກບລັອກສ້າງເພື່ອປັບແຕ່ງສ່ວນທ້າຍຂອງໜ້າບັນທຶກດ່ຽວ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_record_page
+msgid "Drag building blocks to customize the header of single record pages"
+msgstr "ລາກບລັອກສ້າງເພື່ອປັບແຕ່ງສ່ວນຫົວຂອງໜ້າບັນທຶກດ່ຽວ"
+
+#. module: website_studio
+#. odoo-python
+#: code:addons/website_studio/models/website_controller_page.py:0
+msgid "Drag building blocks to edit the website description of this record."
+msgstr "ລາກບລັອກສ້າງເພື່ອແກ້ໄຂຄຳອະທິບາຍເວັບໄຊທ໌ຂອງບັນທຶກນີ້."
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.website_controller_page_form_dialog
+msgid "Exposed model"
+msgstr "ໂມເດວທີ່ສະແດງອອກ"
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/plugins/form_option.xml:0
+msgid "Form Access"
+msgstr "ການເຂົ້າເຖິງແບບຟອມ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.listing_layout_switcher
+msgid "Grid"
+msgstr "ຕາໜ່າງ"
+
+#. module: website_studio
+#: model:ir.model.fields,field_description:website_studio.field_website_controller_page__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_studio
+#: model:ir.model.fields,help:website_studio.field_website_controller_page__auto_single_page
+msgid "If checked, a single page will be created along with your listing page"
+msgstr "ຖ້າໝາຍຕິກ, ໜ້າດ່ຽວຈະຖືກສ້າງຂຶ້ນພ້ອມກັບໜ້າລາຍການຂອງທ່ານ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.listing_layout_switcher
+msgid "List"
+msgstr "ລາຍການ"
+
+#. module: website_studio
+#: model:ir.model,name:website_studio.model_website_controller_page
+msgid "Model Page"
+msgstr "ໜ້າໂມເດວ"
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/editor_tabs.js:0
+msgid "Model Pages"
+msgstr "ໜ້າໂມເດວ"
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/plugins/form_option.xml:0
+msgid "More models"
+msgstr "ໂມເດວເພີ່ມເຕີມ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_listing
+msgid "Search"
+msgstr "ຄົ້ນຫາ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_listing
+msgid "Search..."
+msgstr "ຄົ້ນຫາ..."
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/plugins/form_option_plugin.js:0
+msgid "Select model"
+msgstr "ເລືອກໂມເດວ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_form_field_name
+msgid "Submit"
+msgstr "ສົ່ງ"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.website_controller_page_form_dialog
+msgid "URL"
+msgstr "URL"
+
+#. module: website_studio
+#: model:ir.model.fields,field_description:website_studio.field_website_controller_page__name
+msgid "View Name"
+msgstr "ຊື່ມຸມມອງ"
+
+#. module: website_studio
+#. odoo-python
+#: code:addons/website_studio/models/website_controller_page.py:0
+msgid "Website Description"
+msgstr "ຄຳອະທິບາຍເວັບໄຊທ໌"
+
+#. module: website_studio
+#: model:ir.module.module,shortdesc:base.module_website_studio
+msgid "Website Studio"
+msgstr "Website Studio"
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/plugins/form_option.xml:0
+msgid ""
+"Will be activated on save. Deactivate this if you do not want forms about "
+"this model."
+msgstr ""
+"ຈະຖືກເປີດນຳໃຊ້ເມື່ອບັນທຶກ. ປິດການນຳໃຊ້ນີ້ ຖ້າທ່ານບໍ່ຕ້ອງການແບບຟອມກ່ຽວກັບໂມເດວນີ້."
+
+#. module: website_studio
+#. odoo-javascript
+#: code:addons/website_studio/static/src/editor_tabs.js:0
+msgid "You cannot add pages for abstract model %(model_name)s (%(model)s)"
+msgstr "ທ່ານບໍ່ສາມາດເພີ່ມໜ້າສຳລັບໂມເດວແບບນາມມະທຳ %(model_name)s (%(model)s) ໄດ້"
+
+#. module: website_studio
+#: model_terms:ir.ui.view,arch_db:website_studio.default_listing
+msgid "found)"
+msgstr "ພົບ)"

@@ -1,0 +1,1931 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * planning_field_service
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 17:47+0000\n"
+"PO-Revision-Date: 2026-11-21 09:24+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"planning_field_service/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/components/planned_date_range_with_allocated_hours/planning_date_range_with_allocated_hours.js:0
+msgid "%(allocatedHoursFormatted)s + %(breakTimeFormatted)s break"
+msgstr "%(allocatedHoursFormatted)s + %(breakTimeFormatted)s pauză"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "%(display_name)s (%(partner_city)s)"
+msgstr "%(display_name)s (%(partner_city)s)"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "%(employee)s requested a replacement for this shift."
+msgstr "%(employee)s a solicitat înlocuirea acestui schimb."
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid "<b>Create a shift</b><br/><i>Open the form to enter shift details.</i>"
+msgstr ""
+"<b>Creează un schimb</b><br/><i>Deschide formularul pentru a introduce "
+"detaliile schimbului.</i>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_shift_ics_description_inherit
+msgid "<b>Customer:</b>"
+msgstr "<b>Client:</b>"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid ""
+"<b>Mark the shift as complete</b><br/><i>Close the shift once the work is "
+"finished.</i>"
+msgstr ""
+"<b>Marchează schimbul ca finalizat</b><br/><i>Închide schimbul după "
+"terminarea lucrării.</i>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_shift_ics_description_inherit
+msgid "<b>Phone:</b>"
+msgstr "<b>Telefon:</b>"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid ""
+"<b>Publish the shift</b><br/><i>This officially schedules the shift and "
+"makes it visible to technicians.</i>"
+msgstr ""
+"<b>Publică schimbul</b><br/><i>Astfel, schimbul este planificat oficial și "
+"devine vizibil tehnicienilor.</i>"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid ""
+"<b>Select the customer</b><br/><i>Add an address to automatically generate "
+"directions.</i>"
+msgstr ""
+"<b>Selectează clientul</b><br/><i>Adaugă o adresă pentru a genera automat "
+"indicațiile de deplasare.</i>"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid ""
+"<b>Select the shift</b><br/><i>You can view the details of the shift.</i>"
+msgstr ""
+"<b>Selectează schimbul</b><br/><i>Poți consulta detaliile schimbului.</i>"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid ""
+"<b>Start managing your onsite shifts</b><br/><i>Everything begins here.</i>"
+msgstr ""
+"<b>Începe să gestionezi schimburile la sediul clientului</b><br/><i>Totul "
+"începe aici.</i>"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/js/tours/planning_field_service_tour.js:0
+msgid ""
+"<b>Start onsite</b><br/><i>Start the shift when you arrive at the customer "
+"location.</i>"
+msgstr ""
+"<b>Începe intervenția la sediu</b><br/><i>Pornește schimbul când ajungi la "
+"locația clientului.</i>"
+
+#. module: planning_field_service
+#: model:mail.template,body_html:planning_field_service.mail_template_data_intervention_details
+msgid ""
+"<div>\n"
+"    <t t-set=\"date_begin\" t-value=\"format_datetime(object.start_datetime, "
+"dt_format='MMM d', tz=object.partner_id.tz, lang_code=object.partner_id.lang)"
+"\"></t>\n"
+"    <t t-set=\"time_begin\" t-value=\"format_time(object.start_datetime, "
+"time_format='short', tz=object.partner_id.tz, "
+"lang_code=object.partner_id.lang)\"></t>\n"
+"    <t t-set=\"date_end\" t-value=\"format_datetime(object.end_datetime, "
+"dt_format='MMM d', tz=object.partner_id.tz, lang_code=object.partner_id.lang)"
+"\"></t>\n"
+"    <t t-set=\"time_end\" t-value=\"format_time(object.end_datetime, "
+"time_format='short', tz=object.partner_id.tz, "
+"lang_code=object.partner_id.lang)\"></t>\n"
+"\n"
+"    Dear <t t-out=\"object.partner_id.name or 'customer'\"></t>,<br><br>\n"
+"    <t t-if=\"date_begin and date_end\">\n"
+"        <t t-if=\"object.start_datetime.date() == object.end_datetime.date()"
+"\">\n"
+"            Your intervention is scheduled for <t t-out=\"date_begin or "
+"''\">Nov 17</t> from <t t-out=\"time_begin or ''\">8 AM</t> to <t t-"
+"out=\"time_end or ''\">10 AM</t>.\n"
+"        </t>\n"
+"        <t t-else=\"\">\n"
+"            Your intervention is scheduled from <t t-out=\"date_begin or "
+"''\">Nov 17</t> at <t t-out=\"time_begin or ''\">8 AM</t> to <t t-"
+"out=\"date_end or ''\">Nov 18</t> at <t t-out=\"time_end or ''\">10 AM</t>.\n"
+"        </t>\n"
+"    </t>\n"
+"    <t t-else=\"\">\n"
+"        Your intervention is scheduled.\n"
+"    </t>\n"
+"    <br><br>\n"
+"    Best regards,\n"
+"    <t t-if=\"user.signature\">\n"
+"        <br>\n"
+"        <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"><t t-"
+"out=\"user.signature or ''\">Mitchell Admin</t></div>\n"
+"    </t>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"    <t t-set=\"date_begin\" t-value=\"format_datetime(object.start_datetime, "
+"dt_format='MMM d', tz=object.partner_id.tz, lang_code=object.partner_id.lang)"
+"\"></t>\n"
+"    <t t-set=\"time_begin\" t-value=\"format_time(object.start_datetime, "
+"time_format='short', tz=object.partner_id.tz, "
+"lang_code=object.partner_id.lang)\"></t>\n"
+"    <t t-set=\"date_end\" t-value=\"format_datetime(object.end_datetime, "
+"dt_format='MMM d', tz=object.partner_id.tz, lang_code=object.partner_id.lang)"
+"\"></t>\n"
+"    <t t-set=\"time_end\" t-value=\"format_time(object.end_datetime, "
+"time_format='short', tz=object.partner_id.tz, "
+"lang_code=object.partner_id.lang)\"></t>\n"
+"\n"
+"    Bună ziua, <t t-out=\"object.partner_id.name or 'customer'\"></t>,<br>"
+"<br>\n"
+"    <t t-if=\"date_begin and date_end\">\n"
+"        <t t-if=\"object.start_datetime.date() == object.end_datetime.date()"
+"\">\n"
+"            Intervenția este programată pe <t t-out=\"date_begin or ''\">17 "
+"nov.</t>, între <t t-out=\"time_begin or ''\">08:00</t> și <t t-"
+"out=\"time_end or ''\">10:00</t>.\n"
+"        </t>\n"
+"        <t t-else=\"\">\n"
+"            Intervenția este programată din <t t-out=\"date_begin or ''\">17 "
+"nov.</t>, ora <t t-out=\"time_begin or ''\">08:00</t>, până la <t t-"
+"out=\"date_end or ''\">18 nov.</t>, ora <t t-out=\"time_end or ''\">10:00</t>"
+".\n"
+"        </t>\n"
+"    </t>\n"
+"    <t t-else=\"\">\n"
+"        Intervenția este programată.\n"
+"    </t>\n"
+"    <br><br>\n"
+"    Cu stimă,\n"
+"    <t t-if=\"user.signature\">\n"
+"        <br>\n"
+"        <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"><t t-"
+"out=\"user.signature or ''\">Mitchell Admin</t></div>\n"
+"    </t>\n"
+"</div>\n"
+"        "
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"arrow_back\"/>\n"
+"                                Back to Shift"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"arrow_back\"/>\n"
+"                                Înapoi la schimb"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+msgid ""
+"<i class=\"oi oi-fw o_button_icon text-success\" data-"
+"icon=\"sentiment_satisfied\" invisible=\"rating_avg &lt; 3.66\" "
+"title=\"Happy\"/>\n"
+"                    <i class=\"oi oi-fw o_button_icon text-warning\" data-"
+"icon=\"sentiment_neutral\" invisible=\"rating_avg &lt; 2.33 or rating_avg "
+"&gt;= 3.66\" title=\"Neutral\"/>\n"
+"                    <i class=\"oi oi-fw o_button_icon text-danger\" data-"
+"icon=\"sentiment_sad\" invisible=\"rating_avg &gt;= 2.33\" title=\"Unhappy\"/"
+">"
+msgstr ""
+"<i class=\"oi oi-fw o_button_icon text-success\" data-"
+"icon=\"sentiment_satisfied\" invisible=\"rating_avg &lt; 3.66\" "
+"title=\"Mulțumit\"/>\n"
+"                    <i class=\"oi oi-fw o_button_icon text-warning\" data-"
+"icon=\"sentiment_neutral\" invisible=\"rating_avg &lt; 2.33 or rating_avg "
+"&gt;= 3.66\" title=\"Neutru\"/>\n"
+"                    <i class=\"oi oi-fw o_button_icon text-danger\" data-"
+"icon=\"sentiment_sad\" invisible=\"rating_avg &gt;= 2.33\" "
+"title=\"Nemulțumit\"/>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid ""
+"<i class=\"oi\" data-icon=\"check\"/>\n"
+"                                Sign Report"
+msgstr ""
+"<i class=\"oi\" data-icon=\"check\"/>\n"
+"                                Semnează raportul"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid ""
+"<i class=\"oi\" data-icon=\"print\"/>\n"
+"                                Print"
+msgstr ""
+"<i class=\"oi\" data-icon=\"print\"/>\n"
+"                                Imprimă"
+
+#. module: planning_field_service
+#: model:mail.template,body_html:planning_field_service.mail_template_data_intervention_report
+msgid ""
+"<p>\n"
+"                Dear <t t-out=\"object.partner_id.name or 'Customer'\"></t>,"
+"<br><br>\n"
+"                Please find attached the field service report for the recent "
+"intervention. <br><br>\n"
+"                If you have any questions, please don't hesitate to contact "
+"us.<br><br>\n"
+"                Best regards,<br><br>\n"
+"            </p>\n"
+"        "
+msgstr ""
+"<p>\n"
+"                Bună ziua, <t t-out=\"object.partner_id.name or 'Customer'\">"
+"</t>,<br><br>\n"
+"                Găsești atașat raportul de servicii pe teren pentru "
+"intervenția recentă. <br><br>\n"
+"                Dacă ai întrebări, nu ezita să ne contactezi.<br><br>\n"
+"                Toate cele bune,<br><br>\n"
+"            </p>\n"
+"        "
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "<small class=\"text-muted\">Customer</small>"
+msgstr "<small class=\"text-muted\">Client</small>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "<small class=\"text-muted\">Technicians</small>"
+msgstr "<small class=\"text-muted\">Tehnicieni</small>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+msgid "<span class=\"o_stat_text text-wrap\">Customer Preview</span>"
+msgstr "<span class=\"o_stat_text text-wrap\">Previzualizare client</span>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+msgid "<span class=\"o_stat_text\">Rating</span>"
+msgstr "<span class=\"o_stat_text\">Evaluare</span>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid ""
+"<span style=\"                             font-size: "
+"10px;                             color: #fff;                             "
+"text-transform: uppercase;                             text-align: "
+"center;                             font-weight: bold; line-height: "
+"20px;                             transform: "
+"rotate(45deg);                             width: 100px; height: auto; "
+"display: block;                             background: "
+"green;                             position: "
+"absolute;                             top: 19px; right: -21px; left: "
+"auto;                             padding: 0;\">\n"
+"                            Signed\n"
+"                        </span>"
+msgstr ""
+"<span style=\"                             font-size: "
+"10px;                             color: #fff;                             "
+"text-transform: uppercase;                             text-align: "
+"center;                             font-weight: bold; line-height: "
+"20px;                             transform: rotate(45deg)"
+";                             width: 100px; height: auto; display: "
+"block;                             background: "
+"green;                             position: "
+"absolute;                             top: 19px; right: -21px; left: "
+"auto;                             padding: 0;\">\n"
+"                            Semnat\n"
+"                        </span>"
+
+#. module: planning_field_service
+#: model_terms:web_tour.tour,rainbow_man_message:planning_field_service.planning_field_service_tour
+msgid ""
+"<span><b>You're all set!</b><br>You're ready to manage your shifts.\n"
+"        </span>"
+msgstr ""
+"<span><b>Totul este pregătit!</b><br>Ești gata să-ți gestionezi "
+"schimburile.\n"
+"        </span>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid "<strong>Customer: </strong>"
+msgstr "<strong>Client: </strong>"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid "<strong>Technician: </strong>"
+msgstr "<strong>Tehnician: </strong>"
+
+#. module: planning_field_service
+#: model:mail.template,body_html:planning_field_service.rating_shift_request_email_template
+msgid ""
+"<t t-set=\"access_token\" t-value=\"object._rating_get_access_token()\"></"
+"t>\n"
+"            <t t-set=\"partner\" t-value=\"object._rating_get_partner()\"></"
+"t>\n"
+"            <t t-set=\"date_start\" t-"
+"value=\"format_datetime(object.start_datetime, dt_format='MMM d', "
+"tz=partner.tz, lang_code=partner.lang)\"></t>\n"
+"            <t t-set=\"date_end\" t-"
+"value=\"format_datetime(object.end_datetime, dt_format='MMM d', "
+"tz=partner.tz, lang_code=partner.lang)\"></t>\n"
+"            <div>\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" "
+"style=\"width:100%; margin:0;\">\n"
+"                    <tbody>\n"
+"                        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"                            Hello <t t-out=\"partner.name or ''\">Brandon "
+"Freeman</t>,<br><br>\n"
+"                            Please take a moment to rate your experience "
+"with the field service intervention on <t t-out=\"date_end or date_start or "
+"''\">Nov 25</t>.\n"
+"                        </td></tr>\n"
+"                        <tr><td style=\"text-align: center;\">\n"
+"                            <table border=\"0\" cellpadding=\"0\" "
+"cellspacing=\"0\" style=\"width:100%; margin: 32px 0px 32px 0px; display: "
+"inline-table;\">\n"
+"                                <tr><td style=\"font-size: 14px; text-"
+"align:center;\">\n"
+"                                    <strong>How satisfied were you with the "
+"intervention?</strong><br>\n"
+"                                    <span style=\"text-color: "
+"#888888\">(click one of the smileys below to let us know)</span>\n"
+"                                </td></tr>\n"
+"                                <tr><td style=\"font-size: 14px;\">\n"
+"                                    <table style=\"width:100%;text-"
+"align:center;margin-top:2rem;\">\n"
+"                                        <tr>\n"
+"                                            <td>\n"
+"                                                <a t-attf-href=\"/rate/"
+"{{ access_token }}/5\" t-att-class=\"'pe-none' if "
+"object._rating_get_operator() else ''\">\n"
+"                                                    <img alt=\"Happy\" "
+"src=\"/rating/static/src/img/rating_5.png\" title=\"Happy\">\n"
+"                                                </a>\n"
+"                                            </td>\n"
+"                                            <td>\n"
+"                                                <a t-attf-href=\"/rate/"
+"{{ access_token }}/3\" t-att-class=\"'pe-none' if "
+"object._rating_get_operator() else ''\">\n"
+"                                                    <img alt=\"Neutral\" "
+"src=\"/rating/static/src/img/rating_3.png\" title=\"Neutral\">\n"
+"                                                </a>\n"
+"                                            </td>\n"
+"                                            <td>\n"
+"                                                <a t-attf-href=\"/rate/"
+"{{ access_token }}/1\" t-att-class=\"'pe-none' if "
+"object._rating_get_operator() else ''\">\n"
+"                                                    <img alt=\"Unhappy\" "
+"src=\"/rating/static/src/img/rating_1.png\" title=\"Unhappy\">\n"
+"                                                </a>\n"
+"                                            </td>\n"
+"                                        </tr>\n"
+"                                    </table>\n"
+"                                </td></tr>\n"
+"                            </table>\n"
+"                        </td></tr>\n"
+"                        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"                            We appreciate your feedback. It helps us "
+"continuously improve.\n"
+"                        </td></tr>\n"
+"                    </tbody>\n"
+"                </table>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<t t-set=\"access_token\" t-value=\"object._rating_get_access_token()\"></t>"
+"\n"
+"            <t t-set=\"partner\" t-value=\"object._rating_get_partner()\"></"
+"t>\n"
+"            <t t-set=\"date_start\" t-value=\"format_datetime"
+"(object.start_datetime, dt_format='MMM d', tz=partner.tz, "
+"lang_code=partner.lang)\"></t>\n"
+"            <t t-set=\"date_end\" t-value=\"format_datetime"
+"(object.end_datetime, dt_format='MMM d', tz=partner.tz, "
+"lang_code=partner.lang)\"></t>\n"
+"            <div>\n"
+"                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" "
+"style=\"width:100%; margin:0;\">\n"
+"                    <tbody>\n"
+"                        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"                            Bună ziua, <t t-out=\"partner.name or ''\">"
+"Brandon Freeman</t>,<br><br>\n"
+"                            Vă rugăm să evaluați intervenția de service din "
+"data de <t t-out=\"date_end or date_start or ''\">25 nov.</t>.\n"
+"                        </td></tr>\n"
+"                        <tr><td style=\"text-align: center;\">\n"
+"                            <table border=\"0\" cellpadding=\"0\" "
+"cellspacing=\"0\" style=\"width:100%; margin: 32px 0px 32px 0px; display: "
+"inline-table;\">\n"
+"                                <tr><td style=\"font-size: 14px; text-"
+"align:center;\">\n"
+"                                    <strong>Cât de mulțumit(ă) ați fost de "
+"intervenție?</strong><br>\n"
+"                                    <span style=\"text-color: #888888\">"
+"(selectați unul dintre emoticoanele de mai jos)</span>\n"
+"                                </td></tr>\n"
+"                                <tr><td style=\"font-size: 14px;\">\n"
+"                                    <table style=\"width:100%;text-"
+"align:center;margin-top:2rem;\">\n"
+"                                        <tr>\n"
+"                                            <td>\n"
+"                                                <a t-attf-href=\"/rate/{{ "
+"access_token }}/5\" t-att-class=\"'pe-none' if object._rating_get_operator() "
+"else ''\">\n"
+"                                                    <img alt=\"Mulțumit\" "
+"src=\"/rating/static/src/img/rating_5.png\" title=\"Mulțumit\">\n"
+"                                                </a>\n"
+"                                            </td>\n"
+"                                            <td>\n"
+"                                                <a t-attf-href=\"/rate/{{ "
+"access_token }}/3\" t-att-class=\"'pe-none' if object._rating_get_operator() "
+"else ''\">\n"
+"                                                    <img alt=\"Neutru\" "
+"src=\"/rating/static/src/img/rating_3.png\" title=\"Neutru\">\n"
+"                                                </a>\n"
+"                                            </td>\n"
+"                                            <td>\n"
+"                                                <a t-attf-href=\"/rate/{{ "
+"access_token }}/1\" t-att-class=\"'pe-none' if object._rating_get_operator() "
+"else ''\">\n"
+"                                                    <img alt=\"Nemulțumit\" "
+"src=\"/rating/static/src/img/rating_1.png\" title=\"Nemulțumit\">\n"
+"                                                </a>\n"
+"                                            </td>\n"
+"                                        </tr>\n"
+"                                    </table>\n"
+"                                </td></tr>\n"
+"                            </table>\n"
+"                        </td></tr>\n"
+"                        <tr><td valign=\"top\" style=\"font-size: 14px;\">\n"
+"                            Apreciem feedbackul dvs. Acesta ne ajută să ne "
+"îmbunătățim continuu.\n"
+"                        </td></tr>\n"
+"                    </tbody>\n"
+"                </table>\n"
+"            </div>\n"
+"        "
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__access_warning
+msgid "Access warning"
+msgstr "Avertizare acces"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_needaction
+msgid "Action Needed"
+msgstr "Intervenție necesară"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_ids
+msgid "Activities"
+msgstr "Activități"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Activitate Excepție Decorare"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.mail_activity_plan_action_config_field_service_plan
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_plans_ids
+#: model:ir.ui.menu,name:planning_field_service.project_field_service_menu_mail_activity_plan
+msgid "Activity Plans"
+msgstr "Planuri de activitate"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_state
+msgid "Activity State"
+msgstr "Stare activitate"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Pictograma tipului de activitate"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.mail_activity_type_action_config_field_service_types
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_activity_type
+msgid "Activity Types"
+msgstr "Tipuri de activitate"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.mail_activity_plan_action_config_field_service_plan
+msgid ""
+"Activity plans are used to assign a list of activities in just a few clicks\n"
+"                    (e.g. \"Progress Report\", \"Stand-up Meeting\", ...)"
+msgstr ""
+"Planurile de activitate sunt folosite pentru a atribui o listă de activități "
+"în doar câteva clicuri\n"
+"                    (de ex. „Raport de progres”, „Întâlnire rapidă”, ...)"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.mail_followers_edit_action_from_planning_slot
+msgid "Add/Remove Followers"
+msgstr "Adăugați/Eliminați Urmăritori"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_address
+msgid "Address (without name)"
+msgstr "Adresă (fără nume)"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+#: model:ir.ui.menu,name:planning_field_service.planning_menu_planning_all
+msgid "All"
+msgstr "Tot"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__allocated_hours
+msgid "Allocated Time"
+msgstr "Timp Alocat"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_appliance_tech
+msgid "Appliance Technician"
+msgstr "Tehnician electrocasnice"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/fields/field_service_slot_status_bar.js:0
+msgid "Are you sure you want to mark this shift as complete?"
+msgstr "Sigur dorești să marchezi acest schimb ca finalizat?"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_attachment_count
+msgid "Attachment Count"
+msgstr "Număr atașamente"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_avg
+msgid "Average Rating"
+msgstr "Rating mediu"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__break_time
+msgid "Break Time"
+msgstr "Timp de pauză"
+
+#. module: planning_field_service
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_maps_by_resource
+msgid "By Resource"
+msgstr "Prin Resursă"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_carpenter
+msgid "Carpenter"
+msgstr "Dulgher"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_city
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_city
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "City"
+msgstr "Localitate"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "Close"
+msgstr "Închide"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_res_company
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__company_id
+msgid "Company"
+msgstr "Companie"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_base_document_layout
+msgid "Company Document Layout"
+msgstr "Aspect document companie"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/components/planning_popover_footer/planning_popover_footer.xml:0
+#: code:addons/planning_field_service/static/src/fields/field_service_slot_status_bar.js:0
+#: code:addons/planning_field_service/static/src/views/planning_calendar/common/planning_calendar_common_popover.xml:0
+#: code:addons/planning_field_service/static/src/views/planning_kanban/planning_slot_kanban_button.xml:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form_in_gantt
+msgid "Complete"
+msgstr "Completat"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_calendar/common/planning_calendar_common_popover.js:0
+#: code:addons/planning_field_service/static/src/views/planning_field_service_map/planning_field_service_map_renderer.js:0
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+#: code:addons/planning_field_service/static/src/views/planning_kanban/planning_slot_kanban_button.js:0
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_slot__state__4_completed
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Completed"
+msgstr "Finalizat"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_res_config_settings
+msgid "Config Settings"
+msgstr "Setări de configurare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_res_config_settings__field_service_confirmation_email
+msgid "Confirmation Email"
+msgstr "E-mail de confirmare"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_res_partner
+msgid "Contact"
+msgstr "Persoană de contact"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_country_id
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_country_id
+msgid "Country"
+msgstr "Țară"
+
+#. module: planning_field_service
+#: model:ir.model,website_form_label:planning_field_service.model_res_partner
+msgid "Create a Customer"
+msgstr "Creează un client"
+
+#. module: planning_field_service
+#: model:ir.model,website_form_label:planning_field_service.model_planning_slot
+msgid "Create a Shift"
+msgstr "Creează o tură"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.mail_activity_plan_action_config_field_service_plan
+msgid "Create a Shift Activity Plan"
+msgstr "Creează un plan de activități pentru schimb"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_id
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_id
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_card
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_map
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Customer"
+msgstr "Client"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__access_url
+msgid "Customer Portal URL"
+msgstr "URL Portal Clienți"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.rating_rating_action_planning_field_service
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_customer_ratings
+msgid "Customer Ratings"
+msgstr "Evaluări client"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_state_id
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_state_id
+msgid "Customer State"
+msgstr "Statul clientului"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_shift_ics_description_inherit
+msgid "Customer:"
+msgstr "Client:"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_map
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "Date"
+msgstr "Dată"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_live_map/planning_field_service_live_map_renderer.xml:0
+msgid "Debug"
+msgstr "Depanare"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_decorator
+msgid "Decorator"
+msgstr "Decorator"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__role_id
+msgid ""
+"Define the roles your resources will perform (e.g. Chef, Bartender, Waiter). "
+"Create open shifts based on the roles needed for a mission, then assign "
+"those shifts to available resources."
+msgstr ""
+"Definește rolurile îndeplinite de resursele tale (de ex. bucătar, barman, "
+"ospătar). Creează schimburi deschise în funcție de rolurile necesare unei "
+"misiuni, apoi atribuie-le resurselor disponibile."
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer.xml:0
+msgid "Depart at"
+msgstr "Plecare la"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_base_document_layout__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_ir_ui_menu__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_mail_template__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_send__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_report_planning_field_service_worksheet_custom__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_res_company__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_res_partner__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_res_users__display_name
+#: model:ir.model.fields,field_description:planning_field_service.field_resource_resource__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer.xml:0
+msgid "Distance"
+msgstr "Distanță"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__travel_distance_in
+msgid "Distance from previous shift (or work location) to this shift."
+msgstr "Distanța de la schimbul anterior (sau locul de muncă) la acest schimb."
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__travel_distance_out
+msgid "Distance from this shift to the next (or work location)."
+msgstr "Distanța de la acest schimb la următorul (sau locul de muncă)."
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer.xml:0
+msgid "Duration"
+msgstr "Durată"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_electrician
+msgid "Electrician"
+msgstr "Electrician"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_mail_template
+#: model_terms:ir.ui.view,arch_db:planning_field_service.res_config_settings_view_form
+msgid "Email Template"
+msgstr "Șablon email"
+
+#. module: planning_field_service
+#: model:mail.template,description:planning_field_service.mail_template_data_intervention_report
+msgid "Email sent when the shift is completed."
+msgstr "E-mail trimis la finalizarea schimbului."
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_form_planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_search_planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_tree_planning_field_service
+msgid "Employee"
+msgstr "Angajat"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__end_datetime
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_live_map
+msgid "End Date"
+msgstr "Dată sfârșit"
+
+#. module: planning_field_service
+#: model:ir.module.module,shortdesc:base.module_planning_field_service
+#: model:portal.entry,name:planning_field_service.portal_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_home_menu_planning_field_service
+msgid "Field Service"
+msgstr "Munca de teren"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_res_company__field_service_confirmation_email
+msgid "Field Service Confirmation Email"
+msgstr "E-mail de confirmare pentru servicii pe teren"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_res_config_settings__field_service_confirmation_mail_template_id
+msgid "Field Service Confirmation Email Template"
+msgstr "Șablon de e-mail de confirmare pentru servicii pe teren"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_res_company__field_service_confirmation_mail_template_id
+msgid "Field Service Confirmation Mail Template"
+msgstr "Șablon de mesaj de confirmare pentru servicii pe teren"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_res_config_settings__rating_shift_request_mail_template_id
+msgid "Field Service Intervention Customer Rating Mail Template"
+msgstr "Șablon de mesaj pentru evaluarea intervenției de către client"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+#: model:ir.actions.report,name:planning_field_service.intervention_report
+#: model:ir.model,name:planning_field_service.model_report_planning_field_service_worksheet_custom
+#: model:mail.template,subject:planning_field_service.mail_template_data_intervention_report
+msgid "Field Service Report"
+msgstr "Raport Servicii pe teren"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid "Field Service Report -"
+msgstr "Raport servicii pe teren -"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Field Service Report - %(date)s"
+msgstr "Raport servicii pe teren - %(date)s"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Field Service Report - %s"
+msgstr "Raport servicii pe teren - %s"
+
+#. module: planning_field_service
+#: model:mail.template,name:planning_field_service.mail_template_data_intervention_report
+msgid "Field Service: Report"
+msgstr "Servicii pe teren: raport"
+
+#. module: planning_field_service
+#: model:mail.template,name:planning_field_service.rating_shift_request_email_template
+msgid "Field Service: Shift Rating Request"
+msgstr "Servicii pe teren: solicitare de evaluare a schimbului"
+
+#. module: planning_field_service
+#: model:mail.template,name:planning_field_service.mail_template_data_intervention_details
+msgid "Field Service: Shift Scheduled"
+msgstr "Servicii pe teren: schimb planificat"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_my_map
+msgid ""
+"Find here your planning. Assign yourself open shifts that match your roles, "
+"or indicate your unavailability."
+msgstr ""
+"Găsește aici planificarea ta. Atribuie-ți ture deschise care corespund "
+"rolurilor tale sau indică indisponibilitatea."
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_follower_ids
+msgid "Followers"
+msgstr "Persoane interesate"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Urmăritori (Parteneri)"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search_activities
+msgid "Future Activities"
+msgstr "Activități viitoare"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "GPS Coordinates: %(localisation_start)s (%(latitude)s, %(longitude)s)"
+msgstr "Coordonate GPS: %(localisation_start)s (%(latitude)s, %(longitude)s)"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_live_map/planning_field_service_live_map_renderer.xml:0
+msgid "Generate Sample Data"
+msgstr "Generează date exemplu"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__has_message
+msgid "Has Message"
+msgstr "Are mesaj"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_heating_engineer
+msgid "Heating Engineer"
+msgstr "Tehnician instalații termice"
+
+#. module: planning_field_service
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_analysis_report__priority__2
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_slot__priority__2
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_analysis_report_view_search_inherit_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "High"
+msgstr "Ridicat"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "History"
+msgstr "Istoric"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_base_document_layout__id
+#: model:ir.model.fields,field_description:planning_field_service.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:planning_field_service.field_ir_ui_menu__id
+#: model:ir.model.fields,field_description:planning_field_service.field_mail_template__id
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__id
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_send__id
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__id
+#: model:ir.model.fields,field_description:planning_field_service.field_report_planning_field_service_worksheet_custom__id
+#: model:ir.model.fields,field_description:planning_field_service.field_res_company__id
+#: model:ir.model.fields,field_description:planning_field_service.field_res_config_settings__id
+#: model:ir.model.fields,field_description:planning_field_service.field_res_partner__id
+#: model:ir.model.fields,field_description:planning_field_service.field_res_users__id
+#: model:ir.model.fields,field_description:planning_field_service.field_resource_resource__id
+msgid "ID"
+msgstr "ID"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_exception_icon
+msgid "Icon"
+msgstr "Pictogramă"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Pictograma pentru a indica o activitate de excepție."
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Dacă este selectat, mesajele noi necesită atenția dumneavoastră."
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__message_has_error
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Dacă este bifată, unele mesaje au o eroare de livrare."
+
+#. module: planning_field_service
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_slot__state__3_in_progress
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "In Progress"
+msgstr "În desfășurare"
+
+#. module: planning_field_service
+#: model:mail.template,subject:planning_field_service.mail_template_data_intervention_details
+msgid ""
+"Intervention scheduled {{ object.start_datetime and 'for ' + "
+"format_datetime(object.start_datetime, dt_format='MMM d', "
+"tz=object.partner_id.tz, lang_code=object.partner_id.lang) + ' at ' + "
+"format_time(object.start_datetime, time_format='short', "
+"tz=object.partner_id.tz, lang_code=object.partner_id.lang) or '' }}"
+msgstr ""
+"Intervenția este programată {{ object.start_datetime and 'pentru ' + "
+"format_datetime(object.start_datetime, dt_format='MMM d', "
+"tz=object.partner_id.tz, lang_code=object.partner_id.lang) + ' la ' + "
+"format_time(object.start_datetime, time_format='short', "
+"tz=object.partner_id.tz, lang_code=object.partner_id.lang) or '' }}"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_activity
+msgid "Interventions"
+msgstr "Intervenții"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+msgid "Invalid Intervention."
+msgstr "Intervenție nevalidă."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+msgid "Invalid signature data."
+msgstr "Date de semnătură nevalide."
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_is_follower
+msgid "Is Follower"
+msgstr "Este urmăritor"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid "Jane smith"
+msgstr "Jane smith"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_live_map/planning_field_service_live_map_renderer.js:0
+msgid "Just now"
+msgstr "Chiar acum"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_landscaper
+msgid "Landscaper"
+msgstr "Peisagist"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search_activities
+msgid "Late Activities"
+msgstr "Activități întârziate"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_resource_resource__live_latitude
+msgid "Live Latitude"
+msgstr "Latitudine în timp real"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_resource_resource__live_location_last_update
+msgid "Live Location Last Update"
+msgstr "Ultima actualizare a locației în timp real"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_resource_resource__live_longitude
+msgid "Live Longitude"
+msgstr "Longitudine în timp real"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.planning_field_service_action_live_map
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_live_map
+msgid "Live Map"
+msgstr "Hartă în timp real"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Location error"
+msgstr "Eroare de locație"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/services/field_service_geolocation_service.js:0
+msgid "Location error: %s"
+msgstr "Eroare de locație: %s"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_locksmith
+msgid "Locksmith"
+msgstr "Lăcătuș"
+
+#. module: planning_field_service
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_analysis_report__priority__0
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_slot__priority__0
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_analysis_report_view_search_inherit_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Low"
+msgstr "Scăzut"
+
+#. module: planning_field_service
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_my_map
+msgid "Map"
+msgstr "Hartă"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "MapBox servers unreachable"
+msgstr "Serverele MapBox nu pot fi accesate"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Mapbox could not be reached."
+msgstr "Mapbox nu a putut fi accesat."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Mapbox could not compute the route."
+msgstr "Mapbox nu a putut calcula ruta."
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.planning_field_service_action_by_resource
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_maps
+msgid "Maps"
+msgstr "Hărți"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid "Marc Demo"
+msgstr "Marc Demo"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "Pictogramă Material Symbols, de ex., listă de verificare"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.rating_rating_action_planning_field_service
+msgid ""
+"Measure your customer satisfaction by sending rating requests when "
+"interventions are done."
+msgstr ""
+"Măsoară satisfacția clienților trimițând solicitări de evaluare după "
+"intervenții."
+
+#. module: planning_field_service
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_analysis_report__priority__1
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_slot__priority__1
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_analysis_report_view_search_inherit_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Medium"
+msgstr "Mediu"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_ir_ui_menu
+msgid "Menu"
+msgstr "Meniu"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_has_error
+msgid "Message Delivery error"
+msgstr "Eroare livrare mesaj"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_ids
+msgid "Messages"
+msgstr "Mesaje"
+
+#. module: planning_field_service
+#: model:ir.ui.menu,name:planning_field_service.planning_menu_planning_my
+msgid "My"
+msgstr "Ale mele"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search_activities
+msgid "My Activities"
+msgstr "Activitățile mele"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Data limită a activității mele"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.planning_field_service_action_my_map
+msgid "My Map"
+msgstr "Harta mea"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/__init__.py:0
+msgid "My Planning"
+msgstr "Planificarea Mea"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_name
+msgid "Name"
+msgstr "Nume"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/components/planning_popover_footer/planning_popover_footer.xml:0
+#: code:addons/planning_field_service/static/src/views/planning_calendar/common/planning_calendar_common_popover.xml:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+msgid "Navigate"
+msgstr "Navighează"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Următoarea activitate din calendar"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data limită pentru următoarea activitate"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_summary
+msgid "Next Activity Summary"
+msgstr "Sumarul următoarei activități"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tip de activitate urmatoare"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.mail_activity_type_action_config_field_service_types
+msgid "No activity types found. Let's create one!"
+msgstr "Niciun tip de activitate găsit. Haide să creăm unul!"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.rating_rating_action_planning_field_service
+msgid "No customer ratings yet"
+msgstr "Nu există încă evaluări ale clienților"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_by_resource
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_live_map
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_map_timeline
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_my_map
+msgid "No shifts found. Let's create one!"
+msgstr "Nu există schimburi. Hai să creăm unul!"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Număr de acțiuni"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_has_error_counter
+msgid "Number of errors"
+msgstr "Numărul de erori"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Număr de mesaje care necesită acțiune"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Numărul de mesaje cu eroare de livrare"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+msgid "Open Map"
+msgstr "Deschide harta"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_phone
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_card
+msgid "Phone"
+msgstr "Telefon"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_shift_ics_description_inherit
+msgid "Phone:"
+msgstr "Telefon:"
+
+#. module: planning_field_service
+#: model:ir.module.module,summary:base.module_planning_field_service
+msgid "Plan intervention in planning"
+msgstr "Planifică intervenția în Planificare"
+
+#. module: planning_field_service
+#: model:ir.ui.menu,name:planning_field_service.planning_menu_my_planning_internal_user
+msgid "Planning"
+msgstr "Planificare"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_planning_analysis_report
+msgid "Planning Analysis Report"
+msgstr "Raport de analiză a planificării"
+
+#. module: planning_field_service
+#: model:ir.actions.server,name:planning_field_service.ir_cron_remove_outdated_technician_live_location_ir_actions_server
+msgid "Planning Field Service: remove technicians' location older than one day"
+msgstr "Servicii pe teren: elimină locațiile tehnicienilor mai vechi de o zi"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_planning_slot
+msgid "Planning Shift"
+msgstr "Planificare tură"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_plumber
+msgid "Plumber"
+msgstr "Instalator"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__access_url
+msgid "Portal Access URL"
+msgstr "Adresă URL Portal"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "Print"
+msgstr "Tipăriți"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__priority
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__priority
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_analysis_report_view_search_inherit_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Priority"
+msgstr "Prioritate"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_live_map/planning_field_service_live_map_renderer.xml:0
+msgid ""
+"Privacy first: Location is recorded only after sign-in and with your "
+"permission."
+msgstr ""
+"Confidențialitatea este prioritară: locația este înregistrată numai după "
+"autentificare și cu permisiunea ta."
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_action_schedule_by_resource_view_graph_inherit_planning
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_action_schedule_by_resource_view_pivot_inherit_planning
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_graph_planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_pivot_planning_field_service
+msgid "Rating (1-5)"
+msgstr "Evaluare (1-5)"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_avg_text
+msgid "Rating Avg Text"
+msgstr "Textul mediu al evaluării"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_last_feedback
+msgid "Rating Last Feedback"
+msgstr "Evaluare Ultimul feedback"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_last_image
+msgid "Rating Last Image"
+msgstr "Evaluare ultima imagine"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_last_value
+msgid "Rating Last Value"
+msgstr "Ultima valoare evaluare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_percentage_satisfaction
+msgid "Rating Satisfaction"
+msgstr "Satisfacție evaluare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_last_text
+msgid "Rating Text"
+msgstr "Text evaluare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_count
+msgid "Rating count"
+msgstr "Numărul de evaluări"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__rating_ids
+msgid "Ratings"
+msgstr "Evaluări"
+
+#. module: planning_field_service
+#: model:mail.message.subtype,description:planning_field_service.mt_replacement_requested
+#: model:mail.message.subtype,name:planning_field_service.mt_replacement_requested
+msgid "Replacement Requested"
+msgstr "Înlocuire solicitată"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_ir_actions_report
+msgid "Report Action"
+msgstr "Acțiune raport"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_resource_resource
+msgid "Resource"
+msgstr "Resursă"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__resource_ids
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_map
+msgid "Resources"
+msgstr "Resurse"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizator responsabil"
+
+#. module: planning_field_service
+#: model:portal.entry,description:planning_field_service.portal_field_service
+msgid "Review and sign your intervention reports"
+msgstr "Revizuiește și semnează rapoartele intervențiilor"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__role_id
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_map
+msgid "Role"
+msgstr "Rol"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Eroare livrare SMS"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_safety
+msgid "Safety Technician"
+msgstr "Tehnician securitate"
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_by_resource
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_map_timeline
+msgid ""
+"Schedule your human and material resources across roles, projects and sales "
+"orders."
+msgstr ""
+"Programați resursele umane și materiale pe roluri, proiecte și comenzi de "
+"vânzare."
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Scheduled"
+msgstr "Programat"
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.action_intervention_send_mail
+msgid "Send Email"
+msgstr "Trimite email"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Send Field Service Report"
+msgstr "Trimite raport Servicii pe teren"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_planning_send
+msgid "Send Planning"
+msgstr "Trimitere Planificare"
+
+#. module: planning_field_service
+#: model:ir.actions.server,name:planning_field_service.action_intervention_send_report
+msgid "Send Report"
+msgstr "Trimite raport"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.res_config_settings_view_form
+msgid "Send a confirmation email to the customer when a shift is published"
+msgstr "Trimite clientului un e-mail de confirmare la publicarea unui schimb"
+
+#. module: planning_field_service
+#: model:mail.template,description:planning_field_service.rating_shift_request_email_template
+msgid "Sent to customers to collect ratings after a shift is completed"
+msgstr ""
+"Trimis clienților pentru a colecta evaluări după finalizarea unui schimb"
+
+#. module: planning_field_service
+#: model:mail.template,description:planning_field_service.mail_template_data_intervention_details
+msgid "Sent to customers when a shift is published"
+msgstr "Trimis clienților la publicarea unui schimb"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_form_planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_search_planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.rating_rating_view_tree_planning_field_service
+msgid "Shift"
+msgstr "Schimb / Tură"
+
+#. module: planning_field_service
+#: model:mail.message.subtype,description:planning_field_service.mt_shift_assigned
+#: model:mail.message.subtype,name:planning_field_service.mt_shift_assigned
+msgid "Shift Assigned"
+msgstr "Schimb atribuit"
+
+#. module: planning_field_service
+#: model:mail.message.subtype,description:planning_field_service.mt_shift_reassigned
+#: model:mail.message.subtype,name:planning_field_service.mt_shift_reassigned
+msgid "Shift Re-assigned"
+msgstr "Schimb reatribuit"
+
+#. module: planning_field_service
+#: model:mail.message.subtype,description:planning_field_service.mt_shift_rescheduled
+#: model:mail.message.subtype,name:planning_field_service.mt_shift_rescheduled
+msgid "Shift Rescheduled"
+msgstr "Schimb reprogramat"
+
+#. module: planning_field_service
+#: model:mail.message.subtype,description:planning_field_service.mt_shift_unassigned
+#: model:mail.message.subtype,name:planning_field_service.mt_shift_unassigned
+msgid "Shift Unassigned"
+msgstr "Atribuirea schimbului a fost anulată"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_calendar/common/planning_calendar_common_popover.js:0
+#: code:addons/planning_field_service/static/src/views/planning_field_service_map/planning_field_service_map_renderer.js:0
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer.js:0
+#: code:addons/planning_field_service/static/src/views/planning_kanban/planning_slot_kanban_button.js:0
+msgid "Shift started"
+msgstr "Schimb început"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_map_timeline/planning_field_service_map_timeline_model.js:0
+msgid "Shifts to Schedule"
+msgstr "Schimburi de planificat"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search_activities
+msgid "Show all records whose next activity date is past"
+msgstr ""
+"Afișează toate înregistrările a căror dată a următoarei activități a trecut"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "Sign Field Service Report"
+msgstr "Semnează raportul Servicii pe teren"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+msgid "Sign Report"
+msgstr "Semnează raportul"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__worksheet_signature
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service.worksheet_custom_page
+msgid "Signature"
+msgstr "Semnătură"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+msgid "Signature is missing."
+msgstr "Semnatura lipsește."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "Signed"
+msgstr "Semnat."
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__worksheet_signed_by
+msgid "Signed By"
+msgstr "Semnat de"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Some routing points are too far apart"
+msgstr "Unele puncte de rutare sunt prea depărtate"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/components/planning_popover_footer/planning_popover_footer.xml:0
+#: code:addons/planning_field_service/static/src/views/planning_calendar/common/planning_calendar_common_popover.xml:0
+#: code:addons/planning_field_service/static/src/views/planning_kanban/planning_slot_kanban_button.xml:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form_in_gantt
+msgid "Start"
+msgstr "Pornește"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__start_datetime
+msgid "Start Date"
+msgstr "Dată început"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__state
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "Status"
+msgstr "Stare"
+
+#. module: planning_field_service
+#: model:mail.message.subtype,description:planning_field_service.mt_intervention_status_changed
+#: model:mail.message.subtype,name:planning_field_service.mt_intervention_status_changed
+msgid "Status Changed"
+msgstr "Status schimbat"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Stare bazată pe activități\n"
+"Întârziată: data scadentă este deja trecută\n"
+"Astăzi: activității pentru astăzi\n"
+"Planificate: activități viitoare."
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_street
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_street
+msgid "Street"
+msgstr "Stradă"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_street2
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_street2
+msgid "Street2"
+msgstr "Strada2"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "Technician"
+msgstr "Tehnician"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "Technicians"
+msgstr "Tehnicieni"
+
+#. module: planning_field_service
+#: model:planning.role,name:planning_field_service.planning_role_telecom
+msgid "Telecom Installer"
+msgstr "Instalator telecomunicații"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/ir_actions_report.py:0
+msgid ""
+"The field service report is unavailable for the selected interventions as "
+"they do not contain any timesheets, products, or worksheets."
+msgstr ""
+"Raportul de servicii pe teren nu este disponibil pentru intervențiile "
+"selectate, deoarece acestea nu conțin foi de pontaj, produse sau fișe de "
+"lucru."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+msgid "The intervention report is not in a state requiring customer signature."
+msgstr ""
+"Raportul intervenției nu se află într-o stare care necesită semnătura "
+"clientului."
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "There are no intervention reports to review and sign."
+msgstr "Nu există rapoarte de intervenție de revizuit și semnat."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "There are no reports to send."
+msgstr "Nu există rapoarte de trimis."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/mail_template.py:0
+msgid ""
+"This email template can’t be deleted because it’s required to collect "
+"customer ratings for shifts. Choose another template or disable the feature "
+"in Planning settings."
+msgstr ""
+"Acest șablon de e-mail nu poate fi șters deoarece este necesar pentru "
+"colectarea evaluărilor clienților pentru schimburi. Alege alt șablon sau "
+"dezactivează funcția din setările Planificare."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "This method must take two slots in argument."
+msgstr "Această metodă trebuie să primească doi parametri de tip slot."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "This shift is already completed."
+msgstr "Acest schimb este deja finalizat."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "This shift is already in progress."
+msgstr "Acest schimb este deja în desfășurare."
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.mail_activity_type_action_config_field_service_types
+msgid ""
+"Those represent the different categories of things you have to do (e.g. "
+"\"Call\" or \"Send email\")."
+msgstr ""
+"Acestea reprezintă diferitele categorii de lucruri pe care trebuie să le "
+"faceți (de ex. \"Apel\" sau \"Trimite e-mail\")."
+
+#. module: planning_field_service
+#: model:ir.actions.act_window,name:planning_field_service.planning_field_service_action_map_timeline
+#: model:ir.ui.menu,name:planning_field_service.planning_field_service_menu_map_timeline
+msgid "Timeline"
+msgstr "Cronologie"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service.portal_my_field_service_report_list
+msgid "To Review"
+msgstr "De revizuit"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search_activities
+msgid "Today Activities"
+msgstr "Activitățile de astăzi"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Token invalid"
+msgstr "Token nevalid"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Too many requests, try again in a few minutes"
+msgstr "Prea multe cereri, încercați din nou în câteva minute"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_live_map/planning_field_service_live_map_renderer.xml:0
+msgid "Track technicians’ locations and shifts in progress."
+msgstr "Urmărește locațiile tehnicienilor și schimburile în desfășurare."
+
+#. module: planning_field_service
+#: model_terms:ir.actions.act_window,help:planning_field_service.planning_field_service_action_live_map
+msgid ""
+"Track technicians’ locations and shifts in progress. Privacy first: Location "
+"is recorded only after sign-in and with your permission."
+msgstr ""
+"Urmărește locațiile tehnicienilor și schimburile în desfășurare. "
+"Confidențialitatea este prioritară: locația este înregistrată numai după "
+"autentificare și cu permisiunea ta."
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__travel_distance_in
+msgid "Travel Distance In"
+msgstr "Distanță de deplasare la sosire"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__travel_distance_out
+msgid "Travel Distance Out"
+msgstr "Distanță de deplasare la plecare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__travel_time_in
+msgid "Travel Time In"
+msgstr "Timp de deplasare la sosire"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__travel_time_out
+msgid "Travel Time Out"
+msgstr "Timp de deplasare la plecare"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer_controls.xml:0
+msgid "Travel Times"
+msgstr "Timpi de deplasare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__travel_times_up_to_date
+msgid "Travel Times Up To Date"
+msgstr "Timpii de deplasare sunt actualizați"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer.xml:0
+msgid "Travel time"
+msgstr "Timp de deplasare"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__travel_time_in
+msgid "Travel time from previous shift (or work location) to this shift."
+msgstr ""
+"Timpul de deplasare de la schimbul anterior (sau locul de muncă) la acest "
+"schimb."
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__travel_time_out
+msgid "Travel time from this shift to the next (or work location)."
+msgstr ""
+"Timpul de deplasare de la acest schimb la următorul (sau locul de muncă)."
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_model.js:0
+msgid "Travel times updated"
+msgstr "Timpi de deplasare actualizați"
+
+#. module: planning_field_service
+#: model:ir.model.fields,help:planning_field_service.field_planning_slot__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipul activității de excepție din înregistrare."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "Unauthorized connection"
+msgstr "Conexiune neautorizată"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_map_timeline/planning_field_service_map_timeline_controller.js:0
+msgid "Untitled"
+msgstr "Fără titlu"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_gantt/planning_gantt_renderer_controls.js:0
+msgid "Update travel times as they are out-of-date"
+msgstr "Actualizează timpii de deplasare, deoarece nu mai sunt actuali"
+
+#. module: planning_field_service
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_analysis_report__priority__3
+#: model:ir.model.fields.selection,name:planning_field_service.selection__planning_slot__priority__3
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_analysis_report_view_search_inherit_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_search
+msgid "Urgent"
+msgstr "Urgent"
+
+#. module: planning_field_service
+#: model:ir.model,name:planning_field_service.model_res_users
+msgid "User"
+msgstr "Operator"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "View Intervention"
+msgstr "Vezi intervenția"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "View Report"
+msgstr "Vizualizează raportul"
+
+#. module: planning_field_service
+#. odoo-javascript
+#: code:addons/planning_field_service/static/src/views/planning_field_service_live_map/planning_field_service_live_map_renderer.js:0
+msgid "View location"
+msgstr "Vezi locația"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "View on Map"
+msgstr "Vezi pe hartă"
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid ""
+"You can't move this shift to draft because it is already in progress or "
+"completed."
+msgstr ""
+"Nu poți muta acest schimb în starea ciornă deoarece este deja în desfășurare "
+"sau finalizat."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid ""
+"You can't unschedule this shift because it's already in progress or "
+"completed."
+msgstr ""
+"Nu poți anula planificarea acestui schimb deoarece este deja în desfășurare "
+"sau finalizat."
+
+#. module: planning_field_service
+#. odoo-python
+#: code:addons/planning_field_service/models/planning_slot.py:0
+msgid "You cannot set a slot to draft."
+msgstr "Nu poți seta un interval ca ciornă."
+
+#. module: planning_field_service
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_analysis_report__partner_zip
+#: model:ir.model.fields,field_description:planning_field_service.field_planning_slot__partner_zip
+msgid "ZIP"
+msgstr "Cod poștal"
+
+#. module: planning_field_service
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_slot_view_card
+#: model_terms:ir.ui.view,arch_db:planning_field_service.planning_view_form
+msgid "break"
+msgstr "pauză"
+
+#. module: planning_field_service
+#: model:ir.actions.report,print_report_name:planning_field_service.intervention_report
+msgid "object._get_report_base_filename()"
+msgstr "object._get_report_base_filename()"
+
+#. module: planning_field_service
+#: model:mail.template,subject:planning_field_service.rating_shift_request_email_template
+msgid ""
+"{{ object.company_id.name or object.user_id.company_id.name }}: Service "
+"Rating Request"
+msgstr ""
+"{{ object.company_id.name or object.user_id.company_id.name }}: Solicitare "
+"de evaluare a serviciului"

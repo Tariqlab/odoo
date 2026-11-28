@@ -1,0 +1,27 @@
+<templates>
+    <t t-name="account_reports.AccrualListView" t-inherit="web.ListView" t-inherit-mode="primary">
+        <xpath expr="//t[@t-component='this.props.Renderer']" position="before">
+            <div t-if="this.state.activeAccrualsAction" class="alert alert-info rounded-0 mb-0" role="alert">
+                Some lines are not listed as they already have an accrual entry active as of <t t-out="this.date"/>.
+                <button type="button" class="btn btn-link p-0 align-baseline" t-on-click="this.onClickActiveAccruals">
+                    See these entries
+                </button>
+            </div>
+        </xpath>
+    </t>
+
+    <t t-name="account_reports.AccrualListView.Buttons" t-inherit="web.ListView.Buttons" t-inherit-mode="primary">
+        <xpath expr="." position="inside">
+            <div id="filter_date" t-ref="this.dateFilterRef"
+                 class="d-print-none me-1"
+                 t-on-click="this.onDateClick">
+                <button class="btn btn-secondary">
+                    <i class="oi oi-filled me-1" data-icon="calendar_today"/>As of <t t-out="this.date"/>
+                </button>
+            </div>
+            <div class="d-none d-print-block">
+                At the date of <t t-out="this.date"/>
+            </div>
+        </xpath>
+    </t>
+</templates>

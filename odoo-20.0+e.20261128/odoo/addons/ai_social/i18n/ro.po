@@ -1,0 +1,202 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_social
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:55+0000\n"
+"PO-Revision-Date: 2026-11-21 11:23+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"ai_social/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_social
+#: model:ir.actions.server,ai_tool_description:ai_social.ir_actions_server_add_human
+msgid ""
+"\n"
+"            Adds an available human operator to the current conversation\n"
+"            and stops the AI agent from handling new user messages.\n"
+"            Use this tool when the user asks for a human,\n"
+"            or when the conversation must be escalated to a person.\n"
+"            If no operator is available, the AI agent remains in the "
+"conversation.\n"
+"        "
+msgstr ""
+"\n"
+"            Adaugă în conversația curentă un operator uman disponibil\n"
+"            și oprește agentul AI să gestioneze mesajele noi ale "
+"utilizatorului.\n"
+"            Folosește acest instrument când utilizatorul solicită o "
+"persoană\n"
+"            sau când conversația trebuie transferată unui operator.\n"
+"            Dacă nu este disponibil niciun operator, agentul AI rămâne în "
+"conversație.\n"
+"        "
+
+#. module: ai_social
+#. odoo-python
+#: code:addons/ai_social/models/ai_agent.py:0
+msgid ""
+"A human operator has been added to the conversation. Let the user know that "
+"a human will take over."
+msgstr ""
+"A fost adăugat un operator uman în conversație. Informează utilizatorul că "
+"preia un operator."
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_ai_agent
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__ai_social_livechat_agent_id
+msgid "AI Agent"
+msgstr "Agent AI"
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr ""
+"Configurări ale modelelor AI (prompt implicit) pentru redactarea textelor."
+
+#. module: ai_social
+#: model:ir.actions.server,name:ai_social.ir_actions_server_add_human
+msgid "AI: Social Live Chat Add Human Operator"
+msgstr "AI: Rețele sociale – adăugare operator uman în chatul live"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_composer__interface_key
+msgid "Action"
+msgstr "Acțiune"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__ai_social_livechat_channel_ids
+msgid "Ai Social Livechat Channel"
+msgstr "Canal de chat live pentru rețele sociale AI"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__im_livechat_channel__ai_social_livechat_enabled_condition__always
+msgid "Always"
+msgstr "Întotdeauna"
+
+#. module: ai_social
+#: model_terms:ir.ui.view,arch_db:ai_social.im_livechat_channel_view_form
+msgid "Connect an AI Agent..."
+msgstr "Conectează un agent AI..."
+
+#. module: ai_social
+#: model:ir.actions.server,ai_tool_thinking_text:ai_social.ir_actions_server_add_human
+msgid "Contacting an operator"
+msgstr "Se contactează un operator"
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "Canal Discuții"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_social.field_ai_composer__display_name
+#: model:ir.model.fields,field_description:ai_social.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__ai_social_livechat_enabled_condition
+msgid "Enable ChatBot"
+msgstr "Activează chatbotul"
+
+#. module: ai_social
+#. odoo-python
+#: code:addons/ai_social/models/ai_agent.py:0
+msgid "Error: Cannot use this tool in this conversation"
+msgstr "Eroare: acest instrument nu poate fi folosit în această conversație"
+
+#. module: ai_social
+#. odoo-python
+#: code:addons/ai_social/models/ai_agent.py:0
+msgid "Error: Failed to add a human, no human operator online."
+msgstr ""
+"Eroare: nu s-a putut adăuga un operator uman; nu este niciun operator "
+"disponibil online."
+
+#. module: ai_social
+#: model_terms:ai.prompt.button,prompt:ai_social.ai_prompt_button_social_post_idea
+msgid "Find originals ideas to post on the social medias."
+msgstr "Găsește idei originale de publicat pe rețelele sociale."
+
+#. module: ai_social
+#. odoo-javascript
+#: code:addons/ai_social/static/src/social_post_message_field/social_post_message_field.xml:0
+msgid "Generate a Post with AI"
+msgstr "Generează o postare cu AI"
+
+#. module: ai_social
+#: model:ir.model.fields,field_description:ai_social.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_social.field_ai_composer__id
+#: model:ir.model.fields,field_description:ai_social.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai_social.field_im_livechat_channel__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai_social
+#: model_terms:ai.prompt.button,prompt:ai_social.ai_prompt_button_generate_an_image
+msgid ""
+"If a reference image is available, treat it as the strict visual anchor for "
+"the subject only. If no reference image exists,\n"
+"use the textual description and available context to precisely define the "
+"subject's appearance. Your task is to generate a high-fidelity,\n"
+"visually explicit image that reinterprets the same subject within a new, "
+"contextually meaningful scenario."
+msgstr ""
+"Dacă este disponibilă o imagine de referință, folosește-o strict ca reper "
+"vizual pentru subiect. Dacă nu există o imagine de referință,\n"
+"folosește descrierea textuală și contextul disponibil pentru a defini cu "
+"precizie aspectul subiectului. Sarcina ta este să generezi o imagine fidelă "
+"și\n"
+"explicită vizual, care reinterpretează același subiect într-un scenariu nou, "
+"relevant pentru context."
+
+#. module: ai_social
+#: model:ir.model,name:ai_social.model_im_livechat_channel
+msgid "Livechat Channel"
+msgstr "Canal Livechat"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__im_livechat_channel__ai_social_livechat_enabled_condition__only_if_operator
+msgid "Only when an operator is available"
+msgstr "Numai când este disponibil un operator"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__im_livechat_channel__ai_social_livechat_enabled_condition__only_if_no_operator
+msgid "Only when no operator is available"
+msgstr "Numai când nu este disponibil niciun operator"
+
+#. module: ai_social
+#: model:ir.module.module,shortdesc:base.module_ai_social
+msgid "Social AI"
+msgstr "Rețele sociale AI"
+
+#. module: ai_social
+#. odoo-javascript
+#: code:addons/ai_social/static/src/social_post_message_field/social_post_message_field.js:0
+msgid "Social Post Editor"
+msgstr "Editor de postări pentru rețele sociale"
+
+#. module: ai_social
+#: model:ir.model.fields.selection,name:ai_social.selection__ai_composer__interface_key__text_field_social
+msgid "Write a social post"
+msgstr "Scrie o postare pentru rețelele sociale"
+
+#. module: ai_social
+#: model:ir.module.module,description:base.module_ai_social
+#: model:ir.module.module,summary:base.module_ai_social
+msgid "Write social post using AI."
+msgstr "Scrie o postare pentru rețelele sociale cu ajutorul AI."

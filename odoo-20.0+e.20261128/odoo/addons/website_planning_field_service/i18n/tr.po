@@ -1,0 +1,417 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * website_planning_field_service
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 17:57+0000\n"
+"PO-Revision-Date: 2026-11-09 18:33+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/"
+"website_planning_field_service/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: website_planning_field_service
+#. odoo-python
+#: code:addons/website_planning_field_service/controllers/main.py:0
+msgid "%s photo(s) attached"
+msgstr "%s fotoğraf eklendi"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Apartment, suite, etc.</span>"
+msgstr "<span class=\"s_website_form_label_content\">Daire, apartman vb.</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">City</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Şehir</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "<span class=\"s_website_form_label_content\">Company Name</span>"
+msgstr "<span class=\"s_website_form_label_content\">Şirket Adı</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Country</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Ülke</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "<span class=\"s_website_form_label_content\">Description</span>"
+msgstr "<span class=\"s_website_form_label_content\">Açıklama</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "<span class=\"s_website_form_label_content\">Email Address</span>"
+msgstr "<span class=\"s_website_form_label_content\">E-posta Adresi</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Full Name</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Ad Soyad</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "<span class=\"s_website_form_label_content\">Impact Level</span>"
+msgstr "<span class=\"s_website_form_label_content\">Etki Seviyesi</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Phone Number</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Telefon Numarası</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "<span class=\"s_website_form_label_content\">Photos</span>"
+msgstr "<span class=\"s_website_form_label_content\">Fotoğraflar</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">State / Province</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Eyalet / İlçe</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Street and Number</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Cadde ve Numara</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Type of Request</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Talep Türü</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid ""
+"<span class=\"s_website_form_label_content\">Zip Code</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Posta Kodu</span>\n"
+"                                        <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Apartment, suite, etc."
+msgstr "Apartman, daire vs."
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "City"
+msgstr "Semt/İlçe"
+
+#. module: website_planning_field_service
+#: model:ir.module.module,summary:base.module_website_planning_field_service
+msgid "Collect intervention requests via an online form"
+msgstr "Müdahale taleplerini çevrimiçi form aracılığıyla toplayın"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Company Name"
+msgstr "Şirket Adı"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Country"
+msgstr "Ülke"
+
+#. module: website_planning_field_service
+#: model:ir.model,website_form_label:website_planning_field_service.model_planning_slot
+msgid "Create a Shift"
+msgstr "Vardiya Oluştur"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "Customer"
+msgstr "Müşteri"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Description"
+msgstr "Açıklama"
+
+#. module: website_planning_field_service
+#: model:ir.model.fields,field_description:website_planning_field_service.field_ir_ui_menu__display_name
+#: model:ir.model.fields,field_description:website_planning_field_service.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:website_planning_field_service.field_website_menu__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Email Address"
+msgstr "E-Posta Adresi"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Full Name"
+msgstr "Tam Adı"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests_submitted
+msgid "Go to Homepage"
+msgstr "Ana Sayfa'ya Git"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "High"
+msgstr "Yüksek"
+
+#. module: website_planning_field_service
+#: model:ir.model.fields,field_description:website_planning_field_service.field_ir_ui_menu__id
+#: model:ir.model.fields,field_description:website_planning_field_service.field_planning_slot__id
+#: model:ir.model.fields,field_description:website_planning_field_service.field_website_menu__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Impact Level"
+msgstr "Etki Seviyesi"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Limited operation"
+msgstr "Sınırlı çalışma"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "Low"
+msgstr "Düşük"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "Medium"
+msgstr "Aracı:"
+
+#. module: website_planning_field_service
+#: model:ir.model,name:website_planning_field_service.model_ir_ui_menu
+msgid "Menu"
+msgstr "Menü"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Minor impact"
+msgstr "Düşük etki"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "No impact"
+msgstr "Etkisiz"
+
+#. module: website_planning_field_service
+#: model_terms:ir.actions.act_window,help:website_planning_field_service.planning_slot_action_service_requests
+msgid "No service requests yet. Let's create one!"
+msgstr "Henüz hizmet talebi yok. Hadi bir tane oluşturalım!"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Not operational"
+msgstr "Çalışmıyor"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Phone Number"
+msgstr "Telefon Numarası"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Photos"
+msgstr "Fotoğraflar"
+
+#. module: website_planning_field_service
+#: model:ir.model,name:website_planning_field_service.model_planning_slot
+msgid "Planning Shift"
+msgstr "Vardiya Planlama"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "Priority"
+msgstr "Öncelik"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Select a country..."
+msgstr "Bir ülke seçin..."
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Select a state..."
+msgstr "Bir eyalet seçin..."
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Select a type..."
+msgstr "Bir tür seçin..."
+
+#. module: website_planning_field_service
+#: model:ir.actions.act_window,name:website_planning_field_service.planning_slot_action_service_requests
+#: model:ir.ui.menu,name:website_planning_field_service.planning_slot_menu_service_requests
+#: model:website.menu,name:website_planning_field_service.menu_service_requests
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Service Requests"
+msgstr "Hizmet Talepleri"
+
+#. module: website_planning_field_service
+#: model_terms:ir.actions.act_window,help:website_planning_field_service.planning_slot_action_service_requests
+msgid ""
+"Service requests submitted from your website appear here, ready to be "
+"scheduled."
+msgstr ""
+"Web sitenizden gönderilen hizmet talepleri burada görünür, planlanmaya "
+"hazırdır."
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "State / Province"
+msgstr "İl / Eyalet"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Street and Number"
+msgstr "Cadde/Sokak ve Numara"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Submit Request"
+msgstr "Talep Gönder"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests
+msgid "Tell us what you need. We'll get back to you to schedule the service."
+msgstr ""
+"Neye ihtiyacınız olduğunu bize iletin. Hizmeti planlamak için size geri "
+"dönüş yapacağız."
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests_submitted
+msgid "Thank You!"
+msgstr "Teşekkürler!"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests_submitted
+msgid "Thank you"
+msgstr "Teşekkür ederiz"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Type of Request"
+msgstr "Talep Türü"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "Urgent"
+msgstr "Acil"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.service_requests_submitted
+msgid ""
+"We've received your service request. <br/>Our team will get back to you "
+"shortly."
+msgstr ""
+"Hizmet talebinizi aldık. <br/>Ekibimiz en kısa sürede size geri dönüş "
+"yapacaktır."
+
+#. module: website_planning_field_service
+#: model:ir.model,name:website_planning_field_service.model_website_menu
+msgid "Website Menu"
+msgstr "Web Sitesi Menü"
+
+#. module: website_planning_field_service
+#: model:ir.module.module,shortdesc:base.module_website_planning_field_service
+msgid "Website Planning Field Service"
+msgstr "Websitesi Planlama Saha Servisi"
+
+#. module: website_planning_field_service
+#: model_terms:ir.ui.view,arch_db:website_planning_field_service.planning_slot_view_search_service_requests
+msgid "ZIP"
+msgstr "PK"
+
+#. module: website_planning_field_service
+#. odoo-javascript
+#: code:addons/website_planning_field_service/static/src/js/website_planning_field_service_editor.edit.js:0
+msgid "Zip Code"
+msgstr "Posta Kodu"

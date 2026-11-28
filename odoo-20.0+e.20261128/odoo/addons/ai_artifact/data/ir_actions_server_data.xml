@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ir_actions_server_hydrate_artifact" model="ir.actions.server">
+        <field name="name">AI Tool: Hydrate Stored Artifact</field>
+        <field name="ai_tool_name">ai_tool_hydrate_artifact</field>
+        <field name="state">code</field>
+        <field name="use_in_ai" eval="True"/>
+        <field name="code">
+            ai['result'] = record._ai_tool_hydrate_artifact(ai, artifact_ids)
+        </field>
+        <field name="model_id" ref="ai.model_ai_tool"/>
+        <field name="ai_tool_thinking_text">Hydrating stored artifact</field>
+        <field name="ai_tool_description">
+            Load stored artifact contents only when exact details are needed and the artifact_id is absent
+            from the current &lt;odoo_ephemeral_artifacts&gt; block. Use contents already present in that block directly.
+        </field>
+        <field name="ai_tool_schema">
+            {
+                "type": "object",
+                "properties": {
+                    "artifact_ids": {
+                        "type": "array",
+                        "items": {"type": "integer"},
+                        "description": "artifact_id values from conversation history."
+                    }
+                },
+                "required": ["artifact_ids"]
+            }
+        </field>
+    </record>
+</odoo>

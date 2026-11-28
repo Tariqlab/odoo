@@ -1,0 +1,3945 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# Cuciureanu Larisa <larisa.cuciureanu@nexterp.ro>, 2025.
+# Odoo Translation Bot <c3p@odoo.com>, 2026.
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:47+0000\n"
+"PO-Revision-Date: 2026-11-21 09:23+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/ai/ro/"
+">\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_preview_records
+msgid ""
+"\n"
+"            # Prepares preview metadata for records to display as rich cards "
+"in the chat.\n"
+"\n"
+"            ## Call this ONLY when the user wants to see the records "
+"themselves -\n"
+"            e.g., \"show me...\", \"list...\", \"find...\", \"recommend/"
+"suggest...?\", anything in this context, or when\n"
+"            it is useful to preview the search results to let the user "
+"choose among them before taking another action.\n"
+"            Based on the context, you can decide basically when the records "
+"are the answer themselves.\n"
+"\n"
+"            ## Do NOT call it when:\n"
+"            - The records are intermediate data feeding another tool call\n"
+"            (update, create, building arguments).\n"
+"            - The user asked a question that the records merely answer\n"
+"            (counts, yes/no, totals, \"who is...\", \"when is...\"). Reply "
+"with\n"
+"            the answer in text; do not preview the records behind it.\n"
+"\n"
+"            Returns `preview_metadata`: the authoritative final values "
+"(computed\n"
+"            prices, currency, links). Base your reply on these, never on raw "
+"values\n"
+"            from earlier search results.\n"
+"\n"
+"            ## Your reply:\n"
+"            ### Rich cards/ records'previews appear automatically below your "
+"message. Because the previews already show the record details:\n"
+"            - Keep your ENTIRE reply to a single short sentence (e.g., "
+"\"Here are the things you can buy:\")\n"
+"            - Do NOT list record names, descriptions, prices, or any other "
+"details - the previews handle this\n"
+"            - Do NOT use bullet points or numbered lists and NEVER List the "
+"search results in your reply, even if there are only a few. The previews "
+"will show all the necessary records in a clear format.\n"
+"\n"
+"            ## Models with rich preview cards are currently:\n"
+"            - Products (`product.template`, `product.product`), Appointments "
+"(`appointment.type`), Events (`event.event`),\n"
+"            Blog Posts (`blog.post`), Courses (`slide.channel`), Lessons/"
+"Slides (`slide.slide`), and Jobs (`hr.job`).\n"
+"            - All other record previews are rendered as regular record "
+"links.\n"
+"        "
+msgstr ""
+"\n"
+"            # Pregătește metadatele de previzualizare pentru înregistrările "
+"afișate ca carduri în conversație.\n"
+"\n"
+"            ## Apelează-l DOAR când utilizatorul vrea să vadă chiar "
+"înregistrările -\n"
+"            de ex. „arată-mi...\", „listează...\", „găsește...\", „recomandă/"
+"sugerează...?\", orice în acest context, sau când\n"
+"            este util să previzualizezi rezultatele căutării pentru ca "
+"utilizatorul să aleagă dintre ele înainte de o altă acțiune.\n"
+"            În funcție de context, poți decide când înregistrările sunt "
+"chiar răspunsul.\n"
+"\n"
+"            ## NU-l apela când:\n"
+"            - Înregistrările sunt date intermediare care alimentează un alt "
+"apel de instrument\n"
+"            (actualizare, creare, construirea argumentelor).\n"
+"            - Utilizatorul a pus o întrebare la care înregistrările doar "
+"răspund\n"
+"            (numărători, da/nu, totaluri, „cine este...\", „când este...\"). "
+"Răspunde\n"
+"            cu răspunsul în text; nu previzualiza înregistrările din spatele "
+"lui.\n"
+"\n"
+"            Returnează `preview_metadata`: valorile finale autoritare "
+"(prețuri\n"
+"            calculate, monedă, linkuri). Bazează-ți răspunsul pe acestea, "
+"niciodată pe valorile brute\n"
+"            din rezultatele căutărilor anterioare.\n"
+"\n"
+"            ## Răspunsul tău:\n"
+"            ### Cardurile bogate / previzualizările înregistrărilor apar "
+"automat sub mesajul tău. Deoarece previzualizările arată deja detaliile "
+"înregistrărilor:\n"
+"            - Păstrează ÎNTREGUL răspuns la o singură propoziție scurtă (de "
+"ex. „Iată lucrurile pe care le puteți cumpăra:\")\n"
+"            - NU enumera denumirile înregistrărilor, descrierile, prețurile "
+"sau alte detalii - previzualizările se ocupă de ele\n"
+"            - NU folosi liste cu buline sau numerotate și NU enumera "
+"NICIODATĂ rezultatele căutării în răspuns, chiar dacă sunt doar câteva. "
+"Previzualizările vor arăta toate informațiile necesare într-un mod clar.\n"
+"\n"
+"            ## Modelele cu carduri de previzualizare bogate sunt în "
+"prezent:\n"
+"            - Produse (`product.template`, `product.product`), Programări "
+"(`appointment.type`), Evenimente (`event.event`),\n"
+"            Articole de blog (`blog.post`), Cursuri (`slide.channel`), "
+"Lecții/Diapozitive (`slide.slide`) și Joburi (`hr.job`).\n"
+"            - Toate celelalte previzualizări de înregistrări sunt afișate ca "
+"linkuri obișnuite.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_adjust_search
+msgid ""
+"\n"
+"            Adjusts the UI to change to edit the search filters, groupbys, "
+"view type, ...\n"
+"            The current view, active filters, facets, ... are given in the "
+"\"Current View\" section of the context message.\n"
+"        "
+msgstr ""
+"\n"
+"            Ajustează interfața pentru a modifica filtrele de căutare, "
+"grupările, tipul de vizualizare, ...\n"
+"            Vizualizarea curentă, filtrele active, fațetele, ... sunt "
+"indicate în secțiunea „Current View\" din mesajul de context.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_compute_date
+msgid ""
+"\n"
+"            Computes exact date/datetime values for relative date "
+"expressions. Can traverse years, quarters, months, weeks, and days, and "
+"anchor to specific weekdays or times.\n"
+"\n"
+"            **Returns**:\n"
+"            - Date fields: 'YYYY-MM-DD' (in user timezone)\n"
+"            - Datetime fields: 'YYYY-MM-DD HH:MM:SS' (in UTC)\n"
+"\n"
+"            **Core Concepts**:\n"
+"\n"
+"            1. **Operations**: Sequential transformations applied to current "
+"time\n"
+"               - navigate: Move through time periods\n"
+"                 * Required: type=\"navigate\", period (minute/hour/day/week/"
+"month/quarter/year), offset (negative=past, positive=future)\n"
+"                 * Optional: boundary ('start' or 'end' of period)\n"
+"               - find_previous: Search backward for specific weekday\n"
+"                 * Required: type=\"find_previous\", weekday (0-6)\n"
+"                 * Note: boundary not supported - use pin for time "
+"adjustment\n"
+"               - find_next: Search forward for specific weekday\n"
+"                 * Required: type=\"find_next\", weekday (0-6)\n"
+"                 * Note: boundary not supported - use pin for time "
+"adjustment\n"
+"\n"
+"            2. **Pin**: Final anchoring to specific position (applied after "
+"all operations)\n"
+"               - day: Lock to specific day (integer 1-31) or weekday "
+"occurrence (object with weekday 0-6, occurrence 1-5)\n"
+"               - time: Set specific time ('HH:MM' or 'HH:MM:SS')\n"
+"\n"
+"            **Examples**:\n"
+"\n"
+"            # \"Yesterday at midnight\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"day\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"Next Friday at 5 PM\"\n"
+"            {\"operations\": [{\"type\": \"find_next\", \"weekday\": 4}], "
+"\"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # \"Start of last week\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"week\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"First Monday of last month\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}], \"pin\": {\"day\": "
+"{\"weekday\": 0, \"occurrence\": 1}}}\n"
+"\n"
+"            # \"3rd week of 2 quarters ago\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -2, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"week\", \"offset\": 2, \"boundary\": "
+"\"start\"}]}\n"
+"\n"
+"            # \"Last Monday at 5 PM\"\n"
+"            {\"operations\": [{\"type\": \"find_previous\", \"weekday\": "
+"0}], \"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # \"5 days into last month\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": 5}]}\n"
+"\n"
+"            # \"2nd week of 3 years ago\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"year\", "
+"\"offset\": -3, \"boundary\": \"start\"}, {\"type\": \"navigate\", "
+"\"period\": \"week\", \"offset\": 1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"10 days before end of last quarter\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -1, \"boundary\": \"end\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": -10}]}\n"
+"\n"
+"            Note: Weekday values are 0=Monday through 6=Sunday. Weeks start "
+"Monday (ISO 8601).\n"
+"        "
+msgstr ""
+"\n"
+"            Calculează valori exacte de dată/dată și oră pentru expresii de "
+"date relative. Poate parcurge ani, trimestre, luni, săptămâni și zile și "
+"poate ancora la anumite zile ale săptămânii sau ore.\n"
+"\n"
+"            **Returnează**:\n"
+"            - Câmpuri de tip dată: 'YYYY-MM-DD' (în fusul orar al "
+"utilizatorului)\n"
+"            - Câmpuri de tip dată și oră: 'YYYY-MM-DD HH:MM:SS' (în UTC)\n"
+"\n"
+"            **Concepte de bază**:\n"
+"\n"
+"            1. **Operații**: Transformări secvențiale aplicate momentului "
+"curent\n"
+"               - navigate: Parcurge perioade de timp\n"
+"                 * Obligatoriu: type=\"navigate\", period (minute/hour/day/"
+"week/month/quarter/year), offset (negativ=trecut, pozitiv=viitor)\n"
+"                 * Opțional: boundary ('start' sau 'end' al perioadei)\n"
+"               - find_previous: Caută înapoi o anumită zi a săptămânii\n"
+"                 * Obligatoriu: type=\"find_previous\", weekday (0-6)\n"
+"                 * Notă: boundary nu este acceptat - folosiți pin pentru "
+"ajustarea orei\n"
+"               - find_next: Caută înainte o anumită zi a săptămânii\n"
+"                 * Obligatoriu: type=\"find_next\", weekday (0-6)\n"
+"                 * Notă: boundary nu este acceptat - folosiți pin pentru "
+"ajustarea orei\n"
+"\n"
+"            2. **Pin**: Ancorarea finală la o poziție specifică (aplicată "
+"după toate operațiile)\n"
+"               - day: Fixează o anumită zi (număr întreg 1-31) sau apariția "
+"unei zile a săptămânii (obiect cu weekday 0-6, occurrence 1-5)\n"
+"               - time: Setează o oră specifică ('HH:MM' sau 'HH:MM:SS')\n"
+"\n"
+"            **Exemple**:\n"
+"\n"
+"            # „Ieri la miezul nopții\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"day\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # „Vineri viitoare la ora 17:00\"\n"
+"            {\"operations\": [{\"type\": \"find_next\", \"weekday\": 4}], "
+"\"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # „Începutul săptămânii trecute\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"week\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # „Prima zi de luni din luna trecută\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}], \"pin\": {\"day\": "
+"{\"weekday\": 0, \"occurrence\": 1}}}\n"
+"\n"
+"            # „A 3-a săptămână de acum 2 trimestre\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -2, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"week\", \"offset\": 2, \"boundary\": "
+"\"start\"}]}\n"
+"\n"
+"            # „Ultima zi de luni la ora 17:00\"\n"
+"            {\"operations\": [{\"type\": \"find_previous\", \"weekday\": "
+"0}], \"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # „5 zile după începutul lunii trecute\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": 5}]}\n"
+"\n"
+"            # „A 2-a săptămână de acum 3 ani\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"year\", "
+"\"offset\": -3, \"boundary\": \"start\"}, {\"type\": \"navigate\", "
+"\"period\": \"week\", \"offset\": 1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # „10 zile înainte de sfârșitul trimestrului trecut\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -1, \"boundary\": \"end\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": -10}]}\n"
+"\n"
+"            Notă: Valorile zilelor săptămânii sunt 0=luni până la "
+"6=duminică. Săptămânile încep luni (ISO 8601).\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_menus
+msgid ""
+"\n"
+"            For each menu accessible to the current user, this tool returns "
+"the menu id and complete name, the related action id, action type and action "
+"explanation\n"
+"            the available view types and default view type and the model of "
+"the view.\n"
+"        "
+msgstr ""
+"\n"
+"            Pentru fiecare meniu accesibil utilizatorului curent, acest "
+"instrument returnează id-ul și numele complet al meniului, id-ul acțiunii "
+"asociate, tipul acțiunii și explicația acțiunii,\n"
+"            tipurile de vizualizare disponibile, tipul de vizualizare "
+"implicit și modelul vizualizării.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_read_binary_content
+msgid ""
+"\n"
+"            Read the content of attachments, images, or any binary field for "
+"any record.\n"
+"        "
+msgstr ""
+"\n"
+"            Citește conținutul atașamentelor, imaginilor sau al oricărui "
+"câmp binar pentru orice înregistrare.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_graph
+msgid ""
+"\n"
+"            Redirects the UI to the Graph view of the given menu\n"
+"            Ideal for trends, comparisons, distributions, visual KPIs.\n"
+"        "
+msgstr ""
+"\n"
+"            Redirecționează interfața către vizualizarea Grafic a meniului "
+"dat.\n"
+"            Ideal pentru tendințe, comparații, distribuții, KPI vizuali.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_kanban
+msgid ""
+"\n"
+"            Redirects the UI to the Kanban view of the given menu.\n"
+"            Ideal for: stage/status visualization, pipeline views, task "
+"boards, workflow management\n"
+"        "
+msgstr ""
+"\n"
+"            Redirecționează interfața către vizualizarea Kanban a meniului "
+"dat.\n"
+"            Ideal pentru: vizualizarea etapelor/stărilor, fluxuri de "
+"vânzări, tablouri de sarcini, fluxuri de lucru.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_list
+msgid ""
+"\n"
+"            Redirects the UI to the List view of a given menu.\n"
+"            Ideal when the user needs to review, filter, sort or export "
+"data\n"
+"        "
+msgstr ""
+"\n"
+"            Redirecționează interfața către vizualizarea Listă a unui meniu "
+"dat.\n"
+"            Ideal când utilizatorul trebuie să revizuiască, să filtreze, să "
+"sorteze sau să exporte date\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_pivot
+msgid ""
+"\n"
+"            Redirects the UI to the Pivot view of the given menu.\n"
+"            Ideal for \"Reporting\" app menus, \"Top N\" queries, rankings, "
+"cross-tabulation, performance metrics, aggregate measures.\n"
+"        "
+msgstr ""
+"\n"
+"            Redirecționează interfața către vizualizarea Pivot a meniului "
+"dat.\n"
+"            Ideal pentru meniurile aplicațiilor de „Raportare\", interogări "
+"„Top N\", clasamente, tabele încrucișate.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_menu_details
+msgid ""
+"\n"
+"            Retrieves detailed information for the given menu ids, including "
+"the action_id, the technical model name, the default filters and groupings, "
+"the domain, and the search view details (list of searchable fields, "
+"available filters and grouping options).\n"
+"            Use it before opening a view.\n"
+"        "
+msgstr ""
+"\n"
+"            Preia informații detaliate pentru id-urile de meniu date, "
+"inclusiv action_id, numele tehnic al modelului, filtrele și grupările "
+"implicite, domeniul și detaliile vizualizării de căutare (lista câmpurilor "
+"căutabile, filtrele disponibile și opțiunile de grupare).\n"
+"            Folosește-l înainte de a deschide o vizualizare.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_compute_report_measures
+msgid ""
+"\n"
+"            Retrieves numeric fields (measures) available for aggregation in "
+"pivot/graph views.\n"
+"            It must be called before opening a pivot or a graph menu to get "
+"the menu's available measures\n"
+"        "
+msgstr ""
+"\n"
+"            Preia câmpurile numerice (măsurile) disponibile pentru agregare "
+"în vizualizările pivot/grafic.\n"
+"            Trebuie apelat înainte de a deschide un meniu pivot sau grafic, "
+"pentru a obține măsurile disponibile ale meniului\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_fields
+msgid ""
+"\n"
+"            Retrieves the searchable fields for the given model that can be "
+"used in domain filters and grouping.\n"
+"            Essential for building valid domains. Only the fields returned "
+"by this tool can be used in domains.\n"
+"            Essential for updating records.\n"
+"        "
+msgstr ""
+"\n"
+"            Preia câmpurile căutabile ale modelului dat, care pot fi "
+"folosite în filtre de domeniu și grupări.\n"
+"            Esențial pentru construirea unor domenii valide. Doar câmpurile "
+"returnate de acest instrument pot fi folosite în domenii.\n"
+"            Esențial pentru actualizarea înregistrărilor.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_models
+msgid ""
+"\n"
+"            Returns all Odoo models (excluding transient and abstract "
+"models) accessible to the current user, with their technical name and "
+"description.\n"
+"            Use this tool to identify the correct technical model name "
+"before searching, creating, or updating records.\n"
+"        "
+msgstr ""
+"\n"
+"            Returnează toate modelele Odoo (cu excepția celor tranzitorii și "
+"abstracte) accesibile utilizatorului curent, cu numele lor tehnic și "
+"descrierea.\n"
+"            Folosește acest instrument pentru a identifica numele tehnic "
+"corect al modelului înainte de a căuta, crea sau actualiza înregistrări.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_run_view_action
+msgid ""
+"\n"
+"            Runs to open views of type `ir.actions.client` and "
+"`ir.actions.report` in an Odoo database.\n"
+"        "
+msgstr ""
+"\n"
+"            Rulează pentru a deschide vizualizări de tip `ir.actions.client` "
+"și `ir.actions.report` într-o bază de date Odoo.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_search
+msgid ""
+"\n"
+"            Search for records and their values in the database.\n"
+"            Ideal for \"Do I have...\", \"Is there any\", \"What is the name "
+"of\", searching for relations, ...\n"
+"            Returns {records, total_count} and a pagination hint when more "
+"rows remain; by default only display_name is fetched (pass `fields` for "
+"more) and at most 50 rows (max 200) are returned.\n"
+"        "
+msgstr ""
+"\n"
+"            Caută înregistrări și valorile lor în baza de date.\n"
+"            Ideal pentru „Am...\", „Există vreun...\", „Care este numele..."
+"\", căutarea relațiilor, ...\n"
+"            Returnează {records, total_count} și o sugestie de paginare când "
+"mai rămân rânduri; implicit se preia doar display_name (transmite `fields` "
+"pentru mai multe) și se returnează cel mult 50 de rânduri (maximum 200).\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_read_group
+msgid ""
+"\n"
+"            Search for records to group them by specific values and perform "
+"aggregate calculations like sums, averages, or counts. Use this tool when "
+"users ask for totals, statistics, or data distributions across different "
+"categories.\n"
+"        "
+msgstr ""
+"\n"
+"            Caută înregistrări pentru a le grupa după anumite valori și a "
+"efectua calcule agregate precum sume, medii sau numărători. Folosește acest "
+"instrument când utilizatorii cer totaluri, statistici sau distribuții de "
+"date pe diferite categorii.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_ask_user_question
+msgid ""
+"\n"
+"            Use this tool when you want the user to choose a direction or "
+"action so that their selection determines what you do next. This includes\n"
+"            presenting ideas, suggestions, recommendations, alternatives, "
+"improvements, or next actions for the user to select. It presents clickable "
+"options instead\n"
+"            of listing choices in prose. When recommending improvements, "
+"ALWAYS make each recommendation a selectable action with this tool; do not "
+"give a prose list and then offer to apply it.\n"
+"            ## RULES\n"
+"            - Ask one focused question that resolves one decision, with 2-4 "
+"options.\n"
+"            - Each option must be a direct answer or action for that "
+"question. If you need several unrelated pieces of information,\n"
+"            ask one question per information instead of combining the "
+"questions into a single option list.\n"
+"            - The question itself must be a complete, standalone question - "
+"full question sentence, clear on its own without relying on the\n"
+"            preceding text for grammar or meaning. Not a fragment or label "
+"(e.g. \"Which lighting style should the scene use?\" not \"Lighting style:"
+"\").\n"
+"            - Each option must stand alone as a specific action; "
+"understandable and actionable without rereading the question (e.g. \"Use "
+"warm\n"
+"            ambient lighting,\" not \"Lighting atmosphere\" or \"Yes\"). "
+"Options must be mutually exclusive unless combining them is meaningful, in\n"
+"            which case set multi_select to true so users can pick more than "
+"one, but never add a collective or catch-all option (e.g. \"All of\n"
+"            the above,\" \"None,\" \"Combination of these,\" \"Mix of "
+"options\"), since multi_select already lets users select every option "
+"individually.\n"
+"            - Never pad the list with a no-op choice (\"Skip,\" \"Not now,\" "
+"\"Maybe later\"): the user can skip the question, and can\n"
+"            type an unlisted answer when allow_free_text is true.\n"
+"            - The options are the answer itself, not labels for an answer "
+"you will expand afterwards. If you would follow the\n"
+"            user's selection by writing out the content behind every label "
+"anyway, you are not asking a question - just write the answer.\n"
+"            - Never add an \"Other\" / \"Something else\" / \"Custom\" "
+"choice - a free-text alternative is already offered automatically when\n"
+"            allow_free_text is true (see below), and none is offered at all "
+"when it's false.\n"
+"            - Use a direct answer or action when the answer is already known "
+"from context, a reasonable default is clear, or another tool\n"
+"            already handles its own confirmation flow. Ask in plain text "
+"when fewer than two meaningful options exist.\n"
+"            - Do not ask about minor field choices when creating or updating "
+"records. Use a reasonable default unless it affects what the user asked "
+"for.\n"
+"            - Never ask a question the user's latest message already "
+"answered. If they ask for a given number of ideas, options, or\n"
+"            strategies, provide exactly that many. Use this tool only when "
+"they need to choose or apply one or more of them; otherwise answer "
+"directly.\n"
+"            ## MULTISELECT\n"
+"            - Set multi_select to true only when the user may choose more "
+"than one answer/action to this one question and each option is independently "
+"meaningful on its own.\n"
+"            - An option that bundles several independently applicable "
+"actions together (e.g. \"Apply the copy and layout refinements\") is a sign "
+"you\n"
+"            collapsed choices that should be separate: split each "
+"independent action into its own option and set multi_select to true, instead "
+"of\n"
+"            forcing an all-or-nothing pick.\n"
+"            - multi_select is one flag for the whole list: only set it true "
+"if every option is independently selectable. If any\n"
+"            option is mutually exclusive with the rest, leave it false.\n"
+"            - Any combination of options must remain coherent: if selecting "
+"two of them together would conflict or not make\n"
+"            sense, they don't belong in the same list.\n"
+"            ## ALLOW_FREE_TEXT\n"
+"            - Explicitly set allow_free_text to true in most tool calls, so "
+"the user can provide an unlisted answer.\n"
+"            - Set it to false only for a complete, fixed set of valid "
+"answers - e.g. a plain yes/no question,\n"
+"            picking a record from a fixed set of search/lookup results, or "
+"choosing from a constant enum where every\n"
+"            valid value is already listed. In these cases nothing outside "
+"the listed choices is a valid answer.\n"
+"            ## USER ANSWER\n"
+"            - The user's answer is confirmation to proceed with whatever you "
+"are doing. When the question was asked mainly to get information needed to "
+"execute an action,\n"
+"            act on the answer immediately; don't just restate the choice and "
+"wait for a separate \"apply it,\" \"do it,\" or \"confirm\" message.\n"
+"            - Your next turn must be constrained by the selection, move "
+"forward with only what was selected.\n"
+"            - Only ask a follow-up question if a *new* piece of information "
+"is genuinely still missing.\n"
+"        "
+msgstr ""
+"\n"
+"            Folosește acest instrument când vrei ca utilizatorul să aleagă o "
+"direcție sau o acțiune, astfel încât selecția lui să determine ce faci în "
+"continuare. Aceasta include\n"
+"            prezentarea de idei, sugestii, recomandări, alternative, "
+"îmbunătățiri sau acțiuni următoare dintre care utilizatorul să aleagă. "
+"Prezintă opțiuni pe care se poate da clic, în loc\n"
+"            să enumere variantele în proză. Când recomanzi îmbunătățiri, "
+"transformă ÎNTOTDEAUNA fiecare recomandare într-o acțiune selectabilă cu "
+"acest instrument; nu oferi o listă în proză și apoi să propui să o aplici.\n"
+"            ## REGULI\n"
+"            - Pune o singură întrebare concentrată, care rezolvă o singură "
+"decizie, cu 2-4 opțiuni.\n"
+"            - Fiecare opțiune trebuie să fie un răspuns sau o acțiune "
+"directă pentru acea întrebare. Dacă ai nevoie de mai multe informații fără "
+"legătură între ele,\n"
+"            pune câte o întrebare pentru fiecare informație, în loc să "
+"combini întrebările într-o singură listă de opțiuni.\n"
+"            - Întrebarea în sine trebuie să fie completă și de sine "
+"stătătoare - o propoziție interogativă întreagă, clară prin ea însăși, fără "
+"a depinde de\n"
+"            textul anterior pentru gramatică sau sens. Nu un fragment sau o "
+"etichetă (de ex. „Ce stil de iluminare ar trebui să folosească scena?\" nu "
+"„Stil de iluminare:\").\n"
+"            - Fiecare opțiune trebuie să fie de sine stătătoare, ca o "
+"acțiune specifică; ușor de înțeles și de aplicat fără a reciti întrebarea "
+"(de ex. „Folosește\n"
+"            iluminare ambientală caldă\", nu „Atmosfera de iluminare\" sau "
+"„Da\"). Opțiunile trebuie să se excludă reciproc, cu excepția cazului în "
+"care combinarea lor are sens, caz în\n"
+"            care setează multi_select pe true pentru ca utilizatorii să "
+"poată alege mai multe, dar nu adăuga niciodată o opțiune colectivă sau "
+"generală (de ex. „Toate\n"
+"            cele de mai sus\", „Niciuna\", „Combinație a acestora\", „Mix de "
+"opțiuni\"), deoarece multi_select permite deja selectarea individuală a "
+"fiecărei opțiuni.\n"
+"            - Nu umple niciodată lista cu o alegere fără efect („Omite\", "
+"„Nu acum\", „Poate mai târziu\"): utilizatorul poate omite întrebarea și "
+"poate\n"
+"            introduce un răspuns nelistat când allow_free_text este true.\n"
+"            - Opțiunile sunt chiar răspunsul, nu etichete pentru un răspuns "
+"pe care îl vei dezvolta ulterior. Dacă ai urma selecția\n"
+"            utilizatorului scriind oricum conținutul din spatele fiecărei "
+"etichete, nu pui o întrebare - scrie pur și simplu răspunsul.\n"
+"            - Nu adăuga niciodată o alegere „Altceva\" / „Altă variantă\" / "
+"„Personalizat\" - o alternativă cu text liber este oferită automat\n"
+"            când allow_free_text este true (vezi mai jos), iar când este "
+"false nu se oferă niciuna.\n"
+"            - Folosește un răspuns sau o acțiune directă când răspunsul este "
+"deja cunoscut din context, o valoare implicită rezonabilă este clară sau un "
+"alt instrument\n"
+"            își gestionează deja propriul flux de confirmare. Întreabă în "
+"text simplu când există mai puțin de două opțiuni semnificative.\n"
+"            - Nu întreba despre alegeri minore de câmpuri la crearea sau "
+"actualizarea înregistrărilor. Folosește o valoare implicită rezonabilă, cu "
+"excepția cazului în care afectează ceea ce a cerut utilizatorul.\n"
+"            - Nu pune niciodată o întrebare la care ultimul mesaj al "
+"utilizatorului a răspuns deja. Dacă cere un anumit număr de idei, opțiuni "
+"sau\n"
+"            strategii, oferă exact atâtea. Folosește acest instrument doar "
+"când trebuie să aleagă sau să aplice una sau mai multe dintre ele; altfel "
+"răspunde direct.\n"
+"            ## MULTISELECT\n"
+"            - Setează multi_select pe true doar când utilizatorul poate "
+"alege mai multe răspunsuri/acțiuni la această întrebare și fiecare opțiune "
+"are sens independent.\n"
+"            - O opțiune care grupează mai multe acțiuni aplicabile "
+"independent (de ex. „Aplică rafinările de text și de aspect\") este un semn "
+"că ai contopit alegeri\n"
+"            care ar trebui separate: împarte fiecare acțiune independentă în "
+"propria opțiune și setează multi_select pe true, în loc să\n"
+"            forțezi o alegere totul sau nimic.\n"
+"            - multi_select este un singur indicator pentru întreaga listă: "
+"setează-l pe true doar dacă fiecare opțiune poate fi selectată independent. "
+"Dacă vreo\n"
+"            opțiune se exclude reciproc cu celelalte, lasă-l pe false.\n"
+"            - Orice combinație de opțiuni trebuie să rămână coerentă: dacă "
+"selectarea a două dintre ele împreună ar intra în conflict sau nu ar\n"
+"            avea sens, ele nu aparțin aceleiași liste.\n"
+"            ## ALLOW_FREE_TEXT\n"
+"            - Setează explicit allow_free_text pe true în majoritatea "
+"apelurilor, pentru ca utilizatorul să poată da un răspuns nelistat.\n"
+"            - Setează-l pe false doar pentru un set complet și fix de "
+"răspunsuri valide - de ex. o simplă întrebare da/nu,\n"
+"            alegerea unei înregistrări dintr-un set fix de rezultate de "
+"căutare, sau alegerea dintr-o enumerare constantă în care fiecare\n"
+"            valoare validă este deja listată. În aceste cazuri nimic în "
+"afara alegerilor listate nu este un răspuns valid.\n"
+"            ## RĂSPUNSUL UTILIZATORULUI\n"
+"            - Răspunsul utilizatorului este confirmarea de a continua cu "
+"ceea ce faci. Când întrebarea a fost pusă în principal pentru a obține "
+"informații necesare executării unei acțiuni,\n"
+"            acționează imediat pe baza răspunsului; nu reformula doar "
+"alegerea și nu aștepta un mesaj separat de tip „aplică\", „fă-o\" sau "
+"„confirmă\".\n"
+"            - Următorul tău pas trebuie să fie limitat de selecție, continuă "
+"doar cu ceea ce a fost selectat.\n"
+"            - Pune o întrebare suplimentară doar dacă lipsește cu adevărat o "
+"informație *nouă*.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_ai_generate_image
+msgid ""
+"\n"
+"Never use this tool preemptively. Use it once the user asks explicitly to "
+"generate an image and provide the details of the scene. only use it when the "
+"user asks explicitly to generate an image.\n"
+"Aspect Ratio: If the user does not explicitly specify an aspect ratio, "
+"default to a 1:1 (square) image format. Only use a different aspect ratio "
+"when the user clearly requests it.\n"
+"        "
+msgstr ""
+"\n"
+"Nu folosi niciodată acest instrument preventiv. Folosește-l doar când "
+"utilizatorul cere explicit să generezi o imagine și furnizează detaliile "
+"scenei. Folosește-l doar când utilizatorul cere explicit generarea unei "
+"imagini.\n"
+"Raport de aspect: Dacă utilizatorul nu specifică explicit un raport de "
+"aspect, folosește implicit formatul 1:1 (pătrat). Folosește un alt raport de "
+"aspect doar când utilizatorul îl cere clar.\n"
+"        "
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "%(nb_records)s records (%(record_model)s)"
+msgstr "%(nb_records)s înregistrări (%(record_model)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.js:0
+msgid "%(send_text)s (Enter)"
+msgstr "%(send_text)s (Enter)"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_enhance_image
+msgid ""
+"1. If an image is provided:\n"
+"    - Ask the user what changes they would like to make. \n"
+"    - Provide a few concise example options inspired by the image (e.g., "
+"lighting, time of day, motion blur, color temperature, background, etc.). \n"
+"    - The response must be **a list of 3 recommended changes**.\n"
+"    - Keep it **very concise and direct**.\n"
+"        \n"
+"2. If no image is provided:\n"
+"    - Ask the user to provide an image.\n"
+"    - Ask them to mention the enhancements they would like.\n"
+"\n"
+"Example (image provided):\n"
+"    What changes would you like to make to this image?\n"
+"    - time of day.\n"
+"    - motion blur amount.\n"
+"    - background style.\n"
+"Example (no image):\n"
+"    Please provide an image and tell me what enhancement you would like to "
+"see in the image."
+msgstr ""
+"1. Dacă este furnizată o imagine:\n"
+"    - Întreabă utilizatorul ce modificări dorește să facă.  \n"
+"    - Oferă câteva opțiuni scurte, exemplificative, inspirate de imagine (de "
+"ex. iluminare, momentul zilei, estomparea mișcării, temperatura culorii, "
+"fundal etc.).  \n"
+"    - Răspunsul trebuie să fie **o listă de 3 modificări recomandate**.\n"
+"    - Păstrează-l **foarte concis și direct**.\n"
+"        \n"
+"2. Dacă nu este furnizată nicio imagine:\n"
+"    - Cere utilizatorului să furnizeze o imagine.\n"
+"    - Cere-i să menționeze îmbunătățirile pe care le dorește.\n"
+"\n"
+"Exemplu (imagine furnizată):\n"
+"    Ce modificări ați dori să faceți acestei imagini?\n"
+"    - momentul zilei.\n"
+"    - gradul de estompare a mișcării.\n"
+"    - stilul fundalului.\n"
+"Exemplu (fără imagine):\n"
+"    Vă rog să furnizați o imagine și să-mi spuneți ce îmbunătățire ați dori "
+"să vedeți în imagine."
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid ""
+"<i class=\"oi text-warning me-2\" data-icon=\"warning\" invisible=\"not "
+"ai_tool_show_warning\" aria-hidden=\"true\" title=\"The AI will not be "
+"limited by the groups defined on tools\"/>"
+msgstr ""
+"<i class=\"oi text-warning me-2\" data-icon=\"warning\" invisible=\"not "
+"ai_tool_show_warning\" aria-hidden=\"true\" title=\"AI-ul nu va fi limitat "
+"de grupurile definite pe instrumente\"/>"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "<span>with arguments</span>"
+msgstr "<span>cu argumente</span>"
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_composer_unique_agent_interface_model
+msgid "A rule with this Action and Model combination already exists."
+msgstr "Există deja o regulă cu această combinație de acțiune și model."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_complete_child_wait
+msgid "A session waiting for a child must retain its pending tool call."
+msgstr ""
+"O sesiune care așteaptă un copil trebuie să păstreze apelul de instrument în "
+"așteptare."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__skill_ids
+msgid ""
+"A skill includes instructions and tools that guide Odoo AI in helping the "
+"user complete their tasks."
+msgstr ""
+"O aptitudine include instrucțiuni și instrumente care îl ghidează pe Odoo AI "
+"în a-l ajuta pe utilizator să-și îndeplinească sarcinile."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_complete_interaction_wait
+msgid "A waiting AI interaction must retain its continuation data."
+msgstr ""
+"O interacțiune AI în așteptare trebuie să păstreze datele de continuare."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_web_page_url_uniq
+msgid "A web page for this URL already exists."
+msgstr "Există deja o pagină web pentru acest URL."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/file_selector/file_selector_control_panel_patch.xml:0
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+#: code:addons/ai/static/src/file_viewer/file_viewer.xml:0
+#: code:addons/ai/static/src/web/systray_action.xml:0
+#: model:ir.model.fields.selection,name:ai.selection__ir_actions_server__state__ai
+#: model:ir.module.module,shortdesc:base.module_ai
+msgid "AI"
+msgstr "AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_action_prompt
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_action_prompt
+msgid "AI Action Prompt"
+msgstr "Promptul Acțiunii AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_agent
+msgid "AI Agent"
+msgstr "Agent AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_agent_source
+msgid "AI Agent Source"
+msgstr "Sursa Agent AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__ai_sources_ids
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__ai_sources_ids
+msgid "AI Agent Sources"
+msgstr "Surse agent AI"
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_discuss_channel_ai_channel_type_check
+msgid "AI Agent can only be set for ai_chat or livechat channels."
+msgstr "Agentul AI poate fi setat doar pentru canalele ai_chat sau livechat."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "AI Chat Settings"
+msgstr "Setări chat AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_embedding_mixin
+msgid "AI Embedding Mixin"
+msgstr "Mixin embedding AI"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_embed_records_ir_actions_server
+msgid "AI Embedding: Create records embedding"
+msgstr "Embedding AI: creează embedding-ul înregistrărilor"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_generate_embedding_ir_actions_server
+msgid "AI Embedding: Generate Embeddings"
+msgstr "Embedding AI: Generează Embeddings"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_update_deprecated_embedding_models_ir_actions_server
+msgid "AI Embedding: Update deprecated embedding models"
+msgstr "Embedding AI: actualizează modelele de embedding depășite"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_attachment_vacuum
+msgid "AI Generated Attachments that aren't used and should be autovacuumed"
+msgstr ""
+"Atașamente generate de AI care nu sunt folosite și trebuie curățate automat "
+"(autovacuum)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "AI Prompt Tools"
+msgstr "Instrumente Prompt AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_schema
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_schema
+msgid "AI Schema"
+msgstr "Schemă AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_session
+msgid "AI Session"
+msgstr "Sesiune AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_session_event
+msgid "AI Session Event"
+msgstr "Eveniment de sesiune AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_tool
+msgid "AI Tool"
+msgstr "Instrument AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_description
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_description
+msgid "AI Tool Description"
+msgstr "Descrierea Instrumentului AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_name
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_name
+msgid "AI Tool Name"
+msgstr "Nume instrument AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_thinking_text
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_thinking_text
+msgid "AI Tool Thinking Text"
+msgstr "Text de gândire al instrumentului AI"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_adjust_search
+msgid "AI Tool: Adjust Search"
+msgstr "Instrument AI: ajustare căutare"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_compute_date
+msgid "AI Tool: Compute Date"
+msgstr "Instrument AI: calcul dată"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_compute_report_measures
+msgid "AI Tool: Compute Report Measures"
+msgstr "Instrument AI: calcul măsuri raport"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_continue_session
+msgid "AI Tool: Continue Session"
+msgstr "Instrument AI: continuare sesiune"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_create_records
+msgid "AI Tool: Create Records"
+msgstr "Instrument AI: creare înregistrări"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_ai_generate_image
+msgid "AI Tool: Generate an Image"
+msgstr "Instrument AI: generare imagine"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_fields
+msgid "AI Tool: Get Fields"
+msgstr "Instrument AI: obținere câmpuri"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_menu_details
+msgid "AI Tool: Get Menu Details"
+msgstr "Instrument AI: obținere detalii meniu"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_menus
+msgid "AI Tool: Get Menus"
+msgstr "Instrument AI: obținere meniuri"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_models
+msgid "AI Tool: Get Models"
+msgstr "Instrument AI: obținere modele"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_load_skills
+msgid "AI Tool: Load Skills"
+msgstr "Instrument AI: încărcare aptitudini"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_graph
+msgid "AI Tool: Open Menu Graph"
+msgstr "Instrument AI: deschidere grafic meniu"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_kanban
+msgid "AI Tool: Open Menu Kanban"
+msgstr "Instrument AI: deschidere kanban meniu"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_list
+msgid "AI Tool: Open Menu List"
+msgstr "Instrument AI: deschidere listă meniu"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_pivot
+msgid "AI Tool: Open Menu Pivot"
+msgstr "Instrument AI: deschidere pivot meniu"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_preview_records
+msgid "AI Tool: Prepare Record Previews"
+msgstr "Instrument AI: pregătire previzualizări înregistrări"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_read_binary_content
+msgid "AI Tool: Read Binary Content"
+msgstr "Instrument AI: citire conținut binar"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_read_group
+msgid "AI Tool: Read group"
+msgstr "Instrument AI: citire grup"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_run_view_action
+msgid "AI Tool: Run view action"
+msgstr "Instrument AI: rulare acțiune vizualizare"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_search
+msgid "AI Tool: Search"
+msgstr "Instrument AI: căutare"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_start_session
+msgid "AI Tool: Start Session"
+msgstr "Instrument AI: pornire sesiune"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_update_records
+msgid "AI Tool: Update Records"
+msgstr "Instrument AI: actualizare înregistrări"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_ai_web_search
+msgid "AI Tool: Web Search"
+msgstr "Instrument AI: căutare web"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+#: model:ir.model.fields,field_description:ai.field_ai_skill__tool_ids
+msgid "AI Tools"
+msgstr "Instrumente AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_web_page
+msgid "AI Web Page"
+msgstr "Pagină web AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_web_scraper_batch
+msgid "AI Web Scraper Batch"
+msgstr "Lot de extragere web AI"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_run_web_scraper_ir_actions_server
+msgid "AI Web Scraper: Run Batches"
+msgstr "Extragere web AI: rulează loturile"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__discuss_channel__channel_type__ai_chat
+msgid "AI chat"
+msgstr "Chat AI"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "AI is listening..."
+msgstr "AI ascultă..."
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr ""
+"Configurații de modele AI (prompt implicit) pentru redactarea textelor."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent.py:0
+msgid "AI not reachable, AI Agent not found."
+msgstr "AI inaccesibil, Agentul AI nu a fost găsit."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "AI session expired. Please start a new session."
+msgstr "Sesiunea AI a expirat. Vă rugăm să porniți o sesiune nouă."
+
+#. module: ai
+#: model:ir.module.module,description:base.module_ai
+msgid "AI-related features are accessible with limited configurability."
+msgstr "Funcțiile legate de AI sunt accesibile cu configurabilitate limitată."
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_ask_user_question
+msgid "AI: Ask User Question"
+msgstr "AI: pune o întrebare utilizatorului"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "Access error"
+msgstr "Eroare de acces"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__interface_key
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "Action"
+msgstr "Acțiune"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "Action \"%(action)s\" done."
+msgstr "Acțiunea \"%(action)s\" finalizată."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Actions"
+msgstr "Acțiuni"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__active
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__is_active
+#: model:ir.model.fields,field_description:ai.field_ai_session__active
+msgid "Active"
+msgstr "Activ"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "Activity created for %(user)s."
+msgstr "Activitate creată pentru %(user)s."
+
+#. module: ai
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Add"
+msgstr "Adaugă"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Add \"%(record_name)s\""
+msgstr "Adaugă \"%(record_name)s\""
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Add notes about your upcoming meeting"
+msgstr "Adăugați note despre întâlnirea viitoare"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__agent_id
+#: model:ir.model.fields,field_description:ai.field_ai_composer__ai_agent_id
+#: model:ir.model.fields,field_description:ai.field_ai_session__agent_id
+#: model:ir.model.fields,field_description:ai.field_res_partner__agent_ids
+#: model:ir.model.fields,field_description:ai.field_res_users__agent_ids
+msgid "Agent"
+msgstr "Agent"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__name
+msgid "Agent Name"
+msgstr "Nume Agent"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Aggregated records in %s"
+msgstr "Înregistrări agregate în %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__ai_agent_id
+msgid "Ai Agent"
+msgstr "Agent AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__ai_composer_id
+msgid "Ai Composer"
+msgstr "Compozitor AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__ai_session_id
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__ai_session_ids
+msgid "Ai Session"
+msgstr "Sesiune AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_has_schema
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_has_schema
+msgid "Ai Tool Has Schema"
+msgstr "Instrumentul AI Are Schemă"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_is_candidate
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_is_candidate
+msgid "Ai Tool Is Candidate"
+msgstr "Instrumentul AI Este Candidat"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_show_warning
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_show_warning
+msgid "Ai Tool Show Warning"
+msgstr "Instrumentul AI Afișează Avertizare"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__allowed_agent_ids
+msgid "Allowed Agents"
+msgstr "Agenți permiși"
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_complete_request_data
+msgid "An active AI exchange must retain its complete model request data."
+msgstr ""
+"Un schimb AI activ trebuie să păstreze datele complete ale cererii către "
+"model."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "An error occurred"
+msgstr "A fost generată o eroare"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_summarize_chatter
+msgid ""
+"Analyze the provided Chatter feed text, stored in the message_ids field\n"
+"Strictly ignore all system-generated text (e.g., status changes, file upload "
+"notifications, timestamp logs, field updates).\n"
+"Focus exclusively on human-written messages to extract the core narrative.\n"
+"Produce an executive summary, made of clear bullet points, each of them "
+"containing a short sentence\n"
+"Keep bullet points punchy and professional. Do not include generic "
+"pleasantries (e.g., \"Hello\", \"Thanks\").\n"
+"\n"
+"Example: \n"
+"- John Doe asked if they could have a discount\n"
+"- Marc Demo explained that the seasonal discount had expired\n"
+"- John answered that in that case, he would have to think about it before "
+"signing the deal"
+msgstr ""
+"Analizează textul fluxului Chatter furnizat, stocat în câmpul message_ids\n"
+"Ignoră strict tot textul generat de sistem (de ex. schimbări de stare, "
+"notificări de încărcare a fișierelor, jurnale de marcaje temporale, "
+"actualizări de câmpuri).\n"
+"Concentrează-te exclusiv pe mesajele scrise de oameni pentru a extrage firul "
+"narativ principal.\n"
+"Produce un rezumat executiv, format din buline clare, fiecare conținând o "
+"propoziție scurtă\n"
+"Păstrează bulinele incisive și profesioniste. Nu include formule generice de "
+"politețe (de ex. „Bună ziua\", „Mulțumesc\").\n"
+"\n"
+"Exemplu:  \n"
+"- John Doe a întrebat dacă pot primi un discount\n"
+"- Marc Demo a explicat că discountul sezonier a expirat\n"
+"- John a răspuns că, în acest caz, ar trebui să se gândească înainte de a "
+"semna contractul"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_fields
+msgid "Analyzing model"
+msgstr "Se analizează modelul"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Approved automatically because auto-approval is enabled for this chat."
+msgstr ""
+"Aprobat automat deoarece aprobarea automată este activată pentru această "
+"conversație."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_actions_patch.js:0
+msgid ""
+"Are you sure you want to delete this AI chat? All its content will be lost."
+msgstr ""
+"Sigur doriți să ștergeți această conversație AI? Tot conținutul ei se va "
+"pierde."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/web/command_palette.js:0
+#: code:addons/ai/static/src/file_viewer/file_viewer.xml:0
+#: code:addons/ai/static/src/mail_composer_chatgpt.xml:0
+#: code:addons/ai/static/src/web/systray_action.xml:0
+msgid "Ask AI"
+msgstr "Întreabă AI"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__systray_ai_button
+msgid "Ask AI for help"
+msgstr "Cere ajutorul AI"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ir_attachment
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__attachment_id
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__attachment_id
+msgid "Attachment"
+msgstr "Atașament"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_embedding
+msgid "Attachment Chunks Embedding"
+msgstr "Embedding Fragmente Atașamente"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Auto-Approve Actions"
+msgstr "Aprobă automat acțiunile"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__auto_confirm
+msgid "Automatically confirm tool calls for the session"
+msgstr "Confirmă automat apelurile de instrumente pentru sesiune"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__available_prompt_ids
+msgid "Available User Prompts"
+msgstr "Prompturi Utilizator Disponibile"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__avatar_128
+msgid "Avatar"
+msgstr "Avatar"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__mail_call_artifact__transcription_state__pending
+msgid "Awaiting transcription"
+msgstr "Se așteaptă transcrierea"
+
+#. module: ai
+#: model:ir.model,name:ai.model_base
+msgid "Base"
+msgstr "Bază"
+
+#. module: ai
+#: model:ir.module.module,summary:base.module_ai
+msgid "Base module for AI features"
+msgstr "Modul de bază pentru funcțiile AI"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__uuid
+msgid "Batch UUID"
+msgstr "UUID lot"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_template__body_html
+msgid "Body"
+msgstr "Corp"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__sequence
+msgid ""
+"Built-in agents ship with a sequence below 10 to be listed first; custom "
+"agents default after them."
+msgstr ""
+"Agenții încorporați au o secvență sub 10 pentru a fi listați primii; agenții "
+"personalizați vin implicit după ei."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_skill__is_native_skill
+msgid "Built-in skill with fixed behavior that cannot be edited."
+msgstr "Aptitudine încorporată cu comportament fix, care nu poate fi editată."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_compute_date
+msgid "Calculating the date range"
+msgstr "Se calculează intervalul de date"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_call_artifact
+msgid "Call Artifact"
+msgstr "Artefact de apel"
+
+#. module: ai
+#: model:ir.model,name:ai.model_call_transcription_mixin
+msgid "Call Transcription Mixin"
+msgstr "Mixin transcriere apel"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__callback_model
+msgid "Callback Model"
+msgstr "Model callback"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Can not enable %(key1)s and %(key2)s at the same time"
+msgstr "Nu se pot activa %(key1)s și %(key2)s în același timp"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_patch.xml:0
+msgid "Cancel"
+msgstr "Anulează"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Cancel (%(keyboard_command)s)"
+msgstr "Anulează (%(keyboard_command)s)"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__channel_id
+msgid "Channel"
+msgstr "Canal"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Chat"
+msgstr "Conversație"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_discuss_channel__channel_type
+msgid ""
+"Chat is private and unique between 2 persons. Group is private among invited "
+"persons. Channel can be freely joined (depending on its configuration)."
+msgstr ""
+"Chat-ul este privat și unic între 2 persoane. Grupul este privat între "
+"persoanele invitate. Canalul poate fi accesat liber (în funcție de "
+"configurarea sa)."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__checksum
+msgid "Checksum"
+msgstr "Sumă de control"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__child_ids
+msgid "Child Sources"
+msgstr "Surse copil"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__content
+msgid "Chunk Content"
+msgstr "Conținutul Fragmentului"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/client_tools.js:0
+msgid "Close"
+msgstr "Închide"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__composer_id
+msgid "Composer"
+msgstr "Compozitor"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Computed a date range for %s"
+msgstr "S-a calculat un interval de date pentru %s"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/ai_user_input_request.xml:0
+msgid "Confirm"
+msgstr "Confirmă"
+
+#. module: ai
+#: model:ir.model,name:ai.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__content
+msgid "Content"
+msgstr "Conținut"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_compose_message__body
+#: model:ir.model.fields,field_description:ai.field_mail_composer_mixin__body
+msgid "Contents"
+msgstr "Conținut"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__default_prompt
+msgid "Context"
+msgstr "Context"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_continue_session
+msgid "Continuing an agent"
+msgstr "Se continuă un agent"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__channel_type
+msgid "Conversation Type"
+msgstr "Tip conversație"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_prompt_shortcut
+msgid "Convert a prompt in an email"
+msgstr "Convertește un prompt într-un email"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid ""
+"Convert to text (%(keyboard_command_1)s) or Send (%(keyboard_command_2)s)"
+msgstr ""
+"Convertește în text (%(keyboard_command_1)s) sau Trimite (%"
+"(keyboard_command_2)s)"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"Could you please provide info about '%s' as it is required to process your "
+"request"
+msgstr ""
+"Puteți vă rog să furnizați informații despre '%s' deoarece este necesar "
+"pentru procesarea cererii dumneavoastră"
+
+#. module: ai
+#: model:ir.model,website_form_label:ai.model_res_partner
+msgid "Create a Customer"
+msgstr "Creează un Client"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_skill
+msgid ""
+"Create a skill that leverages instructions and tools to direct Odoo AI in "
+"assisting the user with their tasks."
+msgstr ""
+"Creați o aptitudine care folosește instrucțiuni și instrumente pentru a-l "
+"ghida pe Odoo AI în a-l ajuta pe utilizator cu sarcinile lui."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_create_records
+msgid ""
+"Create records\n"
+"        This tool is used to create new records in the database. It exposes "
+"three main parameters:\n"
+"            - explanation: A message to explain the tool call with a "
+"question asking for user's CONFIRMATION.\n"
+"            - model_name: the technical name of the model to create records "
+"for\n"
+"            - preview_menu_id: the id of a menu to be used to generate a "
+"link (used in multiple records creation only)\n"
+"            - values: the list of records to create with their fields values."
+msgstr ""
+"Creează înregistrări\n"
+"        Acest instrument este folosit pentru a crea înregistrări noi în baza "
+"de date. Expune trei parametri principali:\n"
+"            - explanation: Un mesaj care explică apelul instrumentului, cu o "
+"întrebare prin care se cere CONFIRMAREA utilizatorului.\n"
+"            - model_name: numele tehnic al modelului pentru care se creează "
+"înregistrările\n"
+"            - preview_menu_id: id-ul unui meniu folosit pentru a genera un "
+"link (folosit doar la crearea mai multor înregistrări)\n"
+"            - values: lista înregistrărilor de creat, cu valorile câmpurilor "
+"lor."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_composer__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_skill__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_composer__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_session__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_skill__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__create_date
+msgid "Created on"
+msgstr "Creat pe"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Created records in %s"
+msgstr "Înregistrări create în %s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_create_records
+msgid "Creating some records"
+msgstr "Se creează câteva înregistrări"
+
+#. module: ai
+#: model:iap.service,unit_name:ai.iap_service_odoo_ai
+msgid "Credits"
+msgstr "Credite"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Current record"
+msgstr "Înregistrarea curentă"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__system_prompt
+msgid "Customize to control relevance and formatting."
+msgstr "Personalizați pentru a controla relevanța și formatarea."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"Declined by the user. Do not attempt to run this sub-agent again unless "
+"explicitly instructed."
+msgstr ""
+"Refuzat de utilizator. Nu încerca să rulezi din nou acest subagent decât "
+"dacă ți se cere explicit."
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_prompt_button
+msgid ""
+"Default action prompt that can be attached to AI UI rules for quick access "
+"by the user."
+msgstr ""
+"Prompt de acțiune implicit care poate fi atașat regulilor de interfață AI "
+"pentru acces rapid de către utilizator."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_start_session
+msgid ""
+"Delegate a focused task to an allowed agent. Returns its final answer and "
+"session ID."
+msgstr ""
+"Deleagă o sarcină concentrată unui agent permis. Returnează răspunsul său "
+"final și ID-ul sesiunii."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_actions_patch.js:0
+msgid "Delete AI chat"
+msgstr "Șterge conversația AI"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent__subtitle
+#: model:ir.model.fields,field_description:ai.field_ai_skill__description
+msgid "Description"
+msgstr "Descriere"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Dictate text or record a meeting"
+msgstr "Dictează text sau înregistrează o întâlnire"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__dirty
+msgid "Dirty"
+msgstr "Modificat"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_model_field_selector/ai_model_field_selector_popover.xml:0
+#: code:addons/ai/static/src/ai_prompt/ai_prompt.xml:0
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Discard"
+msgstr "Renunță"
+
+#. module: ai
+#: model:ir.model,name:ai.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "Canal de Discuții"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "Dismiss"
+msgstr "Destituire"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_composer__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_skill__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_tool__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__display_name
+#: model:ir.model.fields,field_description:ai.field_call_transcription_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_discuss_call_history__display_name
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__display_name
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__display_name
+#: model:ir.model.fields,field_description:ai.field_ir_model_fields__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_composer_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_message__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_render_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_template__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:ai.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nume Afișat"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__done
+msgid "Done"
+msgstr "Efectuat"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__mail_call_artifact__transcription_state__done
+msgid "Done transcribing"
+msgstr "Transcriere finalizată"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Edit"
+msgstr "Editare"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_prompt.xml:0
+msgid "Edit Prompt"
+msgstr "Editează promptul"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+msgid "Editor"
+msgstr "Editor"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_template
+msgid "Email Template"
+msgstr "Șablon email"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_thread
+msgid "Email Thread"
+msgstr "Fir Email"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__embedding_model
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__embedding_model
+msgid "Embedding Model"
+msgstr "Model Embedding"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__embedding_status
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__embedding_status
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__embedding_status
+msgid "Embedding Status"
+msgstr "Stare embedding"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__embedding_vector
+msgid "Embedding Vector"
+msgstr "Vector Embedding"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__embedding_error
+msgid "Embedding error"
+msgstr "Eroare embedding"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__enable_resources_only
+msgid "Enable resource restriction for the session"
+msgstr "Activează restricția de resurse pentru sesiune"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__enable_think_longer
+msgid "Enable think longer option for the session"
+msgstr "Activează opțiunea de gândire prelungită pentru sesiune"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__enable_web_search
+msgid "Enable web search capability for the session"
+msgstr "Activează capacitatea de căutare web pentru sesiune"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Enabled Skill %s"
+msgstr "Aptitudine activată %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Enabled Skills %s"
+msgstr "Aptitudini activate %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__error
+msgid "Error"
+msgstr "Eroare"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__error_details
+msgid "Error Details"
+msgstr "Detalii Eroare"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__mail_call_artifact__transcription_state__error
+msgid "Error, could not transcribe"
+msgstr "Eroare, transcrierea nu a reușit"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__event_ids
+msgid "Event"
+msgstr "Eveniment"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__failed
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__failed
+msgid "Failed"
+msgstr "Eșuat"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_attachment.py:0
+msgid ""
+"Failed to extract content from the attachment. Content must be at least 10 "
+"character long."
+msgstr ""
+"Extragerea conținutului din atașament a eșuat. Conținutul trebuie să aibă "
+"cel puțin 10 caractere."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "Failed to fetch the content of this URL."
+msgstr "Preluarea conținutului acestui URL a eșuat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid "Failed to process the content of this URL."
+msgstr "Procesarea conținutului acestui URL a eșuat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid "Failed to process this URL."
+msgstr "Procesarea acestui URL a eșuat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid ""
+"Failed to retrieve web page content. Content must be at least 10 characters "
+"long."
+msgstr ""
+"Preluarea conținutului paginii web a eșuat. Conținutul trebuie să aibă cel "
+"puțin 10 caractere."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "Failed to submit this URL for processing."
+msgstr "Trimiterea acestui URL spre procesare a eșuat."
+
+#. module: ai
+#: model:ir.model,name:ai.model_ir_model_fields
+msgid "Field"
+msgstr "Câmp"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "Field Selector"
+msgstr "Selector Câmp"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_model_fields__ttype
+msgid "Field Type"
+msgstr "Tip Câmp"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_session__state
+msgid "Field that can be used to store data between tool calls"
+msgstr ""
+"Câmp care poate fi folosit pentru a stoca date între apelurile de instrumente"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__type__binary
+msgid "File"
+msgstr "Fișier"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__file_size
+msgid "File Size"
+msgstr "Dimensiune Fișier"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "Filters"
+msgstr "Filtre"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_menu_details
+msgid "Finding the best view"
+msgstr "Se caută cea mai bună vizualizare"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/file_selector/file_selector_control_panel_patch.xml:0
+msgid "Generate Image with AI"
+msgstr "Generează imagine cu AI"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__media_dialog
+msgid "Generate images inside the media manager"
+msgstr "Generează imagini în managerul de media"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+msgid "Generate or transform content with AI"
+msgstr "Generează sau transformă conținutul cu AI"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Generated image %s"
+msgstr "Imaginea generată %s"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_customer_new_jersey
+msgid ""
+"Get a list of contacts in New Jersey. Output: Properly formatted list where "
+"each item is of the form \"Name (Email)\"\n"
+"Efficiency Note: Search on model res.partner via state_id.name and retrieve "
+"the name and email fields. Use the provided field names and don't search for "
+"the fields of res.partner model."
+msgstr ""
+"Obține o listă de contacte din New Jersey. Rezultat: Listă formatată corect, "
+"în care fiecare element are forma „Nume (Email)\"\n"
+"Notă de eficiență: Caută pe modelul res.partner prin state_id.name și preia "
+"câmpurile name și email. Folosește numele de câmpuri furnizate și nu căuta "
+"câmpurile modelului res.partner."
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__file_viewer_ai_button
+msgid "Get help on a file attachment"
+msgstr "Obține ajutor pentru un atașament"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__chatter_ai_button
+msgid "Get help on a record"
+msgstr "Obține ajutor pentru o înregistrare"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_load_skills
+msgid "Getting ready"
+msgstr "Se pregătește"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__has_embedding_generation_failed
+msgid "Has Embedding Generation Failed"
+msgstr "A Eșuat Generarea Embedding-ului"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__has_media_output
+msgid "Has Media Output"
+msgstr "Are ieșire media"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_discuss_call_history__has_transcript
+msgid "Has Transcript"
+msgstr "Are transcriere"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_patch.js:0
+msgid "Hello, what can I help you with?"
+msgstr "Bună ziua, cu ce vă pot ajuta?"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__hide_model_selection
+msgid "Hide Model Selection"
+msgstr "Ascunde selecția modelului"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__hide_prompt_button_page
+msgid "Hide Prompt Button Page"
+msgstr "Ascunde butonul de prompt din pagină"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__id
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__id
+#: model:ir.model.fields,field_description:ai.field_ai_composer__id
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__id
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__id
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__id
+#: model:ir.model.fields,field_description:ai.field_ai_session__id
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__id
+#: model:ir.model.fields,field_description:ai.field_ai_skill__id
+#: model:ir.model.fields,field_description:ai.field_ai_tool__id
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__id
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__id
+#: model:ir.model.fields,field_description:ai.field_call_transcription_mixin__id
+#: model:ir.model.fields,field_description:ai.field_discuss_call_history__id
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__id
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__id
+#: model:ir.model.fields,field_description:ai.field_ir_model_fields__id
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__id
+#: model:ir.model.fields,field_description:ai.field_mail_composer_mixin__id
+#: model:ir.model.fields,field_description:ai.field_mail_message__id
+#: model:ir.model.fields,field_description:ai.field_mail_render_mixin__id
+#: model:ir.model.fields,field_description:ai.field_mail_template__id
+#: model:ir.model.fields,field_description:ai.field_mail_thread__id
+#: model:ir.model.fields,field_description:ai.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_generate_an_image
+msgid ""
+"If a reference image is available, treat it as the strict visual anchor for "
+"the subject only. If no reference image exists,\n"
+"use the textual description and available context to precisely define the "
+"subject's appearance. Your task is to generate a high-fidelity,\n"
+"visually explicit image that reinterprets the same subject within a new, "
+"contextually meaningful scenario."
+msgstr ""
+"Dacă este disponibilă o imagine de referință, tratează-o ca ancoră vizuală "
+"strictă doar pentru subiect. Dacă nu există imagine de referință,\n"
+"folosește descrierea textuală și contextul disponibil pentru a defini precis "
+"aspectul subiectului. Sarcina ta este să generezi o imagine de înaltă "
+"fidelitate,\n"
+"explicită vizual, care reinterpretează același subiect într-un scenariu nou, "
+"semnificativ contextual."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__restrict_to_sources
+msgid "If checked, the agent will only respond based on the provided sources."
+msgstr "Dacă este bifat, agentul va răspunde doar pe baza surselor furnizate."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent_source__is_active
+msgid "If the source is active, it will be used in the RAG context."
+msgstr "Dacă sursa este activă, va fi folosită în contextul RAG."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__image_128
+msgid "Image"
+msgstr "Imagine"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__incomplete
+msgid "Incomplete"
+msgstr "Incomplet"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__indexed
+msgid "Indexed"
+msgstr "Indexat"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_mail_call_artifact__is_stt
+msgid ""
+"Indicates if this artifact is for Speech-to-Text (STT). If set, the media "
+"will be converted to a transcript."
+msgstr ""
+"Indică dacă acest artefact este pentru Speech-to-Text (STT). Dacă este "
+"setat, media va fi convertită într-o transcriere."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_model_field_selector/ai_model_field_selector_popover.xml:0
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Insert"
+msgstr "Inserează"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "Insert a field"
+msgstr "Inserează un câmp"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/prompt_plugin.js:0
+msgid "Insert an AI prompt"
+msgstr "Inserează un prompt AI"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_records_selector_plugin.js:0
+msgid "Insert records"
+msgstr "Inserează înregistrări"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_prompt_field.js:0
+msgid "Insert records the AI can use with the '/record' command"
+msgstr "Inserează înregistrări pe care AI le poate folosi cu comanda '/record'"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_skill__instructions
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "Instructions"
+msgstr "Instrucțiuni"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "Invalid JSON schema (malformed JSON)."
+msgstr "Schemă JSON nevalidă (JSON malformat)."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_records_selector_plugin.js:0
+msgid "Invalid Record"
+msgstr "Înregistrare Nevalidă"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_skill__is_native_skill
+msgid "Is Native Skill"
+msgstr "Aptitudine nativă"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__is_stt
+msgid "Is STT Artifact"
+msgstr "Artefact STT"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__is_system_default
+msgid "Is the rule a system default or user created"
+msgstr "Este regula o setare implicită de sistem sau creată de utilizator"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__ai_tool_schema
+#: model:ir.model.fields,help:ai.field_ir_cron__ai_tool_schema
+msgid ""
+"JSON containing the values that can be returned by the LLM along with their "
+"properties (type, length, ...)"
+msgstr ""
+"JSON conținând valorile care pot fi returnate de LLM împreună cu "
+"proprietățile lor (tip, lungime, ...)"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid ""
+"JSON schema for the parameters of the action (leave empty if no arguments "
+"are needed)"
+msgstr ""
+"Schemă JSON pentru parametrii acțiunii (lăsați gol dacă nu sunt necesare "
+"argumente)"
+
+#. module: ai
+#: model:ir.model,name:ai.model_discuss_call_history
+msgid "Keep the call history"
+msgstr "Păstrează istoricul apelurilor"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__lang
+msgid "Language"
+msgstr "Limba"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_composer__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_skill__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__write_uid
+msgid "Last Updated by"
+msgstr "Ultima Actualizare de"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_composer__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_session__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_skill__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__write_date
+msgid "Last Updated on"
+msgstr "Ultima Actualizare pe"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.js:0
+msgid "Listening…"
+msgstr "Ascult…"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_chat_launcher_service.js:0
+msgid "Log Note"
+msgstr "Înregistrează Notă"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Log as Note"
+msgstr "Înregistrează ca Notă"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Looked up fields on %s"
+msgstr "Câmpuri căutate pe %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__loop_state
+msgid "Loop State"
+msgstr "Stare buclă"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_composer_mixin
+msgid "Mail Composer Mixin"
+msgstr "Mixin Compozitor Email"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_render_mixin
+msgid "Mail Render Mixin"
+msgstr "Mixin Redare Email"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Max Length"
+msgstr "Lungime Maximă"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_message
+msgid "Message"
+msgstr "Mesaj"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__message_body_suffix
+msgid "Message Body Suffix"
+msgstr "Sufix corp mesaj"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__mimetype
+msgid "Mime Type"
+msgstr "Tip MIME"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid "Missing definition for %(name)s"
+msgstr "Definiție lipsă pentru %(name)s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__focused_model_id
+#: model:ir.model.fields,field_description:ai.field_ai_session__res_model
+msgid "Model"
+msgstr "Model"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "My Recent Chats"
+msgstr "Conversațiile mele recente"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__name
+msgid "Name"
+msgstr "Nume"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_skill.py:0
+msgid "Native skills cannot be created."
+msgstr "Aptitudinile native nu pot fi create."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_skill.py:0
+msgid "Native skills cannot be deleted."
+msgstr "Aptitudinile native nu pot fi șterse."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_skill.py:0
+msgid "Native skills cannot be modified."
+msgstr "Aptitudinile native nu pot fi modificate."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "New chat started."
+msgstr "A fost începută o conversație nouă."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "No AI Chats yet."
+msgstr "Încă nu există conversații AI."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "No allowed values are provided in the prompt."
+msgstr "Nu sunt furnizate valori permise în prompt."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "No attached sources found for this source folder."
+msgstr "Nu s-a găsit nicio sursă atașată pentru acest dosar de surse."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid "No text content could be extracted from this URL."
+msgstr "Din acest URL nu a putut fi extras niciun conținut text."
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "No tool was executed."
+msgstr "Niciun instrument nu a fost executat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "No, I want something else"
+msgstr "Nu, vreau altceva"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "None"
+msgstr "Fără"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0 code:addons/ai/utils/ai_utils.py:0
+msgid "Not enough credits to use Odoo AI"
+msgstr "Nu există suficiente credite pentru a folosi Odoo AI"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Not enough credits to use Odoo AI."
+msgstr "Nu există suficiente credite pentru a folosi Odoo AI."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Notes"
+msgstr "Note"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__turn_notifications
+msgid ""
+"Notifications collected during a turn, that will be shown after the final "
+"response"
+msgstr ""
+"Notificări colectate în timpul unei runde, care vor fi afișate după "
+"răspunsul final"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"Number of successive API calls exceeded, please try again with a more "
+"precise request."
+msgstr ""
+"Numărul de apeluri API succesive a fost depășit, încercați din nou cu o "
+"cerere mai precisă."
+
+#. module: ai
+#: model:iap.service,description:ai.iap_service_odoo_ai
+#: model:iap.service,name:ai.iap_service_odoo_ai
+msgid "Odoo AI"
+msgstr "Odoo AI"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Odoo AI failed to index this source."
+msgstr "Odoo AI nu a reușit să indexeze această sursă."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Odoo AI is currently unreachable. Please try again later."
+msgstr "Odoo AI este momentan inaccesibil. Încercați din nou mai târziu."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Only administrators can create sources from URLs."
+msgstr "Doar administratorii pot crea surse din URL-uri."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Only internal users can view tool parameters."
+msgstr "Doar utilizatorii interni pot vedea parametrii instrumentului."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/file_viewer/file_viewer.js:0
+msgid "Oops, AI cannot process videos!"
+msgstr "Hopa, AI nu poate procesa videoclipuri!"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, an unexpected error occurred."
+msgstr "Ups, a apărut o eroare neașteptată."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Oops, it looks like our AI is unreachable"
+msgstr "Hopa, se pare că AI-ul nostru este inaccesibil"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, the connection failed."
+msgstr "Ups, conexiunea a eșuat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, the request timed out."
+msgstr "Ups, cererea a expirat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, the response could not be processed."
+msgstr "Ups, răspunsul nu a putut fi procesat."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid ""
+"Oops, the tool name is incorrect. The tool name must only contain letters (a–"
+"z, A–Z), digits (0–9), or underscores (_), and be at most 64 characters long."
+msgstr ""
+"Hopa, numele instrumentului este incorect. Numele instrumentului trebuie să "
+"conțină doar litere (a–z, A–Z), cifre (0–9) sau liniuțe de subliniere (_) și "
+"să aibă cel mult 64 de caractere."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened %s"
+msgstr "S-a deschis %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the graph view for %s"
+msgstr "S-a deschis vizualizarea grafic pentru %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the kanban view for %s"
+msgstr "S-a deschis vizualizarea kanban pentru %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the list view for %s"
+msgstr "S-a deschis vizualizarea listă pentru %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the pivot view for %s"
+msgstr "S-a deschis vizualizarea pivot pentru %s"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__lang
+msgid ""
+"Optional translation language (ISO code) to select when sending out an "
+"email. If not set, the main partner's language will be used. This should "
+"usually be a placeholder expression that provides the appropriate language, "
+"e.g. {{ object.partner_id.lang }}."
+msgstr ""
+"Limba de traducere opțională (cod ISO) de selectat la trimiterea unui email. "
+"Dacă nu este setată, se va folosi limba principală a partenerului. De "
+"obicei, aceasta ar trebui să fie o expresie substituent care furnizează "
+"limba potrivită, de exemplu {{ object.partner_id.lang }}."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__parent_path
+msgid "Parent Path"
+msgstr "Cale părinte"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__parent_session_id
+msgid "Parent Session"
+msgstr "Sesiune părinte"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__parent_id
+msgid "Parent Source"
+msgstr "Sursă părinte"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__partner_id
+msgid "Partner"
+msgstr "Partener"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_graph
+msgid "Preparing your Graph view"
+msgstr "Se pregătește vizualizarea grafic"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_kanban
+msgid "Preparing your Kanban view"
+msgstr "Se pregătește vizualizarea Kanban"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_list
+msgid "Preparing your List view"
+msgstr "Se pregătește vizualizarea listă"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_pivot
+msgid "Preparing your Pivot view"
+msgstr "Se pregătește vizualizarea pivot"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_update_records
+msgid "Preparing your update"
+msgstr "Se pregătește actualizarea"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_run_view_action
+msgid "Preparing your view"
+msgstr "Se pregătește vizualizarea"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Pretty Edit"
+msgstr "Editare Formatată"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_preview_records
+msgid "Previewing records"
+msgstr "Se previzualizează înregistrările"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__processing
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__processing
+msgid "Processing"
+msgstr "Se Procesează"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Processing..."
+msgstr "Prelucrare..."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/prompt_plugin.js:0
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__prompt
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "Prompt"
+msgstr "Prompt"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__ai_action_prompt
+#: model:ir.model.fields,help:ai.field_ir_cron__ai_action_prompt
+msgid "Prompt used by \"AI\" action"
+msgstr "Prompt folosit de acțiunea \"AI\""
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_read_binary_content
+msgid "Reading binary content"
+msgstr "Se citește conținutul binar"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__ready
+msgid "Ready"
+msgstr "Pregătit"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Record"
+msgstr "Înregistrare"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__embedding_ids
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__embedding_ids
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__embedding_ids
+msgid "Record embedding ids"
+msgstr "ID-uri embedding înregistrare"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_records_selector_plugin.js:0
+msgid "Records Selector"
+msgstr "Selector Înregistrări"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Refined the search on %s"
+msgstr "S-a rafinat căutarea în %s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_adjust_search
+msgid "Refining search filters"
+msgstr "Se rafinează filtrele de căutare"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_regenerate_image
+msgid ""
+"Regenerate the previous image while ensuring the result is clearly and "
+"unmistakably different from the last generated version.\n"
+"The new image must not be a minor variation or near-duplicate.\n"
+"\n"
+"Introduce substantial visual changes—such as composition, perspective, "
+"camera angle, framing, lighting conditions, color palette,\n"
+"environment, and overall mood—to guarantee originality and clear separation "
+"from the prior image.\n"
+"\n"
+"All visual changes must be contextually meaningful and directly related to "
+"the subject's real-world purpose or use case.\n"
+"The surrounding environment, mood, and visual treatment should actively "
+"demonstrate how the subject is used, experienced,\n"
+"or interacted with, rather than placing it in an arbitrary, decorative, or "
+"unrelated setting.\n"
+"\n"
+"Critically, the core subject of the image must remain exactly the same as "
+"the subject established in the ongoing\n"
+"conversation with the user. Preserve all defining characteristics. Do not "
+"invent, replace, reinterpret, or shift\n"
+"the subject. Do not introduce new primary objects, characters, themes, or "
+"narrative elements that were not already\n"
+"part of the subject.\n"
+"\n"
+"The objective is to reimagine the same subject in a fresh, functionally "
+"grounded visual scenario—not to create a new\n"
+"subject, fabricate continuity, or add unrelated elements. The subject must "
+"remain the dominant focal point of the image\n"
+"at all times."
+msgstr ""
+"Regenerează imaginea anterioară asigurându-te că rezultatul este clar și "
+"inconfundabil diferit de ultima versiune generată.\n"
+"Noua imagine nu trebuie să fie o variație minoră sau o copie aproape "
+"identică.\n"
+"\n"
+"Introdu modificări vizuale substanțiale — precum compoziția, perspectiva, "
+"unghiul camerei, încadrarea, condițiile de iluminare, paleta de culori,\n"
+"mediul și atmosfera generală — pentru a garanta originalitatea și separarea "
+"clară față de imaginea anterioară.\n"
+"\n"
+"Toate modificările vizuale trebuie să fie semnificative în context și direct "
+"legate de scopul sau utilizarea reală a subiectului.\n"
+"Mediul înconjurător, atmosfera și tratamentul vizual trebuie să arate activ "
+"cum este folosit, trăit sau abordat subiectul,\n"
+"și nu să-l plaseze într-un decor arbitrar, decorativ sau fără legătură.\n"
+"\n"
+"Esențial, subiectul principal al imaginii trebuie să rămână exact același cu "
+"subiectul stabilit în conversația în curs\n"
+"cu utilizatorul. Păstrează toate caracteristicile definitorii. Nu inventa, "
+"nu înlocui, nu reinterpreta și nu schimba\n"
+"subiectul. Nu introduce obiecte, personaje, teme sau elemente narative "
+"principale noi, care nu făceau deja parte\n"
+"din subiect.\n"
+"\n"
+"Scopul este să reimaginezi același subiect într-un scenariu vizual nou, "
+"ancorat funcțional — nu să creezi un subiect nou,\n"
+"să fabrici continuitate sau să adaugi elemente fără legătură.\n"
+"Subiectul trebuie să rămână în orice moment punctul focal dominant al "
+"imaginii."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Remove \"%(record_name)s\""
+msgstr "Elimină „%(record_name)s”"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Remove all"
+msgstr "Inlătură tot"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__render_model
+msgid "Rendering Model"
+msgstr "Model de redare"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Replace all by %(new_relations)s"
+msgstr "Înlocuiește tot cu %(new_relations)s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_context
+msgid "Request Context"
+msgstr "Context cerere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_guest_id
+msgid "Request Guest"
+msgstr "Invitat cerere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_payload
+msgid "Request Payload"
+msgstr "Conținut cerere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_round
+msgid "Request Round"
+msgstr "Runda cererii"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_round_limit
+msgid "Request Round Limit"
+msgstr "Limită runde cerere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_user_id
+msgid "Request User"
+msgstr "Utilizator cerere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_uuid
+msgid "Request Uuid"
+msgstr "UUID cerere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_webhook_secret
+msgid "Request Webhook Secret"
+msgstr "Secret webhook cerere"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Required"
+msgstr "Necesar"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__res_id
+msgid "Res"
+msgstr "Res"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent__restrict_to_sources
+msgid "Restrict to Sources"
+msgstr "Restricționează la Surse"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__resume_token
+msgid "Resume Token"
+msgstr "Token de reluare"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "Resume previous chat"
+msgstr "Reia conversația anterioară"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved available measures for %s"
+msgstr "S-au preluat măsurile disponibile pentru %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved menu details"
+msgstr "S-au preluat detaliile meniului"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved menus"
+msgstr "S-au preluat meniurile"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved models"
+msgstr "S-au preluat modelele"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_load_skills
+msgid "Retrieves detailed information about skills, given a list of ids."
+msgstr ""
+"Preia informații detaliate despre aptitudini, pe baza unei liste de ID-uri."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_menus
+msgid "Retrieving menus"
+msgstr "Se preiau meniurile"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_models
+msgid "Retrieving models"
+msgstr "Se preiau modelele"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_field_text_select
+msgid "Rewrite content"
+msgstr "Rescrie conținutul"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__name
+msgid "Rule Name"
+msgstr "Nume Regulă"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_prompt.xml:0
+msgid "Save"
+msgstr "Salvează"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent_source__web_page_id
+msgid ""
+"Scraped web page this source's content is fetched from, when the source type "
+"is 'url'."
+msgstr ""
+"Pagina web extrasă din care se preia conținutul acestei surse, când tipul "
+"sursei este „url”."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__result
+msgid "Scraper Result"
+msgstr "Rezultat extragere web"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Searched records in %s"
+msgstr "S-au căutat înregistrări în %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Searched the web: %s"
+msgstr "S-a căutat pe web: %s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_search
+msgid "Searching the database"
+msgstr "Se caută în baza de date"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_ai_web_search
+msgid "Searching the web"
+msgstr "Se caută pe web"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Select a records"
+msgstr "Selectați o înregistrare"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_compute_report_measures
+msgid "Selecting the best measure"
+msgstr "Se selectează cea mai potrivită măsură"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Send (%(keyboard_command)s)"
+msgstr "Trimite (%(keyboard_command)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_chat_launcher_service.js:0
+msgid "Send Message"
+msgstr "Trimite Mesaj"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_continue_session
+msgid ""
+"Send another message to an idle direct child, retaining its conversation."
+msgstr ""
+"Trimite un alt mesaj unui descendent direct inactiv, păstrându-i conversația."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Send as Message"
+msgstr "Trimite ca Mesaj"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__sequence
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__sequence
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__sequence
+msgid "Sequence"
+msgstr "Secvență"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ir_actions_server
+msgid "Server Action"
+msgstr "Acțiune Server"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Share by email"
+msgstr "Partajează prin email"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "Share transcript summary"
+msgstr "Partajează rezumatul transcrierii"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "Short explanation of what this does"
+msgstr "Scurtă explicație despre ce face aceasta"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Show Steps"
+msgstr "Afișează pașii"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__show_agent_steps
+msgid "Show agent steps"
+msgstr "Afișează pașii agentului"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__skill_ids
+msgid "Skills"
+msgstr "Aptitudini"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/ai_user_input_request.xml:0
+msgid "Skip"
+msgstr "Omite"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__skipped
+msgid "Skipped"
+msgstr "Omis"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Some of the attached sources of this folder failed to be processed."
+msgstr ""
+"Unele dintre sursele atașate ale acestui dosar nu au putut fi procesate."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/ai_user_input_request.xml:0
+msgid "Something else"
+msgstr "Altceva"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Something went wrong. Please rephrase your prompt and try again."
+msgstr "Ceva nu a funcționat. Reformulați promptul și încercați din nou."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__is_folder
+msgid "Source is a folder"
+msgstr "Sursa este un dosar"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__sources_ids
+msgid "Sources"
+msgstr "Surse"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Start"
+msgstr "Pornește"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Start Recording"
+msgstr "Începe Înregistrarea"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Start recording to get a real-time transcript of the conversation"
+msgstr ""
+"Începeți înregistrarea pentru a obține o transcriere în timp real a "
+"conversației"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_start_session
+msgid "Starting an agent"
+msgstr "Se pornește un agent"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__state
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__state
+msgid "State"
+msgstr "Stare"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__status
+msgid "Status"
+msgstr "Status"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_patch.xml:0
+msgid "Steps taken"
+msgstr "Pași efectuați"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Stop"
+msgstr "Oprește"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Stop Recording"
+msgstr "Oprirea înregistrării"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__submitted_on
+msgid "Submission Date"
+msgstr "Data depunerii"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__submitted
+msgid "Submitted"
+msgstr "Trimis"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Summary"
+msgstr "Sumar"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__voice_transcription_component
+msgid "Summary Buttons for Voice Transcription Component"
+msgstr "Butoane Rezumat pentru Componenta de Transcriere Vocală"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__is_system_agent
+msgid "System Agent"
+msgstr "Agent de Sistem"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__system_prompt
+msgid "System Prompt"
+msgstr "Prompt de Sistem"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent.py:0
+msgid "System agents cannot be deleted."
+msgstr "Agenții de sistem nu pot fi șterși."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_composer.py:0
+msgid "System default prompts cannot be removed."
+msgstr "Prompt-urile implicite de sistem nu pot fi eliminate."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+msgid "Text Selection"
+msgstr "Selecție Text"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI is already responding in this chat."
+msgstr "AI-ul răspunde deja în această conversație."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI is still waiting for its agents."
+msgstr "AI-ul încă așteaptă agenții săi."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI prompt message was not found."
+msgstr "Mesajul prompt AI nu a fost găsit."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"The AI used too many successive tool rounds. Please try a more precise "
+"request."
+msgstr ""
+"AI-ul a folosit prea multe runde succesive de instrumente. Încercați o "
+"cerere mai precisă."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__res_id
+msgid "The ID of a linked record."
+msgstr "ID-ul unei înregistrări asociate."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "The action '%s' cannot be used as an AI tool."
+msgstr "Acțiunea '%s' nu poate fi utilizată ca unealtă AI."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "The action '%s' must have an AI Tool Name when used as an AI tool."
+msgstr ""
+"Acțiunea „%s” trebuie să aibă un nume de instrument AI când este folosită ca "
+"instrument AI."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_valid_request_round
+msgid "The active AI request round must be within its exchange limit."
+msgstr ""
+"Runda activă a cererii AI trebuie să se încadreze în limita de schimburi."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_request_uuid_unique
+msgid "The active IAP request UUID must be unique."
+msgstr "UUID-ul cererii IAP active trebuie să fie unic."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "The attached sources could not be processed."
+msgstr "Sursele atașate nu au putut fi procesate."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_composer__name
+msgid "The identifier for the interface component to agent rule"
+msgstr "Identificatorul pentru regula de la componenta de interfață la agent"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__res_model
+msgid "The model of a linked record"
+msgstr "Modelul unei înregistrări asociate"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.js:0
+msgid "The name should be unique"
+msgstr "Numele trebuie să fie unic"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent.py:0
+msgid "The partner linked to an AI agent can't be changed"
+msgstr "Partenerul asociat unui agent AI nu poate fi modificat"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__prompt
+msgid "The prompt that will be sent to the AI when the button is clicked"
+msgstr "Promptul care va fi trimis către AI când se apasă butonul"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "The record linked to the session was not found."
+msgstr "Înregistrarea asociată sesiunii nu a fost găsită."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "The session tree has reached its active-session limit."
+msgstr "Arborele de sesiuni a atins limita de sesiuni active."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__name
+msgid "The text shown on the button"
+msgstr "Textul afișat pe buton"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"The type of the parameter '%(name)s' is incorrect. It should be '%"
+"(expected_param_type)s'."
+msgstr ""
+"Tipul parametrului '%(name)s' este incorect. Ar trebui să fie '%"
+"(expected_param_type)s'."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"The value '%(value)s' of the parameter '%(name)s' doesn't match the expected "
+"pattern '%(expected_pattern)s'."
+msgstr ""
+"Valoarea '%(value)s' a parametrului '%(name)s' nu se potrivește cu modelul "
+"așteptat '%(expected_pattern)s'."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"The value of parameter '%(name)s' doesn't match any of the expected schemas."
+msgstr ""
+"Valoarea parametrului „%(name)s” nu corespunde niciuneia dintre schemele "
+"așteptate."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid "The value of the parameter '%(name)s' must be at least %(minimum)s."
+msgstr "Valoarea parametrului „%(name)s” trebuie să fie cel puțin %(minimum)s."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"The web grounding option is not supported with tools. Use the web search "
+"skill instead."
+msgstr ""
+"Opțiunea de ancorare web nu este acceptată împreună cu instrumentele. "
+"Folosiți în schimb aptitudinea de căutare web."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "These attachments are not available to this session."
+msgstr "Aceste atașamente nu sunt disponibile pentru această sesiune."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Think Longer"
+msgstr "Gândește mai mult"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_patch.xml:0
+msgid "Thinking"
+msgstr "Se gândește"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "This AI confirmation choice is no longer available."
+msgstr "Această opțiune de confirmare AI nu mai este disponibilă."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "This AI interaction is not available."
+msgstr "Această interacțiune AI nu este disponibilă."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "This AI question response is not valid."
+msgstr "Acest răspuns la întrebarea AI nu este valid."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "This URL took too long to process and timed out after %(hours)d hours."
+msgstr ""
+"Procesarea acestui URL a durat prea mult și a expirat după %(hours)d ore."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "This action cannot be executed by an AI."
+msgstr "Această acțiune nu poate fi executată de un AI."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "This action is interactive and cannot be executed by the agent."
+msgstr "Această acțiune este interactivă și nu poate fi executată de agent."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "This agent cannot run in the current context."
+msgstr "Acest agent nu poate rula în contextul curent."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/discuss_channel_model_patch.js:0
+msgid "This session's AI agent has been deleted."
+msgstr "Agentul AI al acestei sesiuni a fost șters."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Those parameters will be passed as global variables of the actions."
+msgstr "Acești parametri vor fi transmiși ca variabile globale ale acțiunilor."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__timeout_at
+msgid "Timeout At"
+msgstr "Expiră la"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.mail_template_view_form
+msgid ""
+"Tip: Write /field to insert values or /prompt to integrate AI-generated "
+"dynamic content!"
+msgstr ""
+"Sfat: Scrieți /field pentru a insera valori sau /prompt pentru a integra "
+"conținut dinamic generat de AI!"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__name
+#: model:ir.model.fields,field_description:ai.field_ai_skill__name
+msgid "Title"
+msgstr "Titlu"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__to_submit
+msgid "To Submit"
+msgstr "De Depus"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "To return a result to the AI agent, do <code>ai['result'] = ...</code>"
+msgstr ""
+"Pentru a returna un rezultat către agentul AI, faceți <code>ai['result'] "
+"= ...</code>"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__pending_tool_call
+msgid "Tool call waiting on the client"
+msgstr "Apel de instrument în așteptarea clientului"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_ids
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_ids
+msgid "Tools"
+msgstr "Unelte"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.xml:0
+msgid "Transcribing..."
+msgstr "Se transcrie..."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+#: code:addons/ai/static/src/views/fields/discuss_call_history_indicators/discuss_call_history_indicators_field_patch.js:0
+msgid "Transcript"
+msgstr "Transcriere"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__transcript
+msgid "Transcript (VTT)"
+msgstr "Transcriere (VTT)"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__transcription_state
+msgid "Transcription State"
+msgstr "Stare transcriere"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.js:0
+msgid "Transcription failed."
+msgstr "Transcrierea a eșuat."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/client_tools.js:0
+msgid "Tried to switch to %s but the app is no longer in an action window."
+msgstr ""
+"S-a încercat comutarea la %s dar aplicația nu mai este într-o fereastră de "
+"acțiune."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Try again"
+msgstr "Încercați din nou"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__type
+#: model:ir.model.fields,field_description:ai.field_ai_skill__type
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__state
+#: model:ir.model.fields,field_description:ai.field_ir_cron__state
+msgid "Type"
+msgstr "Tip"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__state
+#: model:ir.model.fields,help:ai.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': "
+"add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, "
+"also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server "
+"actions\n"
+msgstr ""
+"Tipul acțiunii de server. Următoarele valori sunt disponibile:\n"
+"- 'Actualizare Înregistrare': actualizează valorile unei înregistrări\n"
+"- 'Creează Activitate': creează o activitate (Discuss)\n"
+"- 'Trimite Email': postează un mesaj, o notă sau trimite un email (Discuss)\n"
+"- 'Trimite SMS': trimite SMS, le înregistrează în documente (SMS)- 'Adaugă/"
+"Elimină Urmăritori': adaugă sau elimină urmăritori la o înregistrare "
+"(Discuss)\n"
+"- 'Creează Înregistrare': creează o înregistrare nouă cu valori noi\n"
+"- 'Execută Cod': un bloc de cod Python care va fi executat\n"
+"- 'Trimite Notificare Webhook': trimite o solicitare POST către un sistem "
+"extern, cunoscut și ca Webhook\n"
+"- 'Multi Acțiuni': definește o acțiune care declanșează mai multe alte "
+"acțiuni de server\n"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__type__url
+msgid "URL"
+msgstr "URL"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__url_payloads
+msgid "URL Payloads"
+msgstr "Conținuturi URL"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "Unable to start the recording."
+msgstr "Imposibil să se înceapă înregistrarea."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/client_tools.js:0
+msgid "Unable to switch view"
+msgstr "Imposibil să se comute vizualizarea"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Unread"
+msgstr "Necitit"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Unrecognized AI session configuration key: %(key)s"
+msgstr "Cheie de configurare a sesiunii AI nerecunoscută: %(key)s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_update_records
+msgid ""
+"Update records\n"
+"        This tool is used to update existing records of the database. It "
+"exposes three main parameters:\n"
+"            - explanation: A message to explain the tool call with a "
+"question asking for user's CONFIRMATION.\n"
+"            - preview_menus: a list of menus to open per models comprised in "
+"the list of updates.\n"
+"            - updates: the list of records to update with their fields "
+"values."
+msgstr ""
+"Actualizează înregistrările\n"
+"        Acest instrument este folosit pentru a actualiza înregistrări "
+"existente din baza de date. Expune trei parametri principali:\n"
+"            - explanation: Un mesaj care explică apelul instrumentului, cu o "
+"întrebare prin care se cere CONFIRMAREA utilizatorului.\n"
+"            - preview_menus: o listă de meniuri de deschis pentru fiecare "
+"model inclus în lista de actualizări.\n"
+"            - updates: lista înregistrărilor de actualizat, cu valorile "
+"câmpurilor lor."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Updated records"
+msgstr "Înregistrări actualizate"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__url
+msgid "Url"
+msgstr "URL"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Use This"
+msgstr "Folosește aceasta"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Use an allowed agent or an idle direct child session."
+msgstr "Folosiți un agent permis sau o sesiune descendentă directă inactivă."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__use_in_ai
+#: model:ir.model.fields,field_description:ai.field_ir_cron__use_in_ai
+msgid "Use in AI"
+msgstr "Folosește în AI"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Use this"
+msgstr "Folosește asta"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_ai_web_search
+msgid "Use this tool to delegate research to a specialized search agent."
+msgstr ""
+"Folosiți acest instrument pentru a delega cercetarea unui agent de căutare "
+"specializat."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__user_has_access
+msgid "User Has Access"
+msgstr "Utilizatorul Are Acces"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__ai_tool_thinking_text
+#: model:ir.model.fields,help:ai.field_ir_cron__ai_tool_thinking_text
+msgid "Value used as thinking message during the agent loop processing."
+msgstr ""
+"Valoare folosită drept mesaj de gândire în timpul procesării buclei "
+"agentului."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Voice Message (%(keyboard_command)s)"
+msgstr "Mesaj vocal (%(keyboard_command)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Voice Recording"
+msgstr "Înregistrare Vocală"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Voice Transcript"
+msgstr "Transcriere Vocală"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_answer
+msgid "Waiting for Answer"
+msgstr "Se așteaptă răspunsul"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_child
+msgid "Waiting for Child Session"
+msgstr "Se așteaptă sesiunea descendentă"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_client_result
+msgid "Waiting for Client Result"
+msgstr "Se așteaptă rezultatul clientului"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_confirmation
+msgid "Waiting for Confirmation"
+msgstr "Se așteaptă confirmarea"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_external_result
+msgid "Waiting for External Result"
+msgstr "Se așteaptă rezultatul extern"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_model
+msgid "Waiting for Model"
+msgstr "Se așteaptă modelul"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Waiting for an external result…"
+msgstr "Se așteaptă un rezultat extern…"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__web_page_id
+msgid "Web Page"
+msgstr "Pagină web"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Web Search"
+msgstr "Căutare web"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "Web scraping did not finish before the timeout."
+msgstr "Extragerea web nu s-a terminat înainte de expirare."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_ai_generate_image
+msgid "Working on your picture"
+msgstr "Se lucrează la imaginea dvs."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_patch.xml:0
+msgid "Working..."
+msgstr "Se lucrează..."
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__mail_composer
+msgid "Write an email"
+msgstr "Scrie un email"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_field_record
+msgid "Write in an HTML field"
+msgstr "Scrie într-un câmp HTML"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid "Wrong value %(value)s, should be in: %(enum)s"
+msgstr "Valoare greșită %(value)s, ar trebui să fie în: %(enum)s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Yes, always approve in this chat"
+msgstr "Da, aprobă întotdeauna în această conversație"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Yes, do it"
+msgstr "Da, fă-o"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid ""
+"You must allow the access to your microphone to start the recording. Try "
+"refreshing the page and start again."
+msgstr ""
+"Trebuie să permitați accesul la microfon pentru a începe înregistrarea. "
+"Încercați să reîmprospătați pagina și să încercați din nou."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Your company access changed while this AI response was running."
+msgstr ""
+"Accesul dvs. la companie s-a schimbat în timp ce rula acest răspuns AI."
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "ai_tool_name"
+msgstr "ai_tool_name"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: New name to write"
+msgstr "ex: Nume nou de scris"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: ^(\\\\([0-9]{3}\\\\))?[0-9]{3}-[0-9]{4}$"
+msgstr "ex: ^(\\\\([0-9]{3}\\\\))?[0-9]{3}-[0-9]{4}$"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: name"
+msgstr "ex: nume"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: red, blue, green"
+msgstr "ex: roșu, albastru, verde"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "executed."
+msgstr "executat."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "filters active"
+msgstr "filtre active"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+#: code:addons/ai/tests/test_tool_create_records.py:0
+msgid "has created %s"
+msgstr "a creat %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "has updated %s"
+msgstr "a actualizat %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__metadata
+msgid "json representation of the event"
+msgstr "reprezentarea json a evenimentului"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "multiple records"
+msgstr "mai multe înregistrări"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "records"
+msgstr "înregistrări"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/views/fields/call_debrief/call_debrief.js:0
+msgid "silence (%(duration)s)"
+msgstr "liniște (%(duration)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "tag"
+msgstr "etichetă"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ir_model_fields__ttype__vector
+msgid "vector"
+msgstr "vector"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "⛔ Auto-approval deactivated."
+msgstr "⛔ Aprobarea automată a fost dezactivată."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "✅ Auto-approval enabled for this chat."
+msgstr "✅ Aprobarea automată a fost activată pentru această conversație."
+
+#~ msgid "Channel Member"
+#~ msgstr "Membru Canal"
+
+#~ msgid "AI model configurations (system prompts) for text drafting."
+#~ msgstr ""
+#~ "Configurații model AI (prompturi de sistem) pentru redactarea textului."
+
+#~ msgid ""
+#~ "Prompt that can be attached to AI UI rules for quick access by the user."
+#~ msgstr ""
+#~ "Prompt care poate fi atașat la regulile UI AI pentru acces rapid de către "
+#~ "utilizator."
+
+#~ msgid "Checksum/SHA1"
+#~ msgstr "Checksum/SHA1"
+
+#~ msgid "Edit Field Prompt"
+#~ msgstr "Editează Promptul Câmpului"
+
+#~ msgid "Invalid attachment. Failed to extract content."
+#~ msgstr "Atașament nevalid. A eșuat extragerea conținutului."
+
+#~ msgid "Allow End Message"
+#~ msgstr "Permite Mesaj de Finalizare"
+
+#~ msgid "Config Settings"
+#~ msgstr "Setări Configurație"
+
+#~ msgid "Enable custom Google API key"
+#~ msgstr "Activează cheia API Google personalizată"
+
+#~ msgid "Enable custom OpenAI API key"
+#~ msgstr "Activează cheia API OpenAI personalizată"
+
+#~ msgid "Google"
+#~ msgstr "Google"
+
+#~ msgid "Google AI API key"
+#~ msgstr "Cheie API Google AI"
+
+#~ msgid "Key"
+#~ msgstr "Cheie"
+
+#~ msgid "OpenAI"
+#~ msgstr "OpenAI"
+
+#~ msgid "OpenAI API key"
+#~ msgstr "Cheie API OpenAI"
+
+#~ msgid "Response Style"
+#~ msgstr "Stil Răspuns"
+
+#~ msgid ""
+#~ "This tool is automatically provided with `__end_message` param which when "
+#~ "provided, the LLM processing loop is terminated."
+#~ msgstr ""
+#~ "Această unealtă este furnizată automat cu parametrul `__end_message` "
+#~ "care, atunci când este furnizat, termină bucla de procesare LLM."
+
+#~ msgid "User error"
+#~ msgstr "Eroare utilizator"

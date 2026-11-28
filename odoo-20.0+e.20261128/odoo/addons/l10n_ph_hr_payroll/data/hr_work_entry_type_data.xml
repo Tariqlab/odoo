@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="hr_work_entry.l10n_ph_hr_payroll_ns_overtime" model="hr.work.entry.type">
+            <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.EXTRA_HOURS')])]"/>
+        </record>
+        <record id="hr_work_entry.l10n_ph_hr_payroll_tardiness" model="hr.work.entry.type">
+            <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.EXTRA_HOURS')])]"/>
+        </record>
+
+        <record id="hr_work_entry.l10n_ph_hr_payroll_unpaid_leave" model="hr.work.entry.type">
+            <field name="round_days_type">DOWN</field>
+        </record>
+
+        <record id="hr_work_entry.ph_work_entry_type_leave" model="hr.work.entry.type">
+            <field name="round_days_type">DOWN</field>
+        </record>
+
+        <record id="hr_work_entry.ph_work_entry_type_compensatory" model="hr.work.entry.type">
+            <field name="round_days_type">DOWN</field>
+        </record>
+
+        <record id="hr_work_entry.ph_work_entry_type_sick_leave" model="hr.work.entry.type">
+            <field name="round_days_type">DOWN</field>
+        </record>
+
+        <record id="hr_work_entry.ph_work_entry_type_legal_leave" model="hr.work.entry.type">
+            <field name="round_days_type">DOWN</field>
+        </record>
+
+        <record id="hr_work_entry.l10n_ph_hr_payroll_overtime" model="hr.work.entry.type">
+            <field name="category_ids" eval="[(4, ref('hr_payroll.EXTRA_HOURS'))]"/>
+        </record>
+
+        <record id="hr_work_entry.ph_work_entry_type_home_working" model="hr.work.entry.type">
+            <field name="round_days_type">DOWN</field>
+        </record>
+
+        <record id="hr_work_entry.l10n_ph_hr_payroll_out_of_contract" model="hr.work.entry.type">
+            <field name="round_days_type">HALF-UP</field>
+        </record>
+
+    </data>
+</odoo>

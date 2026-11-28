@@ -1,0 +1,732 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * delivery_shipstation
+#
+# "Marianna Ciofani (cima)" <cima@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-07 17:46+0000\n"
+"PO-Revision-Date: 2026-11-04 09:33+0000\n"
+"Last-Translator: \"Marianna Ciofani (cima)\" <cima@odoo.com>\n"
+"Language-Team: Italian <https://translate.odoo.com/projects/odoo-20/"
+"delivery_shipstation/it/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: it\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__4x6
+msgid "4x6"
+msgstr "4x6"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> In <b>Test Environment</b>, your shippings are automatically <b>archived</b> after the label creation. <br/>\n"
+"                        Please note that charges can still occur for label creations and some shipping carriers may automatically validate the shipment when printing labels."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> In un <b>ambiente di test</b>, le "
+"spedizioni vengono <b>archiviate</b> automaticamente a seguito della "
+"creazione dell'etichetta. <br/>\n"
+"                        Nota che la creazione di etichette può comportare "
+"costi e che alcuni corrieri potrebbero convalidare automaticamente la "
+"spedizione durante la stampa delle etichette."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__adult_signature
+msgid "Adult Signature"
+msgstr "Firma adulto"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__age_verification_16_plus
+msgid "Age Verification 16+"
+msgstr "Verifica età: 16+"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Automatically cancelling ShipStation shipment as the carrier is not in "
+"Production Mode."
+msgstr ""
+"Annullamento automatico della spedizione ShipStation poiché il corriere non "
+"è in modalità produzione."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "Available layouts (sizes) in which shipping labels can be downloaded."
+msgstr ""
+"Layout (dimensioni) disponibili in cui possono essere scaricate le etichette "
+"di spedizione."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__package_carrier_type
+msgid "Carrier"
+msgstr "Corriere"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__carrier
+msgid "Carrier-Provided Insurance"
+msgstr "Assicurazione fornita dal corriere"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Carriers"
+msgstr "Corrieri"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Copy the Production Key"
+msgstr "Copia la chiave di produzione"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Cost: %(price).2f %(currency)s"
+msgstr "Costo: %(price).2f %(currency)s"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Create a ShipStation Account"
+msgstr "Crea un account ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Create one delivery method for each carrier and service you want to enable "
+"for ShipStation."
+msgstr ""
+"Crea un metodo di consegna per ogni corriere e servizio che desideri "
+"abilitare per ShipStation."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "DOM"
+msgstr "DOM"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "Default package type for ShipStation"
+msgstr "Tipo di collo predefinito per ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Define a default package."
+msgstr "Definisci un collo predefinito."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__delivery
+msgid "Delivery"
+msgstr "Consegna"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_delivery_carrier
+msgid "Delivery Method"
+msgstr "Metodo di consegna"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Discard"
+msgstr "Annulla"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enable Carriers in ShipStation"
+msgstr "Abilita corrieri in ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enabling Carriers in ShipStation"
+msgstr "Abilitazione dei corrieri in ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__third_party
+msgid "External Insurance"
+msgstr "Assicurazione esterna"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to create the return label!"
+msgstr "Creazione dell'etichetta di reso non riuscita."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to fetch ShipStation Carriers, Please try again later."
+msgstr "Impossibile recuperare i corrieri ShipStation. Riprova più tardi."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Failed to save."
+msgstr "Salvataggio non riuscito."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Generate a V2 API Key"
+msgstr "Genera una chiave API V2"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Go to"
+msgstr "Vai a"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__id
+msgid "ID"
+msgstr "ID"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "INTL"
+msgstr "INTL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"In your ShipStation account, go to <b>Settings &gt; Account &gt; Shipping "
+"&gt; Carriers</b> and use the On/Off toggle on the carrier list to enable "
+"the ones you need.<br/>"
+msgstr ""
+"Nel tuo account ShipStation, vai su <b>Impostazioni &gt; Account &gt; "
+"Spedizioni &gt; Corrieri</b> e usa il pulsante di attivazione nell'elenco "
+"dei corrieri per abilitare quelli di cui hai bisogno.<br/>"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "Indicates a preferred insurance provider for your shipment."
+msgstr "Indica un fornitore di assicurazioni preferito per la tua spedizione."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid ""
+"Indicates the type of delivery confirmation you want for your shipment. The "
+"available options depend on the carrier and service you choose."
+msgstr ""
+"Indica il tipo di conferma di consegna desiderata per la spedizione. Le "
+"opzioni disponibili dipendono dal corriere e dal servizio scelti."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Length, Width, and Height is necessary for a ShipStation Package."
+msgstr ""
+"Lunghezza, larghezza e altezza sono necessarie per un collo ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__letter
+msgid "Letter"
+msgstr "Lettera"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Multi-Package"
+msgstr "Multicollo"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"No carrier is set on \"%(delivery_method)s\". To use ShipStation, you'll "
+"need to sync your carriers with your account."
+msgstr ""
+"Nessun corriere impostato su \"%(delivery_method)s\". Per utilizzare "
+"ShipStation, dovrai sincronizzare i corrieri con il tuo account."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "No label reference found on the picking. Unable to cancel shipment."
+msgstr ""
+"Nessun riferimento etichetta trovato nel prelievo. Impossibile annullare la "
+"spedizione."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"No label reference found on the picking. Unable to create return shipment."
+msgstr ""
+"Nessun riferimento etichetta trovato sul prelievo. Impossibile creare la "
+"spedizione di reso."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once generated, copy the <b>Production Key</b>, as it is required on the "
+"delivery method configuration in Odoo.<br/>"
+msgstr ""
+"Una volta generata, copia la <b>Chiave di produzione</b> perché è richiesta "
+"nella configurazione del metodo di spedizione in Odoo.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once your account is created, go to <b>Settings &gt; Account &gt; API "
+"Settings</b>, select the <b>V2 API</b> and click <b>Generate API "
+"Key</b>.<br/>"
+msgstr ""
+"Una volta creato l'account, vai su <b>Impostazioni &gt; Account &gt; "
+"Impostazioni API</b>, seleziona <b>API V2</b> e clicca su <b>Genera chiave "
+"API</b>.<br/>"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Only system administrators can sync ShipStation carriers."
+msgstr ""
+"Solo gli amministratori di sistema possono sincronizzare i vettori "
+"ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__parcelguard
+msgid "ParcelGuard"
+msgstr "ParcelGuard"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Partner information is required to get rate."
+msgstr "Le informazioni sul partner sono richieste per ottenere la tariffa."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Paste the Production Key copied from your ShipStation account, making sure "
+"you are using the V2 API."
+msgstr ""
+"Incolla la chiave di produzione copiata dal tuo account ShipStation "
+"assicurandoti di utilizzare l'API V2."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Please select a service"
+msgstr "Seleziona un servizio"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid ""
+"Possible file formats in which shipping labels can be downloaded. We "
+"recommend PDF format because it is supported by all carriers."
+msgstr ""
+"Possibili formati di file in cui possono essere scaricate le etichette di "
+"spedizione. Consigliamo il formato PDF perché è supportato da tutti i "
+"corrieri."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__delivery_type
+msgid "Provider"
+msgstr "Fornitore"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_additional_handling
+msgid "Requires Additional Handling"
+msgstr "Richiede gestione aggiuntiva"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Return label generation is only supported for domestic shipments. Skipping."
+msgstr ""
+"La generazione dell'etichetta di reso è supportata solo per le spedizioni "
+"nazionali. Operazione ignorata."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Return shipment(s) created into ShipStation:"
+msgstr "Spedizione/i di reso creata/e in ShipStation:"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Returns"
+msgstr "Resi"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Sale Order is required to get rate."
+msgstr "Per ottenere una tariffa è necessario l'ordine di vendita."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Save"
+msgstr "Salva"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Saved"
+msgstr "Salvato"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Carrier"
+msgstr "Seleziona corriere"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Service"
+msgstr "Seleziona servizio"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Select a Carrier and Service"
+msgstr "Seleziona un corriere e un servizio"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Select a carrier to view services"
+msgstr "Seleziona un corriere per visualizzare i servizi"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Select the carrier and service using the sync button <i class=\"oi\" data-"
+"icon=\"refresh\"/>.<br/>"
+msgstr ""
+"Seleziona il corriere e il servizio utilizzando il pulsante di "
+"sincronizzazione <i class=\"oi\" data-icon=\"refresh\"/>.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Set up in Odoo"
+msgstr "Configurazione in Odoo"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Set up your additional ShipStation preferences: label format and layout, "
+"confirmation type, and insurance provider. When selecting an insurance "
+"provider, make sure an <b>Insurance Percentage</b> is set."
+msgstr ""
+"Imposta le preferenze aggiuntive di ShipStation: formato e layout "
+"dell'etichetta, tipo di conferma e fornitore di assicurazione. Quando "
+"selezioni un fornitore di assicurazione, assicurati che sia impostata una <b>"
+"Percentuale assicurativa</b>."
+
+#. module: delivery_shipstation
+#: model:delivery.carrier,name:delivery_shipstation.delivery_carrier_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__delivery_type__shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__stock_package_type__package_carrier_type__shipstation
+#: model:product.template,name:delivery_shipstation.product_product_delivery_shipstation_product_template
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation"
+msgstr "ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation API Key"
+msgstr "Chiave API ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__shipstation_carrier_code
+msgid "ShipStation Carrier Code"
+msgstr "Codice corriere ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "ShipStation Carrier Selector"
+msgstr "Selettore corriere ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Configuration"
+msgstr "Configurazione ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid "ShipStation Confirmation"
+msgstr "Conferma ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "ShipStation Default Package"
+msgstr "Imballaggio predefinito ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Error: %(message)s"
+msgstr "Errore ShipStation: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation Error: The following products don't have weights set: "
+"%(product_names)s"
+msgstr ""
+"Errore ShipStation: i seguenti prodotti non hanno un peso impostato: %"
+"(product_names)s"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "ShipStation Insurance Provider"
+msgstr "Fornitore assicurativo ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid "ShipStation Label Format"
+msgstr "Formato etichetta ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "ShipStation Label Layout"
+msgstr "Layout etichetta ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__shipstation_label_ref
+msgid "ShipStation Label Reference"
+msgstr "Riferimento etichetta ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+msgid "ShipStation Service Code"
+msgstr "Codice servizio ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid "ShipStation Service Name"
+msgstr "Nome servizio ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Set Up"
+msgstr "Configurazione ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid "ShipStation V2 API Production Token"
+msgstr "Token di produzione API ShipStation V2"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Warning: %(message)s"
+msgstr "Avviso ShipStation: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "ShipStation order(s) not found to cancel shipment!"
+msgstr "Ordine/i ShipStation non trovato/i per annullare la spedizione!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation refused the API key. Make sure it is an active V2 production "
+"key: V1 keys are not supported."
+msgstr ""
+"ShipStation ha rifiutato la chiave API. Assicurati che sia una chiave di "
+"produzione V2 attiva: le chiavi V1 non sono supportate."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unexpected error (HTTP %(status_code)s)."
+msgstr "ShipStation ha restituito un errore imprevisto (HTTP %(status_code)s)."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unreadable response."
+msgstr "ShipStation ha restituito una risposta illeggibile."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned no rates for this shipment."
+msgstr "ShipStation non ha restituito alcuna tariffa per questa spedizione."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Shipment created into ShipStation:"
+msgstr "Spedizione creata in ShipStation:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__signature
+msgid "Signature"
+msgstr "Firma"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_package_type
+msgid "Stock package type"
+msgstr "Tipologia collo scorte"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_multipackage
+msgid "Support Multi-Package"
+msgstr "Supporto multicollo"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_returns
+msgid "Support Returns"
+msgstr "Supporto resi"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Sync Carriers/Services from ShipStation"
+msgstr "Sincronizza corrieri/servizi da ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"The 'Letter' layout is only compatible with the PDF format. Please choose a "
+"different combination."
+msgstr ""
+"Il layout 'Lettera' è compatibile solo con il formato PDF. Scegli una "
+"combinazione diversa."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"The carrier does not support multi-package shipments. The packages were "
+"split into %(count)s separate shipments."
+msgstr ""
+"Il corriere non supporta spedizioni multicollo. I pacchi sono stati "
+"suddivisi in %(count)s spedizioni separate."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+msgid ""
+"The carrier on ShipStation used by this carrier. The service code belongs to"
+" it."
+msgstr ""
+"Il corriere su ShipStation utilizzato da questo corriere. Il codice servizio "
+"appartiene ad esso."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid ""
+"The service that will be used for this carrier. This is set when you select "
+"a carrier from the wizard."
+msgstr ""
+"Servizio che verrà utilizzato per questo corriere. Viene configurato quando "
+"selezioni un corriere dalla procedura guidata."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"There was an error in your ShipStation request. (Reference ID: "
+"%(request_id)s)"
+msgstr ""
+"Si è verificato un errore nella richiesta ShipStation. (ID di riferimento: %"
+"(request_id)s)"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "This action requires a ShipStation carrier."
+msgstr "Quest'azione richiede un corriere ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid ""
+"To integrate, generate a Production V2 API Key within your ShipStation "
+"dashboard. Note: V1 keys are not supported for this implementation."
+msgstr ""
+"Per l'integrazione, genera una Chiave API V2 di produzione all'interno della "
+"dashboard ShipStation. Nota: le chiavi V1 non sono supportate per questa "
+"implementazione."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Top up your ShipStation account in your ShipStation portal to continue "
+"creating labels."
+msgstr ""
+"Ricarica il tuo account ShipStation dal portale ShipStation per continuare a "
+"creare etichette."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Tracking Numbers:"
+msgstr "Numeri di monitoraggio:"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_picking
+msgid "Transfer"
+msgstr "Trasferimento"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Unable to cancel for an unknown reason. Please try again or investigate in "
+"your ShipStation portal."
+msgstr ""
+"Impossibile annullare per un motivo sconosciuto. Riprova o verifica nel tuo "
+"portale ShipStation."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Unable to cancel the following tracking number(s) %(tracking_numbers)s due "
+"to warnings below:"
+msgstr ""
+"Impossibile annullare il/i seguente/i numero/i di monitoraggio %"
+"(tracking_numbers)s a causa delle seguenti avvertenze:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__verbal_confirmation
+msgid "Verbal Confirmation"
+msgstr "Conferma verbale"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__zpl
+msgid "ZPL"
+msgstr "ZPL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "to create an account.<br/>"
+msgstr "per creare un account.<br/>"

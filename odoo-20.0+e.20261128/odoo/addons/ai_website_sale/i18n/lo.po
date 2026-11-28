@@ -1,0 +1,164 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_website_sale
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:49+0000\n"
+"PO-Revision-Date: 2026-11-08 13:33+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"ai_website_sale/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_enhance_product_image_image
+msgid ""
+"1. If an image is provided (<span data-ai-field=\"image_1024\">image_1024</"
+"span>):\n"
+"    - Ask the user what changes they would like to make. \n"
+"    - Provide a few concise example options inspired by the image (e.g., "
+"lighting, time of day, motion blur, color temperature, background, etc.). \n"
+"    - The response must be **a list of 3 recommended changes**.\n"
+"    - Keep it **very concise and direct**.\n"
+"        \n"
+"2. If no image is provided:\n"
+"    - Ask the user to provide an image.\n"
+"    - Ask them to mention the enhancements they would like.\n"
+"\n"
+"Example (image provided):\n"
+"    What changes would you like to make to this image?\n"
+"    - time of day.\n"
+"    - motion blur amount.\n"
+"    - background style.\n"
+"Example (no image):\n"
+"    Please provide an image and tell me what enhancement you would like to "
+"see in the image."
+msgstr ""
+"1. ຖ້າມີຮູບພາບໃຫ້ (<span data-ai-field=\"image_1024\">image_1024</span>):\n"
+"    - ຖາມຜູ້ໃຊ້ວ່າຕ້ອງການປ່ຽນແປງຫຍັງແດ່.\n"
+"    - ໃຫ້ຕົວເລືອກຕົວຢ່າງສັ້ນໆ ທີ່ໄດ້ແຮງບັນດານໃຈຈາກຮູບພາບ (ເຊັ່ນ: ແສງ, ເວລາຂອງມື້, ຄວາມມົວຈາກກາ"
+"ນເຄື່ອນໄຫວ, ໂທນສີ, ພື້ນຫຼັງ, ແລະ ອື່ນໆ).\n"
+"    - ຄຳຕອບຕ້ອງເປັນ **ລາຍການແນະນຳ 3 ການປ່ຽນແປງ**.\n"
+"    - ໃຫ້ຕອບແບບ **ກະທັດຮັດ ແລະ ກົງໄປກົງມາທີ່ສຸດ**.\n"
+"        \n"
+"2. ຖ້າບໍ່ມີຮູບພາບໃຫ້:\n"
+"    - ຖາມໃຫ້ຜູ້ໃຊ້ສົ່ງຮູບພາບ.\n"
+"    - ຖາມໃຫ້ພວກເຂົາລະບຸການປັບແຕ່ງທີ່ຕ້ອງການ.\n"
+"\n"
+"ຕົວຢ່າງ (ມີຮູບພາບໃຫ້):\n"
+"    ທ່ານຕ້ອງການປ່ຽນແປງຫຍັງແດ່ໃນຮູບນີ້?\n"
+"    - ເວລາຂອງມື້.\n"
+"    - ລະດັບຄວາມມົວຈາກການເຄື່ອນໄຫວ.\n"
+"    - ຮູບແບບພື້ນຫຼັງ.\n"
+"ຕົວຢ່າງ (ບໍ່ມີຮູບພາບ):\n"
+"    ກະລຸນາສົ່ງຮູບພາບ ແລະ ບອກຂ້ອຍວ່າທ່ານຕ້ອງການປັບແຕ່ງຫຍັງແດ່ໃນຮູບພາບ."
+
+#. module: ai_website_sale
+#: model:ir.model,name:ai_website_sale.model_ai_session
+msgid "AI Session"
+msgstr "ເຊດຊັນ AI"
+
+#. module: ai_website_sale
+#. odoo-javascript
+#: code:addons/ai_website_sale/static/src/modules/website_builder/builder_patch.js:0
+msgid "AI Website Product Edit"
+msgstr "ແກ້ໄຂສິນຄ້າເວັບໄຊດ້ວຍ AI"
+
+#. module: ai_website_sale
+#: model:ir.module.module,shortdesc:base.module_ai_website_sale
+#: model:ir.module.module,summary:base.module_ai_website_sale
+msgid "AI Website Sale"
+msgstr "ການຂາຍຜ່ານເວັບໄຊດ້ວຍ AI"
+
+#. module: ai_website_sale
+#: model:ir.model.fields,field_description:ai_website_sale.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_website_sale.field_product_image__display_name
+#: model:ir.model.fields,field_description:ai_website_sale.field_product_product__display_name
+#: model:ir.model.fields,field_description:ai_website_sale.field_product_template__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: ai_website_sale
+#. odoo-javascript
+#: code:addons/ai_website_sale/static/src/modules/mail/core/common/message_actions_patch.js:0
+msgid "Extra Photo"
+msgstr "ຮູບພາບເພີ່ມເຕີມ"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_generate_product_image_image
+msgid "Generate an image for this product:"
+msgstr "ສ້າງຮູບພາບສຳລັບສິນຄ້ານີ້:"
+
+#. module: ai_website_sale
+#: model:ir.model.fields,field_description:ai_website_sale.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_website_sale.field_product_image__id
+#: model:ir.model.fields,field_description:ai_website_sale.field_product_product__id
+#: model:ir.model.fields,field_description:ai_website_sale.field_product_template__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: ai_website_sale
+#: model:ir.model,name:ai_website_sale.model_product_template
+msgid "Product"
+msgstr "ສິນຄ້າ"
+
+#. module: ai_website_sale
+#: model:ir.model,name:ai_website_sale.model_product_image
+msgid "Product Image"
+msgstr "ຮູບພາບສິນຄ້າ"
+
+#. module: ai_website_sale
+#: model:ir.model,name:ai_website_sale.model_product_product
+msgid "Product Variant"
+msgstr "ລຸ້ນຍ່ອຍສິນຄ້າ"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_generate_product_image_image
+msgid ""
+"product_description: <span data-ai-"
+"field=\"product_tmpl_id.description\">product_tmpl_id &gt; description</span>"
+msgstr ""
+"ລາຍລະອຽດສິນຄ້າ: <span data-ai-field=\"product_tmpl_id.description\">"
+"product_tmpl_id &gt; description</span>"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_generate_product_image_image
+msgid ""
+"product_description_sale: <span data-ai-"
+"field=\"product_tmpl_id.description_sale\">product_tmpl_id &gt; "
+"description_sale</span>"
+msgstr ""
+"ລາຍລະອຽດການຂາຍສິນຄ້າ: <span data-ai-field=\"product_tmpl_id.description_sale\">"
+"product_tmpl_id &gt; description_sale</span>"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_generate_product_image_image
+msgid "product_image: <span data-ai-field=\"image_1024\">image_1024</span>"
+msgstr "ຮູບພາບສິນຄ້າ: <span data-ai-field=\"image_1024\">image_1024</span>"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_generate_product_image_image
+msgid ""
+"product_name: <span data-ai-field=\"product_tmpl_id.name\">product_tmpl_id "
+"&gt; name</span>"
+msgstr ""
+"ຊື່ສິນຄ້າ: <span data-ai-field=\"product_tmpl_id.name\">product_tmpl_id &gt; "
+"name</span>"
+
+#. module: ai_website_sale
+#: model_terms:ai.prompt.button,prompt:ai_website_sale.ai_prompt_generate_product_image_image
+msgid ""
+"product_type: <span data-ai-field=\"product_tmpl_id.type\">product_tmpl_id "
+"&gt; type</span>"
+msgstr ""
+"ປະເພດສິນຄ້າ: <span data-ai-field=\"product_tmpl_id.type\">product_tmpl_id &gt; "
+"type</span>"

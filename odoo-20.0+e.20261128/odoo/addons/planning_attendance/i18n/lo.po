@@ -1,0 +1,146 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * planning_attendance
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:51+0000\n"
+"PO-Revision-Date: 2026-11-06 05:33+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"planning_attendance/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: planning_attendance
+#: model:ir.module.module,description:base.module_planning_attendance
+msgid ""
+"\n"
+"Compare plannings and attendances\n"
+"=================================\n"
+"Allow users to compare planned hours vs. the hours effectively done in "
+"attendance.\n"
+msgstr ""
+"\n"
+"ປຽບທຽບແຜນການ ແລະ ການເຂົ້າອອກວຽກ\n"
+"=================================\n"
+"ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ປຽບທຽບຊົ່ວໂມງທີ່ວາງແຜນໄວ້ ກັບ ຊົ່ວໂມງຕົວຈິງທີ່ປະຕິບັດໃນການເຂົ້າອອກວຽກ.\n"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__effective_costs
+msgid "Attendance Cost"
+msgstr "ຕົ້ນທຶນການເຂົ້າອອກວຽກ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__effective_hours
+msgid "Attendance Time"
+msgstr "ເວລາເຂົ້າອອກວຽກ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__company_id
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: planning_attendance
+#: model_terms:ir.actions.act_window,help:planning_attendance.planning_attendance_analysis_report_action
+msgid "Compare planned hours with the actual hours recorded in Attendances"
+msgstr "ປຽບທຽບຊົ່ວໂມງທີ່ວາງແຜນໄວ້ ກັບ ຊົ່ວໂມງຕົວຈິງທີ່ບັນທຶກໃນການເຂົ້າອອກວຽກ"
+
+#. module: planning_attendance
+#: model:ir.module.module,summary:base.module_planning_attendance
+msgid "Compare plannings and attendances"
+msgstr "ປຽບທຽບແຜນການ ແລະ ການເຂົ້າອອກວຽກ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__cost_difference
+msgid "Cost Difference"
+msgstr "ຜົນຕ່າງຕົ້ນທຶນ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__currency_id
+msgid "Currency"
+msgstr "ສະກຸນເງິນ"
+
+#. module: planning_attendance
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_search
+msgid "Date"
+msgstr "ວັນທີ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__department_id
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_search
+msgid "Department"
+msgstr "ພະແນກ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__employee_id
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_search
+msgid "Employee"
+msgstr "ພະນັກງານ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__entry_date
+msgid "Entry Date"
+msgstr "ວັນທີເຂົ້າ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__id
+msgid "ID"
+msgstr "ID"
+
+#. module: planning_attendance
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_search
+msgid "My Department"
+msgstr "ພະແນກຂອງຂ້ອຍ"
+
+#. module: planning_attendance
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_search
+msgid "My Team"
+msgstr "ທີມງານຂອງຂ້ອຍ"
+
+#. module: planning_attendance
+#: model_terms:ir.actions.act_window,help:planning_attendance.planning_attendance_analysis_report_action
+msgid "No data yet!"
+msgstr "ຍັງບໍ່ມີຂໍ້ມູນເທື່ອ!"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__planned_costs
+msgid "Planned Cost"
+msgstr "ຕົ້ນທຶນຕາມແຜນ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__planned_hours
+msgid "Planned Time"
+msgstr "ເວລາຕາມແຜນ"
+
+#. module: planning_attendance
+#: model:ir.actions.act_window,name:planning_attendance.planning_attendance_analysis_report_action
+#: model:ir.model,name:planning_attendance.model_planning_attendance_analysis_report
+#: model:ir.ui.menu,name:planning_attendance.menu_planning_attendance_analysis_report
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_graph
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:planning_attendance.planning_attendance_analysis_report_view_search
+msgid "Planning & Attendance Analysis"
+msgstr "ການວິເຄາະແຜນການ ແລະ ການເຂົ້າອອກວຽກ"
+
+#. module: planning_attendance
+#: model:ir.module.module,shortdesc:base.module_planning_attendance
+msgid "Planning and Attendances"
+msgstr "ແຜນການ ແລະ ການເຂົ້າອອກວຽກ"
+
+#. module: planning_attendance
+#: model:ir.model.fields,field_description:planning_attendance.field_planning_attendance_analysis_report__time_difference
+msgid "Time Variance(Planned - Actual)"
+msgstr "ຜົນຕ່າງເວລາ (ຕາມແຜນ - ຕົວຈິງ)"

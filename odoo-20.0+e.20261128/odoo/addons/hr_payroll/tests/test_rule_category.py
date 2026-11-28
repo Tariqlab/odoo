@@ -1,0 +1,46 @@
+from odoo.tests import tagged, TransactionCase
+from odoo.exceptions import UserError
+
+
+@tagged('at_install', '-post_install')  # LEGACY at_install
+class TestSalaryRuleCategory(TransactionCase):
+
+    def setUp(self):
+        super().setUp()
+
+        self.existing_category1 = self.env['hr.salary.rule.category'].create({
+            'name': 'Existing Category',
+            'code': 'EXIST',
+            'country_id': self.env.ref('base.fr').id,
+        })
+
+
+    def test_copy_existing_category(self):
+        new_category = self.existing_category1.copy()
+        self.assertEqual(new_category.name, 'Existing Category (copy)')
+
+    def test_create_category_with_duplicate_code_in_different_country(self):
+        category = self.env['hr.salary.rule.category'].create({
+            'name': 'Different Country Category',
+            'code': 'EXIST',
+            'country_id': self.env.ref('base.be').id,
+        })
+        self.assertTrue(category)
+
+    def test_create_category_with_unique_code(self):
+        category = self.env['hr.salary.rule.category'].create({
+            'name': 'Unique Category',
+            'code': 'UNIQUE_CODE',
+            'country_id': self.env.ref('base.be').id,
+        })
+        self.assertTrue(category)
+
+    def test_premium_pay_amounts_currency(self):
+        category = self.env['hr.salary.rule.category'].create({
+            'name': 'US Category',
+            'code': 'US_CATEGORY',
+            'country_id': self.env.ref('base.us').id,
+        })
+        self.assertEqual(category.premium_currency_id, self.env.ref('base.USD'))
+        category.country_id = False
+        self.assertEqual(category.premium_currency_id, self.env.company.currency_id)

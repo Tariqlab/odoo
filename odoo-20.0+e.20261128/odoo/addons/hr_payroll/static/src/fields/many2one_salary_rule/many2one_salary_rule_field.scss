@@ -1,0 +1,9 @@
+// the options of the rule dropdown: the name on one line, the whole explanation under it
+.o_hr_payroll_rule_option {
+    max-width: 24rem;
+
+    .o_hr_payroll_rule_option_help {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}

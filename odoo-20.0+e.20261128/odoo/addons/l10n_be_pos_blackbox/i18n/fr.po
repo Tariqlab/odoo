@@ -1,0 +1,2009 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_be_pos_blackbox
+#
+# "Cécile Collart (cco)" <cco@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 18:19+0000\n"
+"PO-Revision-Date: 2026-11-10 15:35+0000\n"
+"Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
+"l10n_be_pos_blackbox/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/module.py:0
+msgid ""
+"\n"
+"\n"
+"If you want to remove this functionality, please uninstall the '%"
+"(replace_by)s' module instead."
+msgstr ""
+"\n"
+"\n"
+"Si vous souhaitez supprimer cette fonctionnalité, désinstallez plutôt le "
+"module '%(replace_by)s'."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "%(user)s must have an INSZ or BIS number."
+msgstr "%(user)s doit disposer d'un numéro NISS ou BIS."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "(Blackbox -"
+msgstr "(Boîte noire -"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.actions.report,print_report_name:l10n_be_pos_blackbox.action_report_pos_user
+msgid "(object.name + '_user_report')"
+msgstr "(object.name + '_user_report')"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.fdm_source
+msgid "(size in bytes:"
+msgstr "(taille en octets :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_users_form_view
+msgid ""
+"<i class=\"d-none d-md-block oi oi-filled\" data-icon=\"badge\" "
+"title=\"Belgian National Register Number\"/>"
+msgstr ""
+"<i class=\"d-none d-md-block oi oi-filled\" data-icon=\"badge\" "
+"title=\"Numéro de registre national belge\"/>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "<strong>FDM ID:</strong>"
+msgstr "<strong>ID FDM :</strong>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "<strong>From</strong>:<br/>"
+msgstr "<strong>Du</strong> :<br/>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "<strong>POS Session:</strong>"
+msgstr "<strong>Session PdV :</strong>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "<strong>Point of Sale</strong>:<br/>"
+msgstr "<strong>Point de Vente</strong> :<br/>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_header
+msgid ""
+"<strong>THIS IS NOT A VALID VAT TICKET</strong>\n"
+"                            <br/>"
+msgstr ""
+"<strong>CECI N'EST PAS UN TICKET TVA VALABLE</strong>\n"
+"                            <br/>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "<strong>To</strong>:<br/>"
+msgstr "<strong>Au</strong> :<br/>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "<strong>Total Payments:</strong>"
+msgstr "<strong>Total des paiements :</strong>"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "<strong>Total amount (TVA incl.): </strong>"
+msgstr "<strong>Montant total (TVA comprise) : </strong>"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "A POS ID must be set for this POS configuration."
+msgstr ""
+"Un identifiant de PdV doit être défini pour cette configuration du point de "
+"vente."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/ticket_screen/invoice_button/invoice_button.js:0
+msgid ""
+"A VAT number is required to invoice an order. Please set a VAT number for "
+"the customer."
+msgstr ""
+"Un numéro de TVA est requis pour facturer une commande. Veuillez définir un "
+"numéro de TVA pour le client."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "A VAT number must be set for the company using this POS configuration."
+msgstr ""
+"Un numéro de TVA doit être défini pour la société utilisant cette "
+"configuration du point de vente."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/blackbox_error.js:0
+msgid ""
+"A syntax error occurred while communicating with the FDM.\n"
+"%s"
+msgstr ""
+"Une erreur de syntaxe s'est produite lors de la communication avec le FDM.\n"
+"%s"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "A valid POS ID is already set for this configuration."
+msgstr "Un identifiant de PdV valide est déjà défini pour cette configuration."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Amount of I event"
+msgstr "Montant des événements I"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Amount of N event"
+msgstr "Montant des événements N"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Amount of NR event"
+msgstr "Montant des événements NR"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Amount of P event"
+msgstr "Montant des événements P"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Amount of T event"
+msgstr "Montant des événements T"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Amount of money in cash register at departure:"
+msgstr "Montant en espèces dans la caisse au départ :"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "An error has occurred with the blackbox"
+msgstr "Une erreur s'est produite avec la boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "An establishment number must be set for this POS configuration."
+msgstr ""
+"Un numéro d'unité d'établissement doit être défini pour cette configuration "
+"du point de vente."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/blackbox_warning.js:0
+msgid "An unknown warning was received from the FDM."
+msgstr "Un avertissement inconnu a été reçu du FDM."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "An unspecified error was reported by the FDM."
+msgstr "Une erreur non précisée a été signalée par le FDM."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "An unspecified warning was reported by the FDM."
+msgstr "Un avertissement non précisé a été signalé par le FDM."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Arrival and first event:"
+msgstr "Arrivée et premier événement :"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "Automatic Receipt Printing must be activated"
+msgstr "L'impression automatique des tickets doit être activée"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/pos_app.xml:0
+msgid "BLACKBOX TRAINING MODE"
+msgstr "MODE FORMATION DE LA BOÎTE NOIRE"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_config_settings_view_form
+msgid "Belgian Blackbox"
+msgstr "Boîte noire belge"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.view_pos_pos_form
+msgid "Belgian Fiscal Data Module information"
+msgstr "Informations sur le module de données fiscales belge"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_users__l10n_be_insz_or_bis_number
+msgid "Belgian National Register number"
+msgstr "Numéro de registre national belge"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.module.module,shortdesc:base.module_l10n_be_pos_blackbox
+msgid "Belgian Registered Cash Register (v2)"
+msgstr "Système de caisse enregistreuse belge (v2)"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.module.module,description:base.module_l10n_be_pos_blackbox
+msgid "Belgian Registered Cash Register for certified cash registers."
+msgstr "Système de caisse enregistreuse belge pour les caisses certifiées."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.actions.act_window,name:l10n_be_pos_blackbox.action_pos_blackbox_be_form
+#: model:ir.ui.menu,name:l10n_be_pos_blackbox.menu_pos_blackbox_be
+msgid "Blackbox"
+msgstr "Boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.view_pos_blackbox_be_list
+msgid "Blackbox BE"
+msgstr "Boîte noire BE"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/components/popups/inspect_popup/inspect_popup.xml:0
+msgid "Blackbox Request Inspector"
+msgstr "Inspecteur des requêtes de la boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/services/pos_store.js:0
+msgid "Blackbox Session aging"
+msgstr "Ancienneté de la session de la boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid ""
+"Blackbox returned a syntax error:\n"
+"%s"
+msgstr ""
+"La boîte noire a renvoyé une erreur de syntaxe :\n"
+"%s"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid ""
+"Blackbox returned some error(s) (for %s config):\n"
+"%s"
+msgstr ""
+"La boîte noire a renvoyé une ou plusieurs erreurs (pour la configuration %s) "
+":\n"
+"%s"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__booking_period_id
+msgid "Booking Period ID"
+msgstr "Identifiant de la période de réservation"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Booking date:"
+msgstr "Date de réservation :"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+#: code:addons/l10n_be_pos_blackbox/static/src/common/models/pos_order.js:0
+msgid "COPY TICKET"
+msgstr "COPIE DU TICKET"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt
+msgid "Canceled order"
+msgstr "Commande annulée"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Cash Ending Amount"
+msgstr "Montant final en caisse"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Cash Starting Amount"
+msgstr "Montant initial en caisse"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "Cash rounding must be enabled"
+msgstr "L'arrondi des paiements en espèces doit être activé"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/must_clock_in_popup/must_clock_in_popup.xml:0
+#: model:ir.model.fields.selection,name:l10n_be_pos_blackbox.selection__pos_clock_in_out__type__in
+msgid "Clock In"
+msgstr "Pointer l'arrivée"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/must_clock_in_popup/must_clock_in_popup.xml:0
+msgid "Clock In Required"
+msgstr "Pointage à l'arrivée obligatoire"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields.selection,name:l10n_be_pos_blackbox.selection__pos_clock_in_out__type__out
+msgid "Clock Out"
+msgstr "Pointer le départ"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_users_clocked_ids
+msgid "Clocked In Users"
+msgstr "Utilisateurs ayant pointé leur arrivée"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+#: code:addons/l10n_be_pos_blackbox/static/src/common/components/popups/inspect_popup/inspect_popup.xml:0
+msgid "Close"
+msgstr "Fermer"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Code"
+msgstr "Code"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_config_settings_view_form
+msgid "Connect to the Belgian Blackbox for fiscal compliance."
+msgstr ""
+"Connectez-vous à la boîte noire belge pour respecter les obligations "
+"fiscales."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/components/popups/inspect_popup/inspect_popup.xml:0
+msgid "Copy"
+msgstr "Copie"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_copy_event_data
+msgid "Copy event data"
+msgstr "Données de l'événement de copie"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "Copy made on :"
+msgstr "Copie effectuée le :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Corrections"
+msgstr "Corrections"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_config__l10n_be_report_counter
+msgid "Count the number of reports generated for this POS configuration."
+msgstr ""
+"Compter le nombre de rapports générés pour cette configuration du point de "
+"vente."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__create_uid
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__create_uid
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__create_date
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__create_date
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Daily Sales Report"
+msgstr "Rapport quotidien des ventes"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "Database UUID not found."
+msgstr "UUID de la base de données introuvable."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Departure and last event:"
+msgstr "Départ et dernier événement :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_device_id
+msgid "Device ID"
+msgstr "Identifiant de l'appareil"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__device
+msgid "Device Identifier"
+msgstr "Identifiant de l'appareil"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Disc:"
+msgstr "Rem. :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_ir_module_module__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order_line__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order_receipt__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_payment_method__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_report_l10n_be_pos_blackbox_user_report_template__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_report_point_of_sale_report_saledetails__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_users__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "EST No:"
+msgstr "N° d'établissement :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "EST no:"
+msgstr "N° d'établissement :"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Errors:"
+msgstr "Erreurs :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__establishment_number
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_config_settings_view_form
+msgid "Establishment Number"
+msgstr "Numéro d'unité d'établissement"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_event_counter
+msgid "Event Counter"
+msgstr "Compteur d'événements"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__event_date_time
+msgid "Event DateTime"
+msgstr "Date et heure de l'événement"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_event_label
+msgid "Event Label"
+msgstr "Libellé de l'événement"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt
+msgid "Excl."
+msgstr "Excl."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/blackbox.js:0
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/closing_popup/closing_popup.js:0
+msgid "FDM Connection Error"
+msgstr "Erreur de connexion au FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.report_invoice_document
+msgid "FDM Data:"
+msgstr "Données FDM :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_fdm_date_time
+msgid "FDM Date Time"
+msgstr "Date et heure FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__fdm_id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_fdm_id
+msgid "FDM ID"
+msgstr "ID FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_fdm_sw_version
+msgid "FDM Software Version"
+msgstr "Version du logiciel FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "FDM turnover report data"
+msgstr "Données du rapport de chiffre d'affaires du FDM"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "Failed to retrieve POS ID from FDM service"
+msgstr "Impossible de récupérer l'identifiant du PdV auprès du service FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__first_fdm_ref
+msgid "First FDM Reference"
+msgstr "Première référence FDM"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/opening_device_error_popup/opening_device_error_popup.xml:0
+msgid "Fiscal Data Module Error"
+msgstr "Erreur du module de données fiscales"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/opening_device_error_popup/opening_device_error_popup.xml:0
+msgid "Go to backend"
+msgstr "Aller au backend"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_grouping_id
+msgid "Grouping ID by line uuid"
+msgstr "Identifiant de regroupement par UUID de ligne"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_has_order_event
+msgid "Has FDM Order Event"
+msgstr "Possède un événement de commande FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_I_event_counter
+msgid "I Event Counter"
+msgstr "I Compteur d'événements"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_I_event_label
+msgid "I Event Label"
+msgstr "I Libellé des événements"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_I_fdm_date_time
+msgid "I FDM Date Time"
+msgstr "I Date et heure FDM de l'événement"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_I_fdm_id
+msgid "I FDM ID"
+msgstr "I ID FDM de l'événement"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_I_total_counter
+msgid "I Total Counter"
+msgstr "I Compteur total"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_ir_module_module__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order_line__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order_receipt__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_payment_method__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_report_l10n_be_pos_blackbox_user_report_template__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_report_point_of_sale_report_saledetails__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_users__l10n_be_insz_or_bis_number
+msgid "INSZ or BIS number"
+msgstr "Numéro NISS ou BIS"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_config__l10n_be_training_mode
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_training_mode
+msgid "If checked, the POS will be in training mode."
+msgstr ""
+"Si cette option est cochée, le point de vente fonctionnera en mode formation."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.module.module,summary:base.module_l10n_be_pos_blackbox
+msgid ""
+"Implements the registered cash system, adhering to guidelines by FPS Finance."
+msgstr ""
+"Met en œuvre le système de caisse enregistreuse conformément aux directives "
+"du SPF Finances."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt
+msgid "Incl."
+msgstr "Incl."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/product_screen/control_buttons/control_buttons.js:0
+msgid "Incorrect discount"
+msgstr "Remise incorrecte"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/blackbox.js:0
+msgid "Invalid answer from the Fiscal Data Module (HTTP %s)"
+msgstr "Réponse non valide du module de données fiscales (HTTP %s)"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid ""
+"Invalid establishment number.\n"
+"\n"
+"An establishment number must meet the following rules:\n"
+"- It must contain exactly 10 digits\n"
+"- The first digit must be between 2 and 8\n"
+msgstr ""
+"Numéro d'unité d'établissement non valide.\n"
+"\n"
+"Un numéro d'unité d'établissement doit respecter les règles suivantes :\n"
+"- Il doit comporter exactement 10 chiffres\n"
+"- Le premier chiffre doit être compris entre 2 et 8\n"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_is_being_signed
+msgid "Is Being Signed"
+msgstr "Est en cours de signature"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_correction_amount
+msgid "L10N Be Correction Amount"
+msgstr "L10N BE Montant des corrections"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_correction_qty_count
+msgid "L10N Be Correction Qty Count"
+msgstr "L10N BE Nombre de quantités corrigées"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_correction_ticket_count
+msgid "L10N Be Correction Ticket Count"
+msgstr "L10N BE Nombre de tickets corrigés"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_I_event_amount
+msgid "L10N Be I Event Amount"
+msgstr "L10N BE Montant des événements I"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_I_event_counter
+msgid "L10N Be I Event Counter"
+msgstr "L10N BE Compteur des événements I"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_N_event_amount
+msgid "L10N Be N Event Amount"
+msgstr "L10N BE Montant des événements N"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_N_event_counter
+msgid "L10N Be N Event Counter"
+msgstr "L10N BE Compteur des événements N"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_NR_event_amount
+msgid "L10N Be Nr Event Amount"
+msgstr "L10N BE Montant des événements NR"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_NR_event_counter
+msgid "L10N Be Nr Event Counter"
+msgstr "L10N BE Compteur des événements NR"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_P_event_amount
+msgid "L10N Be P Event Amount"
+msgstr "L10N BE Montant des événements P"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_P_event_counter
+msgid "L10N Be P Event Counter"
+msgstr "L10N BE Compteur des événements P"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_price_change_amount
+msgid "L10N Be Price Change Amount"
+msgstr "L10N BE Montant des modifications de prix"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_price_change_qty_count
+msgid "L10N Be Price Change Qty Count"
+msgstr "L10N BE Nombre de quantités avec prix modifié"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_price_change_ticket_count
+msgid "L10N Be Price Change Ticket Count"
+msgstr "L10N BE Nombre de tickets avec prix modifié"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__l10n_be_report_counter
+msgid "L10N Be Report Counter"
+msgstr "L10N BE Compteur de rapports"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_sign_drawer_open_amount
+msgid "L10N Be Sign Drawer Open Amount"
+msgstr "L10N BE Montant des ouvertures du tiroir-caisse enregistrées"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_T_event_amount
+msgid "L10N Be T Event Amount"
+msgstr "L10N BE Montant des événements T"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_T_event_counter
+msgid "L10N Be T Event Counter"
+msgstr "L10N BE Compteur des événements T"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Label A"
+msgstr "Libellé A"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__last_fdm_ref
+msgid "Last FDM Reference"
+msgstr "Dernière référence FDM"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_last_transaction_by_line
+msgid "Last Transaction By Line uuid"
+msgstr "Dernière transaction par UUID de ligne"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__write_uid
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__write_uid
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__write_uid
+msgid "Last Updated by"
+msgstr "Dernière modification par"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__write_date
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_log_device__write_date
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__write_date
+msgid "Last Updated on"
+msgstr "Dernière modification le"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__local_ip
+msgid "Local IP"
+msgstr "Adresse IP locale"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Message"
+msgstr "Message"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_ir_module_module
+msgid "Module"
+msgstr "Module"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Mutation"
+msgstr "Mutation"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Name"
+msgstr "Nom"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/utils/order_payment_validation.js:0
+msgid "Network Error"
+msgstr "Erreur réseau"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of I event"
+msgstr "Nombre d'événements I"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of N event"
+msgstr "Nombre d'événements N"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of NR event"
+msgstr "Nombre d'événements NR"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of P event"
+msgstr "Nombre d'événements P"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of T event"
+msgstr "Nombre d'événements T"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of cash moves"
+msgstr "Nombre de mouvements de caisse"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of corrections"
+msgstr "Nombre de corrections"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of drawer openings without operations"
+msgstr "Nombre d'ouvertures du tiroir-caisse sans opération"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of price changes"
+msgstr "Nombre de modifications de prix"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of quantities corrected"
+msgstr "Nombre de quantités corrigées"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of quantities price changed"
+msgstr "Nombre de quantités dont le prix a été modifié"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of quantities refunded"
+msgstr "Nombre de quantités remboursées"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Number of refunds"
+msgstr "Nombre de remboursements"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__pos_version
+msgid "Odoo Version"
+msgstr "Version d'Odoo"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__old_pos_blackbox_be_data
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__old_pos_blackbox_be_data
+msgid "Old POS Blackbox BE Data"
+msgstr "Anciennes données de la boîte noire PdV BE"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_orderline_receipt_information
+msgid "Old unit price"
+msgstr "Ancien prix unitaire"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_blackbox_be
+msgid "POS Blackbox BE"
+msgstr "PdV Boîte noire BE"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__l10n_be_blackbox_be_id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_blackbox_be_id
+msgid "POS Blackbox BE (v2)"
+msgstr "PdV Boîte noire BE (v2)"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_blackbox_log_device
+msgid "POS Blackbox Log Device"
+msgstr "Appareil de journalisation de la boîte noire du PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__pos_clock_in_out_ids
+msgid "POS Clock In/Out"
+msgstr "Pointage des arrivées et départs au PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_clock_in_out
+msgid "POS Clock In/Out Event of user/employee"
+msgstr ""
+"Événement de pointage d'arrivée/de départ de l'utilisateur ou de l'employé "
+"au PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_users__pos_clock_in_out_ids
+msgid "POS Clock In/Out Events"
+msgstr "Événements de pointage d'arrivée/de départ au PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__pos_config_ids
+msgid "POS Configurations"
+msgstr "Configurations du PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_country_code
+msgid "POS Country Code"
+msgstr "Code pays du PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_pos_date_time
+msgid "POS Date Time"
+msgstr "Date et heure du PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__pos_establishment_number
+msgid "POS Establishment Number"
+msgstr "Numéro d'unité d'établissement du PdV"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__l10n_be_pos_id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_pos_id
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_pos_id
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_config_settings_view_form
+msgid "POS ID"
+msgstr "ID PdV"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/navbar/burger_menu/burger_menu_dialog.xml:0
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "POS ID:"
+msgstr "ID PdV :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__session_id
+msgid "POS Session"
+msgstr "Session du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_report_l10n_be_pos_blackbox_user_report_template
+msgid "POS Session user report"
+msgstr "Rapport utilisateur de la session du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+#: code:addons/l10n_be_pos_blackbox/static/src/common/models/pos_order.js:0
+msgid "PROVISIONAL BILL"
+msgstr "ADDITION PROVISOIRE"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Path"
+msgstr "Chemin d'accès"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid "Please configure a valid local IP address in order to test the blackbox"
+msgstr ""
+"Veuillez configurer une adresse IP locale valide pour tester la boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid "Please save the form before testing the blackbox."
+msgstr "Veuillez enregistrer le formulaire avant de tester la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid "Please select at least one POS configuration to test the blackbox."
+msgstr ""
+"Veuillez sélectionner au moins une configuration du point de vente pour "
+"tester la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.view_pos_blackbox_be_form
+msgid "PoS Blackbox BE"
+msgstr "PdV Boîte noire BE"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configuration du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_report_point_of_sale_report_saledetails
+msgid "Point of Sale Details"
+msgstr "Détails du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_order
+msgid "Point of Sale Order"
+msgstr "Commande du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_order_line
+msgid "Point of Sale Order Line"
+msgstr "Ligne de commande du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_order_receipt
+msgid "Point of Sale Order Receipt Generator"
+msgstr "Générateur de tickets de commande du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_payment_method
+msgid "Point of Sale Payment Method"
+msgstr "Mode de paiement du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_pos_session
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_session_reports_list_view
+msgid "Point of Sale Session"
+msgstr "Session du point de vente"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/navbar/burger_menu/burger_menu_dialog.xml:0
+msgid "PosSwVersion:"
+msgstr "Version logicielle PdV :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_pre_bill_event_data
+msgid "Pre-bill event data"
+msgstr "Données de l'événement de préaddition"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "Pre-bill made on :"
+msgstr "Préaddition établie le :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Price changes"
+msgstr "Modifications de prix"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "Refund of ticket:"
+msgstr "Remboursement du ticket :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Refunds"
+msgstr "Remboursements"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.actions.act_window,help:l10n_be_pos_blackbox.action_pos_blackbox_be_form
+msgid "Register a new Blackbox"
+msgstr "Enregistrer une nouvelle boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/components/popups/inspect_popup/inspect_popup.xml:0
+msgid "Request"
+msgstr "Requête"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_config_settings_view_form
+msgid "Request POS ID"
+msgstr "Demander l'identifiant du PdV"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/components/popups/inspect_popup/inspect_popup.xml:0
+msgid "Response"
+msgstr "Réponse"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "Retry"
+msgstr "Réessayer"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Rounding difference"
+msgstr "Différence d'arrondi"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.fdm_source
+msgid ""
+"SIGNATURES:\n"
+"        --------------------------------------------------------------------\n"
+"        GLOBAL HASH:"
+msgstr ""
+"SIGNATURES :\n"
+"        --------------------------------------------------------------------"
+"\n"
+"        HASH GLOBAL :"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/product_screen/control_buttons/control_buttons.xml:0
+msgid "Sales reports"
+msgstr "Rapports des ventes"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/services/pos_store.js:0
+msgid "Select a session to print the sales report"
+msgstr "Sélectionnez une session pour imprimer le rapport des ventes"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/product_screen/control_buttons/control_buttons.js:0
+msgid "Select a session to print the user report"
+msgstr "Sélectionnez une session pour imprimer le rapport utilisateur"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Session First Event"
+msgstr "Premier événement de la session"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Session Last Event"
+msgstr "Dernier événement de la session"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Session first event:"
+msgstr "Premier événement de la session :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Session last event:"
+msgstr "Dernier événement de la session :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_order__l10n_be_is_being_signed
+msgid ""
+"Set while a PoS is signing this order, so that two PoS can't sign it at the "
+"same time."
+msgstr ""
+"Défini lorsqu'un point de vente signe cette commande afin que deux points de "
+"vente ne puissent pas la signer simultanément."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_short_signature
+msgid "Short Signature"
+msgstr "Signature abrégée"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid "Successfully reached the blackbox (for %s config)."
+msgstr "La connexion à la boîte noire a réussi (pour la configuration %s)."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+#: code:addons/l10n_be_pos_blackbox/static/src/common/models/pos_order.js:0
+msgid "THIS IS NOT A VAT TICKET"
+msgstr "CECI N'EST PAS UN TICKET TVA"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "TURNOVER"
+msgstr "CHIFFRE D'AFFAIRES"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt
+msgid "TVA"
+msgstr "TVA"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt
+msgid "TVA%"
+msgstr "TVA %"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_terminal_id
+msgid "Terminal ID"
+msgstr "ID du terminal"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.xml:0
+msgid "Test"
+msgstr "Tester"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.xml:0
+msgid "Test the blackbox connection for the linked POS configurations"
+msgstr ""
+"Tester la connexion à la boîte noire pour les configurations de point de "
+"vente associées"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid ""
+"The %s config does not have a POS ID set. Please set it before testing the "
+"blackbox."
+msgstr ""
+"La configuration %s ne possède pas d'identifiant de PdV. Veuillez le définir "
+"avant de tester la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid ""
+"The %s config does not have an establishment number set. Please set it "
+"before testing the blackbox."
+msgstr ""
+"La configuration %s ne possède pas de numéro d'unité d'établissement. "
+"Veuillez le définir avant de tester la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid ""
+"The 'Belgian Registered Cash Register Self-Order Extension' module must be "
+"installed to use self-ordering (QR ordering or Kiosk) with a Blackbox."
+msgstr ""
+"Le module 'Extension de commande autonome du système de caisse enregistreuse "
+"belge' doit être installé pour utiliser la commande autonome (commande par "
+"QR code ou kiosque) avec une boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM buffer is full. No further transactions can be processed."
+msgstr ""
+"La mémoire tampon du FDM est pleine. Aucune transaction supplémentaire ne "
+"peut être traitée."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM buffer usage exceeds 70%."
+msgstr "L'utilisation de la mémoire tampon du FDM dépasse 70 %."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not download the task list."
+msgstr "Le FDM n'a pas pu télécharger la liste des tâches."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not post a NOP message."
+msgstr "Le FDM n'a pas pu envoyer un message NOP."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not process the request due to invalid data."
+msgstr "Le FDM n'a pas pu traiter la requête en raison de données non valides."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not report task feedback."
+msgstr "Le FDM n'a pas pu transmettre le retour d'information sur les tâches."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not resolve the server certificate."
+msgstr "Le FDM n'a pas pu résoudre le certificat du serveur."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not synchronize its real-time clock."
+msgstr "Le FDM n'a pas pu synchroniser son horloge en temps réel."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not update VAT rates."
+msgstr "Le FDM n'a pas pu mettre à jour les taux de TVA."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not update its URLs."
+msgstr "Le FDM n'a pas pu mettre à jour ses URL."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not update its parameters."
+msgstr "Le FDM n'a pas pu mettre à jour ses paramètres."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not update the POS allowlist."
+msgstr "Le FDM n'a pas pu mettre à jour la liste des points de vente autorisés."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM could not update the client certificate."
+msgstr "Le FDM n'a pas pu mettre à jour le certificat client."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM detected a corrupt transaction record."
+msgstr "Le FDM a détecté un enregistrement de transaction corrompu."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM encountered a technical error."
+msgstr "Le FDM a rencontré une erreur technique."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM encountered an undefined error."
+msgstr "Le FDM a rencontré une erreur non définie."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM failed multiple times to upload transactions."
+msgstr ""
+"Le FDM n'a pas réussi à téléverser les transactions après plusieurs "
+"tentatives."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM failed to update trust certificates."
+msgstr "Le FDM n'a pas réussi à mettre à jour les certificats de confiance."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM has encountered too many memory errors."
+msgstr "Le FDM a rencontré trop d'erreurs de mémoire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM initialization has failed."
+msgstr "L'initialisation du FDM a échoué."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM is locked and cannot process requests."
+msgstr "Le FDM est verrouillé et ne peut pas traiter les requêtes."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM is not operational."
+msgstr "Le FDM n'est pas opérationnel."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM real-time clock is not synchronized."
+msgstr "L'horloge en temps réel du FDM n'est pas synchronisée."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM received a duplicate request."
+msgstr "Le FDM a reçu une requête en double."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The FDM rejected an unauthorized request."
+msgstr "Le FDM a rejeté une requête non autorisée."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/blackbox_error.js:0
+msgid ""
+"The FDM rejected the data sent by the POS. Please check the data and try "
+"again.\n"
+"%s"
+msgstr ""
+"Le FDM a rejeté les données envoyées par le point de vente. Veuillez "
+"vérifier les données et réessayer.\n"
+"%s"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/blackbox.js:0
+msgid "The Fiscal Data Module answered with an HTTP %s error"
+msgstr "Le module de données fiscales a répondu par une erreur HTTP %s"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_config__l10n_be_pos_id
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_pos_id
+msgid ""
+"The ID of the POS configuration. This ID is used to identify the POS "
+"configuration in the blackbox."
+msgstr ""
+"L'identifiant de la configuration du point de vente. Cet identifiant sert à "
+"reconnaître la configuration du point de vente dans la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_blackbox_be__fdm_id
+msgid "The ID of the blackbox is written on the back of the device."
+msgstr "L'identifiant de la boîte noire est inscrit à l'arrière de l'appareil."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"Le code pays ISO à deux caractères. \n"
+"Vous pouvez utiliser ce champ pour effectuer une recherche rapide."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/res_users.py:0
+msgid "The National Register Number is not valid."
+msgstr "Le numéro de registre national n'est pas valide."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_blackbox_be__pos_config_ids
+msgid "The POS configurations that are linked to this blackbox."
+msgstr "Les configurations de point de vente associées à cette boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The POS is not authorized to communicate with the FDM."
+msgstr "Le point de vente n'est pas autorisé à communiquer avec le FDM."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid ""
+"The VAT number of the company does not match the one registered in the FDM."
+msgstr ""
+"Le numéro de TVA de la société ne correspond pas à celui enregistré dans le "
+"FDM."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "The blackbox must have a local IP address configured."
+msgstr "Une adresse IP locale doit être configurée pour la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_config__l10n_be_blackbox_be_id
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_blackbox_be_id
+msgid "The blackbox that is linked to this POS configuration."
+msgstr "La boîte noire associée à cette configuration du PdV."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The client certificate has expired."
+msgstr "Le certificat client a expiré."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The client certificate will expire in less than 4 months."
+msgstr "Le certificat client expirera dans moins de 4 mois."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid ""
+"The company %s does not have a VAT number set. Please set it before testing "
+"the blackbox."
+msgstr ""
+"La société %s n'a pas de numéro de TVA. Veuillez en définir un avant de "
+"tester la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/product_screen/control_buttons/control_buttons.js:0
+msgid ""
+"The discounted amount cannot be higher than the amount of the order. Please "
+"enter a valid discount."
+msgstr ""
+"Le montant de la remise ne peut pas dépasser le montant de la commande. "
+"Veuillez saisir une remise valide."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/fdm_traceback_message.js:0
+msgid "The establishment number does not match the one registered in the FDM."
+msgstr ""
+"Le numéro d'unité d'établissement ne correspond pas à celui enregistré dans "
+"le FDM."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_config__establishment_number
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_config_settings__pos_establishment_number
+msgid "The establishment number of the company using this POS configuration."
+msgstr ""
+"Le numéro d'unité d'établissement de la société utilisant cette "
+"configuration du point de vente."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_blackbox_be__local_ip
+msgid "The local IP will automatically be set when the blackbox is registered."
+msgstr ""
+"L'adresse IP locale sera automatiquement définie lors de l'enregistrement de "
+"la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/module.py:0
+msgid ""
+"The module '%(module_name)s' cannot be uninstalled because a Blackbox PoS "
+"configuration is still active.\n"
+"Blocking PoS configuration: %(configs)s"
+msgstr ""
+"Le module '%(module_name)s' ne peut pas être désinstallé, car une "
+"configuration de point de vente avec boîte noire est toujours active.\n"
+"Configuration du point de vente bloquante : %(configs)s"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid "The rounding method must be set to 0.05 and \"Nearest\""
+msgstr "La méthode d'arrondi doit être définie sur 0,05 et \"Au plus proche\""
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid ""
+"This POS has a registered POS ID and requires a blackbox to be configured."
+msgstr ""
+"Ce point de vente possède un identifiant de PdV enregistré et nécessite la "
+"configuration d'une boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/services/pos_store.js:0
+msgid ""
+"This POS session has been open for over %s hours. Belgian fiscal regulations "
+"require it to be closed at least once a day. Please close the current "
+"session and open a new one to keep selling."
+msgstr ""
+"Cette session du point de vente est ouverte depuis plus de %s heures. La "
+"réglementation fiscale belge exige sa clôture au moins une fois par jour. "
+"Veuillez fermer la session en cours et en ouvrir une nouvelle pour continuer "
+"à vendre."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+msgid "This order has already been signed."
+msgstr "Cette commande a déjà été signée."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+msgid "This order is already being signed."
+msgstr "Cette commande est déjà en cours de signature."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Time of reporting:"
+msgstr "Heure du rapport :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_users_form_view
+msgid ""
+"To open a certified POS session, you must <span class=\"alert-link\">enter "
+"your Belgian National Register number</span>."
+msgstr ""
+"Pour ouvrir une session de point de vente certifiée, vous devez <span "
+"class=\"alert-link\">saisir votre numéro de registre national belge</span>."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_total_counter
+msgid "Total Counter"
+msgstr "Compteur total"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Total amount corrected"
+msgstr "Montant total corrigé"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Total amount price changed"
+msgstr "Montant total des modifications de prix"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Total amount refunded"
+msgstr "Montant total remboursé"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Total with rounding"
+msgstr "Total avec arrondi"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Total without rounding"
+msgstr "Total sans arrondi"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__l10n_be_training_mode
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__pos_l10n_be_training_mode
+msgid "Training Mode"
+msgstr "Mode formation"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.view_pos_config_kanban
+msgid "Training mode"
+msgstr "Mode formation"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_pos_config__use_blackbox
+#: model:ir.model.fields,help:l10n_be_pos_blackbox.field_res_config_settings__pos_use_blackbox
+msgid "True if any of the sessions of this POS configuration use the blackbox."
+msgstr ""
+"Vrai si l'une des sessions de cette configuration du point de vente utilise "
+"la boîte noire."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_turnover_z_report_fdm_ref
+msgid "Turnover Z Report FDM Reference"
+msgstr "Référence FDM du rapport Z de chiffre d'affaires"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__type
+msgid "Type"
+msgstr "Type"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/closing_popup/closing_popup.js:0
+msgid ""
+"Unable to contact the Fiscal Data Module. As the Z reports must be signed to "
+"close the register, please check the connection and try again."
+msgstr ""
+"Impossible de contacter le module de données fiscales. Les rapports Z devant "
+"être signés pour clôturer la caisse, veuillez vérifier la connexion et "
+"réessayer."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/blackbox.js:0
+msgid ""
+"Unable to contact the Fiscal Data Module. Please check the connection.\n"
+"%s"
+msgstr ""
+"Impossible de contacter le module de données fiscales. Veuillez vérifier la "
+"connexion.\n"
+"%s"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/backend/test_blackbox_button/test_blackbox_button.js:0
+msgid ""
+"Unable to reach the blackbox (for %s config). Please verify the IP address, "
+"network connectivity, and that the blackbox is online."
+msgstr ""
+"Impossible de joindre la boîte noire (pour la configuration %s). Vérifiez "
+"l'adresse IP, la connectivité réseau et assurez-vous que la boîte noire est "
+"en ligne."
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_blackbox_be__use_lna
+msgid "Use Local Network Access"
+msgstr "Utiliser l'accès au réseau local"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model,name:l10n_be_pos_blackbox.model_res_users
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_clock_in_out__user_id
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_user_z_report_fdm_ref
+msgid "User Z Report FDM Reference"
+msgstr "Référence FDM du rapport Z des utilisateurs"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.actions.report,name:l10n_be_pos_blackbox.action_report_pos_user
+msgid "User-Report"
+msgstr "Rapport utilisateur"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/product_screen/control_buttons/control_buttons.xml:0
+msgid "Users reports"
+msgstr "Rapports des utilisateurs"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_config__use_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__use_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_res_config_settings__pos_use_blackbox
+msgid "Uses Blackbox"
+msgstr "Utilise une boîte noire"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_vat_calc
+msgid "VAT Calculation"
+msgstr "Calcul de la TVA"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/screens/ticket_screen/invoice_button/invoice_button.js:0
+msgid "VAT Number Required"
+msgstr "Numéro de TVA obligatoire"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+#: code:addons/l10n_be_pos_blackbox/static/src/common/models/pos_order.js:0
+msgid "VAT TICKET"
+msgstr "TICKET DE CAISSE TVA"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_order.py:0
+#: code:addons/l10n_be_pos_blackbox/static/src/common/models/pos_order.js:0
+msgid "VAT TICKET REFUND"
+msgstr "REMBOURSEMENT DE TICKET TVA"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_footer
+msgid "VAT receipt footer"
+msgstr "Pied de page du ticket TVA"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "VAT:"
+msgstr "TVA :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "VATs Total"
+msgstr "Total des TVA"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Value"
+msgstr "Valeur"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "Verification QR code:"
+msgstr "Code QR de vérification :"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order__l10n_be_verification_url
+msgid "Verification URL"
+msgstr "URL de vérification"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/common/blackbox/utils/error_popup/error_popup.xml:0
+msgid "View order"
+msgstr "Voir la commande"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/utils/order_payment_validation.js:0
+msgid ""
+"With a blackbox, a network error will prevent the order from being signed. "
+"Please check your connection and try again."
+msgstr ""
+"Avec une boîte noire, une erreur réseau empêche la signature de la commande. "
+"Veuillez vérifier votre connexion et réessayer."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "X"
+msgstr "X"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "X USERS"
+msgstr "X UTILISATEURS"
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid ""
+"You cannot change the POS ID of the POS configuration %s while it has an "
+"open session. Please close the session first."
+msgstr ""
+"Vous ne pouvez pas modifier l'identifiant du PdV de la configuration %s tant "
+"qu'une session est ouverte. Veuillez d'abord fermer la session."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid ""
+"You cannot change the blackbox of the POS configuration %s while it has an "
+"open session. Please close the session first."
+msgstr ""
+"Vous ne pouvez pas modifier la boîte noire de la configuration du point de "
+"vente %s tant qu'une session est ouverte. Veuillez d'abord fermer la session."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_blackbox_be.py:0
+msgid ""
+"You cannot delete a blackbox that is used by a Point of Sale configuration."
+msgstr ""
+"Vous ne pouvez pas supprimer une boîte noire utilisée par une configuration "
+"de point de vente."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/pos_config.py:0
+msgid ""
+"You cannot enable training mode on a POS configuration that has already "
+"processed orders."
+msgstr ""
+"Vous ne pouvez pas activer le mode formation pour une configuration de point "
+"de vente ayant déjà traité des commandes."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/opening_device_error_popup/opening_device_error_popup.xml:0
+msgid "You cannot open an uncertified Point of Sale with this device."
+msgstr ""
+"Vous ne pouvez pas ouvrir un point de vente non certifié avec cet appareil."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-python
+#: code:addons/l10n_be_pos_blackbox/models/report_sale_details.py:0
+msgid ""
+"You cannot print the Sale details report for a POS session with a Belgian "
+"Blackbox configured from the backend. Please print it from the POS interface "
+"instead.\n"
+"You can also download Z report from the chatter of closed sessions."
+msgstr ""
+"Vous ne pouvez pas imprimer le rapport détaillé des ventes d'une session de "
+"point de vente configurée avec une boîte noire belge depuis le back-end. "
+"Veuillez l'imprimer depuis l'interface du point de vente.\n"
+"Vous pouvez également télécharger le rapport Z depuis le chatter des "
+"sessions clôturées."
+
+#. module: l10n_be_pos_blackbox
+#. odoo-javascript
+#: code:addons/l10n_be_pos_blackbox/static/src/point_of_sale/components/popups/must_clock_in_popup/must_clock_in_popup.xml:0
+msgid "You must be clocked in before paying an order."
+msgstr "Vous devez avoir pointé votre arrivée avant d'encaisser une commande."
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+msgid "Z"
+msgstr "Z"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_session__l10n_be_reports_generated
+msgid "Z Reports Generated"
+msgstr "Rapports Z générés"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "Z USERS"
+msgstr "Z UTILISATEURS"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "device:"
+msgstr "appareil :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.report_invoice_document
+msgid "eventCounter:"
+msgstr "eventCounter:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.report_invoice_document
+msgid "eventLabel:"
+msgstr "eventLabel:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.report_invoice_document
+msgid "fdmDateTime:"
+msgstr "fdmDateTime:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.report_invoice_document
+msgid "fdmId:"
+msgstr "fdmId:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "fdmSwVersion:"
+msgstr "fdmSwVersion:"
+
+#. module: l10n_be_pos_blackbox
+#: model:ir.model.fields,field_description:l10n_be_pos_blackbox.field_pos_order_line__l10n_be_vats
+msgid "l10n_be VATs JSON"
+msgstr "TVA JSON l10n_be"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "posId:"
+msgstr "posId:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "posIdentifier:"
+msgstr "posIdentifier:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "posSwVersion:"
+msgstr "posSwVersion:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "shortSignature:"
+msgstr "shortSignature:"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+msgid "terminal:"
+msgstr "terminal :"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.daily_report
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.user_report_template
+msgid "to"
+msgstr "à"
+
+#. module: l10n_be_pos_blackbox
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.pos_order_receipt_footer
+#: model_terms:ir.ui.view,arch_db:l10n_be_pos_blackbox.report_invoice_document
+msgid "totalCounter:"
+msgstr "totalCounter:"

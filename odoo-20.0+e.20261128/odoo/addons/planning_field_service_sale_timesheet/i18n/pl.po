@@ -1,0 +1,697 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * planning_field_service_sale_timesheet
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+# Odoo Translation Bot <c3p@odoo.com>, 2026.
+# "Marta (wacm)" <wacm@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:51+0000\n"
+"PO-Revision-Date: 2026-11-04 12:36+0000\n"
+"Last-Translator: \"Marta (wacm)\" <wacm@odoo.com>\n"
+"Language-Team: Polish <https://translate.odoo.com/projects/odoo-20/"
+"planning_field_service_sale_timesheet/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "%(project_name)s - Field Service - %(intervention_date)s"
+msgstr "%(project_name)s - Serwis Terenowy - %(intervention_date)s"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_slot_view_card
+msgid "(Under Warranty)"
+msgstr "(Na gwarancji)"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "10 days"
+msgstr "10 dni"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "5 days"
+msgstr "5 dni"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_shift_ics_description_inherit
+msgid "<b>Sales Order Item:</b>"
+msgstr "<b>Pozycja zamówienia sprzedaży:</b>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/> Sign up for Mapbox to get a free token"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/> Zarejestruj się w Mapbox, aby otrzymać "
+"darmowy token"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_view_form
+msgid "<span class=\"o_stat_text\">Recorded</span>"
+msgstr "<span class=\"o_stat_text\">Zarejestrowane</span>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.sale_order_view_form_inherit_planning_field_service_sale_timesheet
+msgid "<span class=\"o_stat_text\">To Plan</span>"
+msgstr "<span class=\"o_stat_text\">Do zaplanowania</span>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "<span>Disc.%</span>"
+msgstr "<span>Rabat %</span>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.sale_order_view_form_inherit_planning_field_service_sale_timesheet
+msgid "<span>Done</span>"
+msgstr "<span>Gotowe</span>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.sale_order_view_form_inherit_planning_field_service_sale_timesheet
+msgid "<span>Shifts</span>"
+msgstr "<span>Zmiany</span>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "<strong class=\"me-2\">Total</strong>"
+msgstr "<strong class=\"me-2\">Suma</strong>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "<strong class=\"mr16\">Subtotal</strong>"
+msgstr "<strong class=\"mr16\">Suma częściowa</strong>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "<strong>Amount Due: </strong>"
+msgstr "<strong>Kwota do zapłaty: </strong>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "<strong>Taxes</strong>"
+msgstr "<strong>Podatki</strong>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "<strong>Total</strong>"
+msgstr "<strong>Suma</strong>"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "<strong>Untaxed amount</strong>"
+msgstr "<strong>Kwota nieopodatkowana</strong>"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "A customer should be set on the intervention to generate a worksheet."
+msgstr "Aby wygenerować arkusz, w interwencji należy ustawić klienta."
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid ""
+"A customer should be set to be able to add materials to this intervention."
+msgstr ""
+"Aby móc dodawać materiały do tej interwencji, należy skonfigurować klienta."
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.actions.act_window,name:planning_field_service_sale_timesheet.action_product_catalog
+msgid "Add Products"
+msgstr "Dodaj produkty"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_field_service_product_catalog_inherit_search_view
+msgid "Added Products"
+msgstr "Dodane produkty"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "Amount"
+msgstr "Kwota"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "Pozycja analityczna"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-javascript
+#: code:addons/planning_field_service_sale_timesheet/static/src/views/product_catalog/kanban_controller.js:0
+msgid "Back to Shift"
+msgstr "Powrót do zmiany"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-javascript
+#: code:addons/planning_field_service_sale_timesheet/static/src/components/slot_sale_line_id_field/slot_sale_line_id_field.js:0
+msgid "Billable"
+msgstr "Rozliczane"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_res_company
+msgid "Company"
+msgstr "Firma"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order__completed_intervention_count
+msgid "Completed Intervention Count"
+msgstr "Liczba ukończonych interwencji"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ustawienia konfiguracji"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+msgid ""
+"Connect Mapbox to get routes and travel times, calculate distance-based "
+"travel fees, and improve automatic shift planning"
+msgstr ""
+"Połącz Mapbox, aby uzyskiwać trasy i czasy przejazdów, obliczać opłaty za "
+"przejazd na podstawie odległości oraz usprawnić automatyczne planowanie zmian"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,website_form_label:planning_field_service_sale_timesheet.model_planning_slot
+msgid "Create a Shift"
+msgstr "Utwórz zmianę"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__currency_id
+msgid "Currency"
+msgstr "Waluta"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__partner_id
+msgid "Customer"
+msgstr "Klient"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Date"
+msgstr "Data"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.hr_employee_view_form_inherit
+msgid "Default Service"
+msgstr "Domyślna usługa"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Description"
+msgstr "Opis"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_account_analytic_line__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_analysis_report__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_product_product__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_product_template__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_report_planning_field_service_worksheet_custom__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_company__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order__display_name
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "Nazwa wyświetlana"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_hr_employee
+msgid "Employee"
+msgstr "Pracownik"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields.selection,name:planning_field_service_sale_timesheet.selection__res_company__field_service_travel_fees_mode__distance
+msgid "Fee per Distance"
+msgstr "Opłata za dystans"
+
+#. module: planning_field_service_sale_timesheet
+#: model:product.template,name:planning_field_service_sale_timesheet.field_service_product_product_template
+#: model:project.project,name:planning_field_service_sale_timesheet.fsm_project
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.hr_timesheet_form_inherit
+msgid "Field Service"
+msgstr "Serwis Terenowy"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.module.module,shortdesc:base.module_planning_field_service_sale_timesheet
+msgid "Field Service - Sale - Timesheet"
+msgstr "Serwis Terenowy - Sprzedaż - Ewidencja czasu pracy"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_report_planning_field_service_worksheet_custom
+msgid "Field Service Report"
+msgstr "Raport serwisu terenowego"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "Field service intervention"
+msgstr "Interwencja serwisu terenowego"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields.selection,name:planning_field_service_sale_timesheet.selection__res_company__field_service_travel_fees_mode__fixed
+msgid "Fixed Fee"
+msgstr "Stała opłata"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_account_analytic_line__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_hr_employee__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_analysis_report__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_product_product__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_product_template__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_report_planning_field_service_worksheet_custom__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_company__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_config_settings__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order__id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: planning_field_service_sale_timesheet
+#: model:project.task.type,name:planning_field_service_sale_timesheet.planning_project_stage_2
+msgid "In Progress"
+msgstr "W toku"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_account_analytic_line__planning_slot_id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order_line__planning_slot_id
+msgid "Intervention"
+msgstr "Interwencja"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order__intervention_count
+msgid "Intervention Count"
+msgstr "Liczba interwencji"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_sale_order__planning_slot_id
+msgid "Intervention from which this quotation have been created"
+msgstr "Interwencja, na podstawie której utworzono tę ofertę"
+
+#. module: planning_field_service_sale_timesheet
+#: model:project.project,label_tasks:planning_field_service_sale_timesheet.fsm_project
+msgid "Interventions"
+msgstr "Interwencje"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+msgid ""
+"Invoice your time and materials to your customers. Select a project to "
+"invoice time via timesheets."
+msgstr ""
+"Wystawiaj faktury klientom za swój czas i materiały. Wybierz projekt, aby "
+"fakturować czas za pomocą kart pracy."
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Jane Technician"
+msgstr "Jane Techniczka"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.actions.act_window,help:planning_field_service_sale_timesheet.action_product_catalog
+msgid ""
+"Keep track of the products you are using to complete your tasks,\n"
+"                and invoice your customers for the goods."
+msgstr ""
+"Monitoruj produkty wykorzystywane do wykonywania zadań\n"
+"                i wystawiaj klientom faktury za towary."
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Manage SME"
+msgstr "Zarządzaj MŚP"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+msgid "Mapbox"
+msgstr "Mapbox"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "Mapbox could not be reached"
+msgstr "Mapbox jest niedostępny"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_product_product__fsm_quantity
+msgid "Material Quantity"
+msgstr "Ilość materiałów"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.actions.act_window,help:planning_field_service_sale_timesheet.action_product_catalog
+#: model_terms:ir.actions.act_window,help:planning_field_service_sale_timesheet.product_action_fsm
+msgid "No products found. Let's create one!"
+msgstr "Nie znaleziono żadnych produktów. Stwórzmy jakiś!"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "Onsite meeting on %(date)s"
+msgstr "Spotkanie na miejscu w dniu %(date)s"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.module.module,summary:base.module_planning_field_service_sale_timesheet
+msgid "Plan intervention and invoice your time and materials to your customers"
+msgstr "Planuj interwencje oraz rozliczaj czas i materiały swoim klientom"
+
+#. module: planning_field_service_sale_timesheet
+#: model:project.task.type,name:planning_field_service_sale_timesheet.planning_project_stage_1
+msgid "Planned"
+msgstr "Zaplanowane"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_planning_analysis_report
+msgid "Planning Analysis Report"
+msgstr "Analiza raportu planowania"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_planning_slot
+msgid "Planning Shift"
+msgstr "Planowanie zmian"
+
+#. module: planning_field_service_sale_timesheet
+#: model:product.template,name:planning_field_service_sale_timesheet.field_service_product_zero_cost_1_product_template
+msgid "Plumbing Valves"
+msgstr "Zawory hydrauliczne"
+
+#. module: planning_field_service_sale_timesheet
+#: model:product.template,name:planning_field_service_sale_timesheet.field_service_product_zero_cost_4_product_template
+msgid "Plumbing Washers"
+msgstr "Podkładki hydrauliczne"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_product_template
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "Product"
+msgstr "Produkt"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_product_product
+msgid "Product Variant"
+msgstr "Wariant produktu"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.actions.act_window,name:planning_field_service_sale_timesheet.product_action_fsm
+#: model:ir.ui.menu,name:planning_field_service_sale_timesheet.fsm_menu_settings_product
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_view_form_in_gantt
+msgid "Products"
+msgstr "Produkty"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_company__planning_project_id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_config_settings__planning_project_id
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+msgid "Project"
+msgstr "Projekt"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "Quantity"
+msgstr "Ilość"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/controllers/portal.py:0
+msgid "Quotation"
+msgstr "Oferta"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/sale_order.py:0
+msgid "Quotation Created: %s"
+msgstr "Utworzono ofertę: %s"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_view_form
+msgid "Quotations"
+msgstr "Oferty"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__quotations_count
+msgid "Quotations Count"
+msgstr "Ilość ofert"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.view_order_form_inherit_sale_project
+msgid "Related Intervention"
+msgstr "Powiązana interwencja"
+
+#. module: planning_field_service_sale_timesheet
+#: model:product.template,name:planning_field_service_sale_timesheet.field_service_product_zero_cost_2_product_template
+msgid "Safety Gloves"
+msgstr "Rękawice ochronne"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_sale_order
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__sale_order_id
+msgid "Sales Order"
+msgstr "Zamówienie sprzedaży"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/controllers/portal.py:0
+msgid "Sales Order - %(name)s"
+msgstr "Zamówienie sprzedaży - %(name)s"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__sale_line_id
+msgid "Sales Order Item"
+msgstr "Pozycja zamówienia sprzedaży"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.planning_shift_ics_description_inherit
+msgid "Sales Order Item:"
+msgstr "Pozycja zamówienia sprzedaży:"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model,name:planning_field_service_sale_timesheet.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Pozycja Zamówienia Sprzedaży"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__sale_order_state
+msgid "Sales Order State"
+msgstr "Stan Zamówienia Sprzedaży"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_planning_slot__sale_line_id
+msgid ""
+"Sales order item for which this shift will be performed. When sales orders "
+"are automatically planned, the remaining hours of the sales order item, as "
+"well as the role defined on the service, are taken into account."
+msgstr ""
+"Pozycja zamówienia sprzedaży, dla której będzie wykonywana ta zmiana. "
+"Podczas automatycznego planowania zleceń sprzedaży brane są pod uwagę "
+"pozostałe godziny pozycji zlecenia sprzedaży, a także rola zdefiniowana w "
+"usłudze."
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_res_company__planning_project_id
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_res_config_settings__planning_project_id
+msgid "Select a project to generate timesheets and invoice your time."
+msgstr "Wybierz projekt, aby wygenerować karty pracy i zafakturować swój czas."
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_hr_employee__timesheet_product_id
+msgid ""
+"Service billed based on the employee’s time spent on the field service "
+"intervention. If none is selected, the system will use the service from the "
+"selected sales order or create one automatically."
+msgstr ""
+"Usługa rozliczana na podstawie czasu spędzonego przez pracownika na "
+"interwencji w ramach Serwisu Terenowego. Jeśli nie wybrano żadnej, system "
+"użyje usługi z wybranego Zamówienia sprzedaży lub utworzy ją automatycznie."
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_hr_employee__timesheet_product_id
+msgid "Service to Bill"
+msgstr "Usługa do rozliczenia"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_sale_order__planning_slot_id
+msgid "Source Intervention"
+msgstr "Interwencja źródłowa"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "Taxes"
+msgstr "Podatki"
+
+#. module: planning_field_service_sale_timesheet
+#: model:planning.role,name:planning_field_service_sale_timesheet.field_service_technician_role
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Technician"
+msgstr "Technik"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/product_template.py:0
+msgid ""
+"The company for this product cannot be changed because the following "
+"companies are currently using it to invoice travel time:\n"
+"%(companies)s"
+msgstr ""
+"Nie można zmienić firmy dla tego produktu, ponieważ jest ona aktualnie "
+"używana do fakturowania czasu podróży przez następujące firmy:\n"
+"%(companies)s"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/product_template.py:0
+msgid ""
+"This product is required to invoice travel time for field service "
+"interventions and cannot be archived. Please select a different product in "
+"the Planning settings or disable the Travel Time Invoicing feature before "
+"proceeding with archiving."
+msgstr ""
+"Ten produkt jest wymagany do fakturowania czasu podróży w ramach interwencji "
+"w ramach Serwisu Terenowego i nie może zostać zarchiwizowany. Przed "
+"przystąpieniem do archiwizacji wybierz inny produkt w ustawieniach "
+"Planowania lub wyłącz funkcję fakturowania czasu podróży."
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/product_template.py:0
+msgid ""
+"This product is required to invoice travel time for field service "
+"interventions and cannot be deleted. Please select a different product in "
+"the Planning settings or disable the Travel Time Invoicing feature before "
+"proceeding with deletion."
+msgstr ""
+"Ten produkt jest wymagany do wystawienia faktury za czas dojazdu dla "
+"interwencji serwisu terenowego i nie może zostać usunięty. Wybierz inny "
+"produkt w ustawieniach Planowania lub dezaktywuj funkcję fakturowania czasu "
+"dojazdu przed przejściem do usuwania."
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.portal_my_field_service_report_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Time &amp; Materials"
+msgstr "Czas &amp; materiały"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Time Spent"
+msgstr "Poświęcony czas"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.portal_my_field_service_report_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_custom_page
+msgid "Timesheets"
+msgstr "Ewidencja czasu pracy"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_planning_slot__allow_timesheets
+msgid "Timesheets can be logged on this slot."
+msgstr "Karty pracy mogą być rejestrowane na tym slocie."
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.res_config_settings_view_form
+msgid "Token"
+msgstr "Token"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.actions.act_window,help:planning_field_service_sale_timesheet.product_action_fsm
+msgid ""
+"Track stock and automatically bill materials used for your interventions."
+msgstr ""
+"Śledź poziomy magazynowe i automatycznie rozliczaj materiały wykorzystane w "
+"interwencjach."
+
+#. module: planning_field_service_sale_timesheet
+#: model:product.template,name:planning_field_service_sale_timesheet.field_service_product_travel_invoice
+msgid "Travel Fees"
+msgstr "Opłaty za dojazd"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_company__field_service_travel_fees_mode
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_config_settings__field_service_travel_fees_mode
+msgid "Travel Fees Mode"
+msgstr "Tryb opłat za dojazd"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_company__travel_time_invoicing_product_id
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_res_config_settings__travel_time_invoicing_product_id
+msgid "Travel Time Invoicing Product"
+msgstr "Produkt do fakturowania czasu dojazdu"
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "Travel time couldn't be invoiced because %(reason)s."
+msgstr "Nie udało się wystawić faktury za czas dojazdu, z powodu: %(reason)s."
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid ""
+"Travel time couldn't be invoiced because the customer's or technician's work "
+"address couldn't be located."
+msgstr ""
+"Nie udało się wystawić faktury za czas dojazdu, ponieważ nie udało się "
+"zlokalizować adresu pracy klienta lub technika."
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_analysis_report__under_warranty
+#: model:ir.model.fields,field_description:planning_field_service_sale_timesheet.field_planning_slot__under_warranty
+msgid "Under Warranty"
+msgstr "Na gwarancji"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_sale_timesheet.worksheet_time_and_material
+msgid "Unit Price"
+msgstr "Cena jednostkowa"
+
+#. module: planning_field_service_sale_timesheet
+#: model:ir.model.fields,help:planning_field_service_sale_timesheet.field_planning_slot__sale_warning_text
+msgid "Warning for the partner as set by the user."
+msgstr "Ostrzeżenie dla partnera ustawione przez użytkownika."
+
+#. module: planning_field_service_sale_timesheet
+#: model:product.template,name:planning_field_service_sale_timesheet.field_service_product_zero_cost_3_product_template
+msgid "Water Testing Kits"
+msgstr "Zestawy do badania wody"
+
+#. module: planning_field_service_sale_timesheet
+#: model_terms:ir.actions.act_window,help:planning_field_service_sale_timesheet.action_product_catalog
+msgid ""
+"When your task is marked as done, your stock will be updated automatically."
+msgstr ""
+"Gdy zadanie zostanie oznaczone jako wykonane, stan magazynowy zostanie "
+"zaktualizowany automatycznie."
+
+#. module: planning_field_service_sale_timesheet
+#. odoo-python
+#: code:addons/planning_field_service_sale_timesheet/models/planning_slot.py:0
+msgid "planning_slot_id"
+msgstr "planning_slot_id"
+
+#, fuzzy
+#~ msgid "Extra Quotations"
+#~ msgstr "Dodatkowe oferty"
+
+#, fuzzy
+#~ msgid "Task"
+#~ msgstr "Zadanie"
+
+#, fuzzy
+#~ msgid "Back"
+#~ msgstr "Wstecz"

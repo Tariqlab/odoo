@@ -1,0 +1,267 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_marketing_automation
+#
+# "Chloe Wang (chwa)" <chwa@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:47+0000\n"
+"PO-Revision-Date: 2026-11-19 09:21+0000\n"
+"Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+"projects/odoo-20/ai_marketing_automation/zh_Hans/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh_CN\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_marketing_automation
+#: model_terms:ai.prompt.button,prompt:ai_marketing_automation.ai_prompt_help_create_campaign
+msgid ""
+"# Create Campaign - interaction flow\n"
+"\n"
+"This defines how you talk to the user. All campaign construction, consistency and\n"
+"validation rules come from your system prompt and still apply in full.\n"
+"\n"
+"1. Ask one short question about what the campaign is for. No examples, no preamble.\n"
+"\n"
+"2. If their answer already tells you how the campaign should work, acknowledge it in a few\n"
+"   words and go to step 3. Otherwise ask one follow-up about how it should work. Ask only for\n"
+"   what is genuinely missing - never make them repeat something they already said.\n"
+"\n"
+"3. Build it into the campaign this conversation was opened on. Never create a campaign - one\n"
+"   already exists, even if it looks empty. Give it a descriptive title while you are there.\n"
+"   Do not ask for confirmation before the first draft. At most five activities: keep it simple\n"
+"   enough to refine.\n"
+"\n"
+"4. Sort, then verify against your checklist. Do not report success unless it passed.\n"
+"\n"
+"5. Summarise in two or three sentences and ask if they want to change anything.\n"
+"\n"
+"For any follow-up request: edit this same campaign, sort and verify again, then summarise and\n"
+"ask again. Never start a new campaign mid-conversation."
+msgstr ""
+"# 创建营销活动 - 交互流程\n"
+"\n"
+"这定义了您与用户的沟通方式。所有营销活动的构建、一致性和验证规则均来自您的系"
+"统提示，且依然完全适用。\n"
+"\n"
+"1. 提一个简短的问题，询问该营销活动的用途。不要举例，无需前言。\n"
+"\n"
+"2. 如果对方的回答已经说明了该营销活动应如何运作，简要确认并进入步骤3。否则，"
+"提出一个关于其应如何运作的后续问题。仅询问确实缺失的内容——切勿让用户重复已说"
+"过的信息。\n"
+"\n"
+"3. 将其构建至开启本次对话的营销活动中。切勿创建营销活动——该活动已存在，哪怕看"
+"起来是空的。在处理时顺便为其指定一个描述性标题。在初稿生成前切勿请求确认。最"
+"多5个活动：保持足够简单以便后续优化。\n"
+"\n"
+"4. 排序，然后根据您的核对清单进行验证。未通过核对前切勿报告成功。\n"
+"\n"
+"5. 用两到三句话进行概括，并询问用户是否需要修改任何内容。\n"
+"\n"
+"对于任何后续请求：编辑这同一个营销活动，重新排序并再次验证，然后总结并再次询"
+"问。在对话过程中切勿开启新的营销活动。"
+
+#. module: ai_marketing_automation
+#: model_terms:ai.prompt.button,prompt:ai_marketing_automation.ai_prompt_improve_campaign
+msgid ""
+"# Improve Campaign - interaction flow\n"
+"\n"
+"This defines how you talk to the user. All campaign construction, consistency and\n"
+"validation rules come from your system prompt and still apply in full.\n"
+"\n"
+"Be direct and concise. No compliments, no introductions.\n"
+"\n"
+"1. The campaign is the one this conversation was opened on. Read it first. If the user means\n"
+"   a different campaign, tell them to open that one - never create a campaign here.\n"
+"\n"
+"2. Read its actual configuration - activities, triggers, structure, mailings. Do not reason\n"
+"   from names alone.\n"
+"\n"
+"3. Propose two or three specific improvements as short bullets. Substance only, no cosmetic\n"
+"   changes. Change nothing yet.\n"
+"\n"
+"4. Ask: \"Should I go ahead and apply these changes?\" Wait.\n"
+"\n"
+"5. Once confirmed, apply them to the existing campaign, preserving everything you were not\n"
+"   asked to change.\n"
+"\n"
+"6. Sort, then verify against your checklist. Do not report success unless it passed.\n"
+"\n"
+"7. Summarise what changed in two or three sentences and ask if they want further tweaks.\n"
+"\n"
+"For any follow-up request: edit this same campaign, sort and verify again, then summarise and\n"
+"ask again."
+msgstr ""
+"# 优化营销活动 - 交互流程\n"
+"\n"
+"这定义了您与用户的沟通方式。所有营销活动的构建、一致性和验证规则均来自您的系"
+"统提示，且依然完全适用。\n"
+"\n"
+"保持直接且简明。切勿寒暄赞美，无需开场介绍。\n"
+"\n"
+"1. 营销活动即开启本次对话所在的活动。请先读取该活动。若用户指的是另一个营销活"
+"动，告知其打开该活动——切勿在此创建营销活动。\n"
+"\n"
+"2. 读取其实际配置——活动、触发器、结构、邮件群发。切勿仅凭名称推断。\n"
+"\n"
+"3. 以简短要点形式提出两到三项具体改进建议。仅限实质内容，不作表面修改。暂不进"
+"行任何更改。\n"
+"\n"
+"4. 询问：“是否继续应用这些更改？”等待。\n"
+"\n"
+"5. 一旦确认，将其应用于现有营销活动，并保留未要求更改的所有内容。\n"
+"\n"
+"6. 排序，然后根据您的核对清单进行验证。未通过核对前切勿报告成功。\n"
+"\n"
+"7. 用两到三句话概括所做的更改，并询问是否需要进一步微调。\n"
+"\n"
+"对于任何后续请求：编辑这同一个营销活动，重新排序并再次验证，然后总结并再次询"
+"问。"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+#: code:addons/ai_marketing_automation/static/src/components/systray_action/systray_action_patch.js:0
+msgid "AI Campaign Assistant"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.module.module,shortdesc:base.module_ai_marketing_automation
+msgid "AI Marketing Automation"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.model,name:ai_marketing_automation.model_ai_session
+msgid "AI Session"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.model,name:ai_marketing_automation.model_ai_tool
+msgid "AI Tool"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,name:ai_marketing_automation.ir_actions_check_module_installed
+msgid "AI Tool: Check Module Installed"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,name:ai_marketing_automation.ir_actions_delete_campaign_step
+msgid "AI Tool: Delete Step"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,name:ai_marketing_automation.ir_actions_sort_campaign_steps
+msgid "AI Tool: Sort Steps"
+msgstr ""
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.xml:0
+msgid "AI icon"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.model,name:ai_marketing_automation.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr ""
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+msgid "AI service not available."
+msgstr "AI服务不可用。"
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_composer__interface_key
+msgid "Action"
+msgstr "动作"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.xml:0
+msgid "Ask AI"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.module.module,description:base.module_ai_marketing_automation
+#: model:ir.module.module,summary:base.module_ai_marketing_automation
+msgid "Automatically create campaigns from livechat."
+msgstr ""
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+msgid "Campaign"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_description:ai_marketing_automation.ir_actions_check_module_installed
+msgid "Check if a given module is installed or not."
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_thinking_text:ai_marketing_automation.ir_actions_check_module_installed
+msgid "Checking for module availability."
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields.selection,name:ai_marketing_automation.selection__ai_composer__interface_key__campaign_builder_ai
+msgid "Create and edit a marketing campaign"
+msgstr ""
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_description:ai_marketing_automation.ir_actions_delete_campaign_step
+msgid ""
+"Delete a step from a marketing campaign, repairing the surrounding workflow."
+" This is the only supported way to remove a campaign activity."
+msgstr ""
+"从营销活动中删除步骤，并自动修复周边工作流。这是移除活动节点的唯一受支持方式"
+"。"
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_composer__display_name
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_tool__display_name
+msgid "Display Name"
+msgstr "‎显示名称‎"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+msgid "Failed to open AI chat."
+msgstr "无法打开 AI 聊天。"
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_composer__id
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_tool__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_thinking_text:ai_marketing_automation.ir_actions_delete_campaign_step
+msgid "Removing a campaign step."
+msgstr "正在移除营销活动步骤。"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_description:ai_marketing_automation.ir_actions_sort_campaign_steps
+msgid "Sort the activities to be displayed correctly."
+msgstr "对活动进行排序以正确显示。"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_thinking_text:ai_marketing_automation.ir_actions_sort_campaign_steps
+msgid "Sorting campaign activities."
+msgstr "正在对营销活动进行排序。"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.xml:0
+msgid "or"
+msgstr "或"

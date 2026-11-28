@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_move_form" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.l10n.ae.cleartax</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='invoice_type']" position="after">
+                <label for="cleartax_send_state" string="ClearTax Status"
+                       invisible="not cleartax_setting_account_cleartax or country_code != 'AE' or state == 'draft' or l10n_ae_invoice_type == 'simplified'"/>
+                <div name="cleartax_status"
+                     class="d-flex gap-2 align-items-baseline"
+                     invisible="not cleartax_setting_account_cleartax or country_code != 'AE' or state == 'draft' or l10n_ae_invoice_type == 'simplified'">
+                    <field name="cleartax_send_state" widget="badge" class="oe_inline"
+                           decoration-success="cleartax_send_state == 'delivered'"
+                           decoration-danger="cleartax_send_state == 'failed'"
+                           decoration-info="cleartax_send_state in ('pending', 'submitted', 'sent')"/>
+                    <field name="cleartax_authority_state" widget="badge" class="oe_inline"
+                           invisible="not cleartax_authority_state"
+                           decoration-success="cleartax_authority_state == 'accepted'"
+                           decoration-danger="cleartax_authority_state in ('rejected', 'failed')"
+                           decoration-warning="cleartax_authority_state == 'withdrawn'"
+                           decoration-info="cleartax_authority_state in ('not_submitted', 'processing')"/>
+                    <button name="cleartax_get_document_status"
+                            type="object"
+                            class="o_icon_button text-primary"
+                            invisible="not cleartax_send_state or not cleartax_document_id or cleartax_is_settled"
+                            title="Synchronize with ClearTax"
+                            icon="refresh"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="account_peppol_view_account_invoice_filter" model="ir.ui.view">
+        <field name="name">account.invoice.select.inherit.l10n.ae.cleartax</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account_peppol.account_peppol_view_account_invoice_filter"/>
+        <field name="arch" type="xml">
+            <filter name="peppol_move_state" position="after">
+                <filter name="cleartax_send_state" string="ClearTax Status" context="{'group_by': 'cleartax_send_state'}"/>
+                <filter name="cleartax_authority_state" string="Authority Status" context="{'group_by': 'cleartax_authority_state'}"/>
+            </filter>
+        </field>
+    </record>
+</odoo>

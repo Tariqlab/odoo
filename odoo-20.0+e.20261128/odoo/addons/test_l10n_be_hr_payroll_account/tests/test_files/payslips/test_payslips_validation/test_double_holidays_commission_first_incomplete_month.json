@@ -1,0 +1,18 @@
+{
+    "payslip_1": {
+        "DOUBLE": 151.89,
+        "DOUBLE_COMPLEMENTARY": 12.51,
+        "DOUBLE_VARIABLE": 2.95,
+        "DOUBLE_VARIABLE_COMPLEMENTARY": 0.24,
+        "SIMPLE_VARIABLE": 0.0,
+        "DH_BASIC": 167.59,
+        "DH_SALARY": 154.84,
+        "ONSS_DOUBLE_HOLIDAY": -20.24,
+        "ONSSTOTAL": 20.24,
+        "DH_GROSS": 147.35,
+        "TAXABLE_SALARY_TOTAL": 147.35,
+        "DH_PP": -62.46,
+        "PPTOTAL": 62.46,
+        "NET": 84.89
+    }
+}

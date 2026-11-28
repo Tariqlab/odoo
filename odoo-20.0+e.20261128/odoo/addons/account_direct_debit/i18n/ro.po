@@ -1,0 +1,1153 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * account_direct_debit
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 17:50+0000\n"
+"PO-Revision-Date: 2026-11-21 09:54+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"account_direct_debit/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid ""
+"\n"
+"Ask your administrator to trust it."
+msgstr ""
+"\n"
+"Solicitați administratorului să confirme contul."
+
+#. module: account_direct_debit
+#: model:ir.module.module,description:base.module_account_direct_debit
+msgid ""
+"\n"
+"This module provides the base model and logic for managing Direct Debit Mandates.\n"
+"The module is not meant to use as a standalone module, only through its dependent modules.\n"
+msgstr ""
+"\n"
+"Acest modul furnizează modelul de bază și logica pentru gestionarea "
+"mandatelor de debitare directă.\n"
+"Modulul nu este conceput pentru a fi utilizat independent, ci doar prin "
+"modulele care depind de el.\n"
+
+#. module: account_direct_debit
+#: model:ir.actions.report,print_report_name:account_direct_debit.mandate_form_report_main
+msgid "(object._get_report_base_filename())"
+msgstr "(object._get_report_base_filename())"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid ""
+"A customer bank account is required to validate a direct debit mandate."
+msgstr ""
+"Pentru validarea unui mandat de debitare directă este necesar un cont bancar "
+"al clientului."
+
+#. module: account_direct_debit
+#: model_terms:ir.actions.act_window,help:account_direct_debit.account_direct_debit_mandate_action
+msgid ""
+"A mandate represents the authorization you receive from a customer\n"
+"                    to automatically collect money on their account."
+msgstr ""
+"Un mandat reprezintă autorizația primită de la un client\n"
+"                    pentru a încasa automat bani din contul acestuia."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__partner_bank_id
+msgid "Account of the customer to collect payments from."
+msgstr "Contul clientului din care încasează plățile."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_needaction
+msgid "Action Needed"
+msgstr "Intervenție necesară"
+
+#. module: account_direct_debit
+#: model:ir.model.fields.selection,name:account_direct_debit.selection__account_direct_debit_mandate__state__active
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_search
+msgid "Active"
+msgstr "Activ"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_ids
+msgid "Activities"
+msgstr "Activități"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Activitate Excepție Decorare"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_plans_ids
+msgid "Activity Plans"
+msgstr "Planuri de activitate"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_state
+msgid "Activity State"
+msgstr "Stare activitate"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Pictograma tipului de activitate"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__alerts
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__alerts
+msgid "Alerts"
+msgstr "Alerte"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_attachment_count
+msgid "Attachment Count"
+msgstr "Număr atașamente"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__author_id
+msgid "Author"
+msgstr "Autor"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+#: model:ir.model,name:account_direct_debit.model_res_partner_bank
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__partner_bank_id
+msgid "Bank Account"
+msgstr "Cont bancar"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_batch_payment
+msgid "Batch Payment"
+msgstr "Lot Plăți"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__body_has_template_value
+msgid "Body content is the same as the template"
+msgstr "Conținutul mesajului este același cu template-ul"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__can_edit_body
+msgid "Can Edit Body"
+msgstr "Poate edita corpul"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Cancel"
+msgstr "Anulează"
+
+#. module: account_direct_debit
+#: model:ir.model.fields.selection,name:account_direct_debit.selection__account_direct_debit_mandate__state__cancelled
+msgid "Cancelled"
+msgstr "Anulat"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Check Contact"
+msgstr "Verifică persoana de contact"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_mandate_send_wizard.py:0
+msgid "Check Partner(s) Email(s)"
+msgstr "Verifică emailul partenerului (partenerilor)"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Check bank account"
+msgstr "Verifică contul bancar"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Check partner(s)"
+msgstr "Verifică partenerii"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Close"
+msgstr "Închide"
+
+#. module: account_direct_debit
+#: model:ir.model.fields.selection,name:account_direct_debit.selection__account_direct_debit_mandate__state__closed
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_search
+msgid "Closed"
+msgstr "Închis"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Collections"
+msgstr "Colectări"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__company_id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__company_id
+msgid "Company"
+msgstr "Companie"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__company_id
+msgid "Company for whose invoices the mandate can be used."
+msgstr "Compania pentru a cărei facturi poate fi utilizat mandatul."
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_res_partner
+msgid "Contact"
+msgstr "Persoană de contact"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__body
+msgid "Contents"
+msgstr "Conținut"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__country_code
+msgid "Country Code"
+msgstr "Codul tarii"
+
+#. module: account_direct_debit
+#: model:ir.model,website_form_label:account_direct_debit.model_res_partner
+msgid "Create a Customer"
+msgstr "Creează un client"
+
+#. module: account_direct_debit
+#: model_terms:ir.actions.act_window,help:account_direct_debit.account_direct_debit_mandate_action
+msgid "Create a new direct debit customer mandate"
+msgstr "Creați un nou mandat de debit direct pentru clienți"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid "Create it."
+msgstr "Creează-l."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__create_uid
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__create_date
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__create_date
+msgid "Created on"
+msgstr "Creat în"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__partner_id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Customer mandate"
+msgstr "Mandatul clientului"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__partner_id
+#: model:ir.model.fields,help:account_direct_debit.field_account_mandate_send_wizard__partner_id
+msgid "Customer whose payments are to be managed by this mandate."
+msgstr "Clientul ale cărui plăți urmează să fie gestionate prin acest mandat."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__start_date
+msgid "Date from which the mandate can be used (inclusive)."
+msgstr "Data de la care poate fi utilizat mandatul (inclusiv)."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__end_date
+msgid ""
+"Date until which the mandate can be used. It will automatically be closed "
+"after this date."
+msgstr ""
+"Data până la care poate fi utilizat mandatul. Acesta va fi închis automat "
+"după această dată."
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_direct_debit_mandate
+#: model:ir.module.module,shortdesc:base.module_account_direct_debit
+msgid "Direct Debit Mandate"
+msgstr "Mandat de debitare directă"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_mandate_send_wizard
+msgid "Direct Debit Mandate Send"
+msgstr "Trimitere mandat de debitare directă"
+
+#. module: account_direct_debit
+#: model:ir.actions.act_window,name:account_direct_debit.account_direct_debit_mandate_action
+#: model:ir.ui.menu,name:account_direct_debit.account_direct_debit_mandate_menuitem
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.res_partner_view_form_inherit_account_direct_debit
+msgid "Direct Debit Mandates"
+msgstr "Mandate de debitare directă"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__payments_to_collect_nber
+msgid "Direct Debit Payments to Collect"
+msgstr "Plăți de debit direct de încasat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__display_mandate_type
+msgid "Display Mandate Type"
+msgstr "Afișează tipul mandatului"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_batch_payment__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment_method__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment_register__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_partner__display_name
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_partner_bank__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__checkbox_download
+msgid "Download"
+msgstr "Descarcă"
+
+#. module: account_direct_debit
+#: model:ir.model.fields.selection,name:account_direct_debit.selection__account_direct_debit_mandate__state__draft
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_search
+msgid "Draft"
+msgstr "Ciornă"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Draft Mandate"
+msgstr "Mandat în ciornă"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__state
+msgid ""
+"Draft: Validate before use.\n"
+"Active: Valid mandates to collect payments.\n"
+"Cancelled: Mandates never validated.\n"
+"Closed: Expired or manually closed mandates. Previous transactions remain valid.\n"
+"Revoked: Fraudulent mandates. Previous invoices might need reimbursement.\n"
+msgstr ""
+"Ciornă: Validați înainte de utilizare.\n"
+"Activ: Mandate valide pentru colectarea plăților.\n"
+"Anulat: Mandate niciodată validate.\n"
+"Închis: Mandate expirate sau închise manual. Tranzacțiile anterioare rămân "
+"valabile.\n"
+"Revocat: Mandate frauduloase. Facturile anterioare pot necesita rambursare.\n"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__checkbox_send_mail
+msgid "Email"
+msgstr "E-mail"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__template_id
+msgid "Email template"
+msgstr "Șablon email"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__end_date
+msgid "End Date"
+msgstr "Dată sfârșit"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_res_partner__mandate_ids
+#: model:ir.model.fields,help:account_direct_debit.field_res_users__mandate_ids
+msgid "Every direct debit mandate belonging to this partner."
+msgstr "Toate mandatele de debitare directă ale acestui partener."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__expiration_warning_already_sent
+msgid "Expiration warning sent"
+msgstr "Avertisment de expirare trimis"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_follower_ids
+msgid "Followers"
+msgstr "Persoane interesate"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Urmăritori (Parteneri)"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Good news! A valid %s Mandate is available."
+msgstr "Vești bune! Este disponibil un mandat %s valid."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_move_filter_inherit_account_direct_debit
+msgid "Has Mandate"
+msgstr "Are mandat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__has_message
+msgid "Has Message"
+msgstr "Are mesaj"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_bank_statement_line__has_usable_mandate
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_move__has_usable_mandate
+msgid "Has Usable Mandate"
+msgstr "Are un mandat utilizabil"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_batch_payment__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_move__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment_method__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment_register__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_partner__id
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_partner_bank__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_exception_icon
+msgid "Icon"
+msgstr "Pictogramă"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Pictograma pentru a indica o activitate de excepție."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__name
+msgid "Identifier"
+msgstr "Identificator"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Dacă este selectat, mesajele noi necesită atenția dumneavoastră."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__message_has_error
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Dacă este bifată, unele mesaje au o eroare de livrare."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__payment_ids
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "In-process and completed payments generated under this mandate."
+msgstr "Plăți în curs și finalizate generate sub acest mandat."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Indefinite"
+msgstr "Nedefinit"
+
+#. module: account_direct_debit
+#: model:mail.message.subtype,description:account_direct_debit.mt_invoice_paid_with_mandate
+msgid "Invoice paid via direct debit."
+msgstr "Factură plătită prin debit direct."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__paid_invoice_ids
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Invoices Paid"
+msgstr "Facturi plătite"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_move_filter_inherit_account_direct_debit
+msgid "Invoices matching a valid Direct Debit Mandate"
+msgstr "Facturi asociate unui mandat de debitare directă valid"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__paid_invoice_ids
+msgid "Invoices paid using this mandate."
+msgstr "Facturi plătite utilizând acest mandat."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Invoices paid with this mandate."
+msgstr "Facturi plătite utilizând acest mandat."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__is_mail_template_editor
+msgid "Is Editor"
+msgstr "Este Editor"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_is_follower
+msgid "Is Follower"
+msgstr "Este urmăritor"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_move
+msgid "Journal Entry"
+msgstr "Notă contabilă"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_move_line_filter_inherit_account_direct_debit
+msgid "Journal Items matching a valid Direct Debit Mandate"
+msgstr "Elemente contabile asociate unui mandat de debitare directă valid"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__lang
+msgid "Language"
+msgstr "Limba"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__write_uid
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Ultima actualizare făcută de"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__write_date
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualizare pe"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__last_validity_check_time
+msgid "Last Validity Check Time"
+msgstr "Data ultimei verificări a valabilității"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Atașament principal"
+
+#. module: account_direct_debit
+#: model:ir.module.module,summary:base.module_account_direct_debit
+msgid "Manage Direct Debit Mandates"
+msgstr "Gestionează mandatele de debitare directă"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__mandate_id
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment__mandate_id
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_partner__mandate_ids
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_users__mandate_ids
+msgid "Mandate"
+msgstr "Mandat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_partner__mandate_count
+#: model:ir.model.fields,field_description:account_direct_debit.field_res_users__mandate_count
+msgid "Mandate Count"
+msgstr "Număr de mandate"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__mandate_pdf_file
+msgid "Mandate Form PDF"
+msgstr "Formular de mandat PDF"
+
+#. module: account_direct_debit
+#: model:ir.actions.report,name:account_direct_debit.mandate_form_report_main
+msgid "Mandate PDF"
+msgstr "PDF-ul mandatului"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__mandate_type
+msgid "Mandate Type"
+msgstr "Tipul mandatului"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Mandate customer and bank account need to match."
+msgstr "Clientul mandatului și titularul contului bancar trebuie să coincidă."
+
+#. module: account_direct_debit
+#: model:ir.model.constraint,message:account_direct_debit.constraint_account_direct_debit_mandate_name_unique
+msgid "Mandate identifier must be unique! Please choose another one."
+msgstr ""
+"Identificatorul mandatului trebuie să fie unic! Vă rugăm să alegeți altul."
+
+#. module: account_direct_debit
+#: model:ir.actions.server,name:account_direct_debit.cron_update_and_remind_expired_mandates_ir_actions_server
+msgid "Mandate state updater"
+msgstr "Actualizare stare mandat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "Pictogramă Material Symbols, de ex. checklist"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_has_error
+msgid "Message Delivery error"
+msgstr "Eroare livrare mesaj"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_ids
+msgid "Messages"
+msgstr "Mesaje"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Data limită a activității mele"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment__needs_mandate_of_type
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_payment_register__needs_mandate_of_type
+msgid "Needs Mandate Of Type"
+msgstr "Necesită un mandat de tipul"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Următoarea activitate din calendar"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data limită pentru următoarea activitate"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_summary
+msgid "Next Activity Summary"
+msgstr "Sumarul următoarei activități"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tip de activitate urmatoare"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid "No valid mandate for %(partner)s, this payment cannot be confirmed."
+msgstr ""
+"Nu există un mandat valid pentru %(partner)s; plata nu poate fi confirmată."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Număr de acțiuni"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_has_error_counter
+msgid "Number of errors"
+msgstr "Numărul de erori"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__payments_to_collect_nber
+msgid ""
+"Number of in-process and completed payments generated under this mandate."
+msgstr "Numărul de plăți în curs și finalizate generate sub acest mandat."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__paid_invoices_nber
+msgid "Number of invoices paid with this mandate."
+msgstr "Numărul de facturi plătite cu acest mandat."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Număr de mesaje care necesită acțiune"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Numărul de mesaje cu eroare de livrare"
+
+#. module: account_direct_debit
+#: model_terms:ir.actions.act_window,help:account_direct_debit.account_direct_debit_mandate_action
+msgid ""
+"Once an invoice is made in Odoo for a customer having a mandate active on the invoice date,\n"
+"                    its validation will trigger its automatic payment, and you will then only have to generate a\n"
+"                    direct debit file containing this operation and send it to your bank to effectively get paid."
+msgstr ""
+"După emiterea în Odoo a unei facturi pentru un client al cărui mandat este "
+"activ la data facturii,\n"
+"                    validarea acesteia va declanșa plata automată. Va trebui "
+"doar să generați un fișier de\n"
+"                    debitare directă care conține operațiunea și să îl "
+"trimiteți băncii pentru a încasa suma."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_payment__mandate_id
+msgid ""
+"Once this invoice has been paid with Direct Debit, contains the mandate that"
+" allowed the payment."
+msgstr ""
+"Odată ce această factură a fost plătită cu Direct Debit, conține mandatul "
+"care a permis plata."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__one_off
+msgid "One-off Mandate"
+msgstr "Mandat Unic"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Only draft mandates can be deleted."
+msgstr "Pot fi șterse doar mandatele aflate în ciornă."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Oops! No valid mandate for the following partner(s): %s"
+msgstr "Nu există un mandat valid pentru următorii parteneri: %s"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Open customer"
+msgstr "Deschide clientul"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Open customers"
+msgstr "Deschide clienții"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.res_partner_view_form_inherit_account_direct_debit
+msgid "Open this partner's mandates"
+msgstr "Deschideți mandatele acestui partener"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_mandate_send_wizard__lang
+msgid ""
+"Optional translation language (ISO code) to select when sending out an "
+"email. If not set, the main partner's language will be used. This should "
+"usually be a placeholder expression that provides the appropriate language, "
+"e.g. {{ object.partner_id.lang }}."
+msgstr ""
+"Limba de traducere opțională (cod ISO) de selectat la trimiterea unui email. "
+"Dacă nu este setată, se va folosi limba principală a partenerului. De "
+"obicei, aceasta ar trebui să fie o expresie substituent care furnizează "
+"limba potrivită, de exemplu {{ object.partner_id.lang }}."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_payment_with_mandates_tree
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.view_account_payment_form
+msgid "Originating mandate"
+msgstr "Mandat inițial"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Paid Invoices"
+msgstr "Plată facturi"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__paid_invoices_nber
+msgid "Paid Invoices Number"
+msgstr "Numărul facturilor plătite"
+
+#. module: account_direct_debit
+#: model:mail.message.subtype,name:account_direct_debit.mt_invoice_paid_with_mandate
+msgid "Paid via direct debit"
+msgstr "Plătit prin debit direct"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Parent Contact"
+msgstr "Persoană de contact principală"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_mandate_send_wizard.py:0
+msgid "Partner should have an email address."
+msgstr "Partenerul trebuie să aibă o adresă de email."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Partner(s)"
+msgstr "Parteneri"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_payment_register
+msgid "Pay"
+msgstr "Plătește"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_payment
+msgid "Payment"
+msgstr "Plată"
+
+#. module: account_direct_debit
+#: model:ir.model,name:account_direct_debit.model_account_payment_method
+msgid "Payment Method"
+msgstr "Metoda de plată"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__payment_ids
+msgid "Payments"
+msgstr "Plăți"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Payments to Collect"
+msgstr "Plăți de încasat"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.report_invoice_document_inherit_account_direct_debit
+msgid ""
+"Please do not pay it manually, the payment will be asked to your bank to be processed\n"
+"                        automatically."
+msgstr ""
+"Vă rugăm să nu o plătiți manual, plata va fi solicitată băncii dvs. pentru a "
+"fi procesată\n"
+"                        automat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__pre_notification_period
+msgid "Pre-notification"
+msgstr "Pre-notificare"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Provided by customer"
+msgstr "Furnizat de client"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__rating_ids
+msgid "Ratings"
+msgstr "Evaluări"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__recipient_ids
+msgid "Recipients"
+msgstr "Destinatari"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__render_model
+msgid "Rendering Model"
+msgstr "Model de redare"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizator responsabil"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Revoke"
+msgstr "Revocare"
+
+#. module: account_direct_debit
+#: model:ir.model.fields.selection,name:account_direct_debit.selection__account_direct_debit_mandate__state__revoked
+msgid "Revoked"
+msgstr "Revocat"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.view_account_payment_search
+msgid "Revoked Mandate"
+msgstr "Mandat revocat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Eroare livrare SMS"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid "Select the mandate to collect this payment with before confirming it."
+msgstr ""
+"Selectați mandatul cu care va fi încasată plata înainte de a o confirma."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Send"
+msgstr "Trimite"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_mandate_send_wizard_form
+msgid "Send & Print"
+msgstr "Trimite și tipărește"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__is_sent
+msgid "Sent to the customer"
+msgstr "Trimis clientului"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_batch_payment.py:0
+msgid ""
+"Some payments are missing a Direct Debit Mandate, or are linked to an "
+"invalid one."
+msgstr ""
+"Unele plăți nu au un mandat de debitare directă sau sunt asociate unui "
+"mandat nevalid."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__start_date
+msgid "Start Date"
+msgstr "Dată început"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_direct_debit_mandate__state
+msgid "State"
+msgstr "Stare"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "Stateless customer"
+msgstr "Client fără stat"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Stare bazată pe activități\n"
+"Întârziată: data scadentă este deja trecută\n"
+"Astăzi: activității pentru astăzi\n"
+"Planificate: activități viitoare."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,field_description:account_direct_debit.field_account_mandate_send_wizard__subject
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_mandate_send_wizard_form
+msgid "Subject"
+msgstr "Subiect"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"Codul ISO al țării din două caractere.\n"
+"Puteți utiliza acest câmp pentru căutări rapide."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid ""
+"The bank account %(account_number)s of %(partner_name)s must be trusted "
+"before it can be used in a direct debit mandate."
+msgstr ""
+"Contul bancar %(account_number)s al partenerului %(partner_name)s trebuie "
+"confirmat înainte de a putea fi folosit într-un mandat de debitare directă."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid ""
+"The bank account to collect from must be the one authorized by the mandate "
+"%(mandate)s."
+msgstr ""
+"Contul bancar din care se face încasarea trebuie să fie cel autorizat prin "
+"mandatul %(mandate)s."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "The customer must have a country"
+msgstr "Clientul trebuie să aibă o țară"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid ""
+"The end date of the mandate must be posterior or equal to its start date."
+msgstr ""
+"Data de sfârșit a mandatului trebuie să fie posterioară sau egală cu data sa "
+"de început."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid ""
+"The mandate %(mandate)s cannot be used to collect a %(payment_method)s "
+"payment."
+msgstr ""
+"Mandatul %(mandate)s nu poate fi folosit pentru încasarea unei plăți prin %"
+"(payment_method)s."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid "The mandate %(mandate)s is not valid on %(date)s."
+msgstr "Mandatul %(mandate)s nu este valabil la data de %(date)s."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__pre_notification_period
+msgid ""
+"The minimum notice period in days, used to inform the customer prior to "
+"collection."
+msgstr ""
+"Perioada minimă de notificare în zile, folosită pentru a informa clientul "
+"înainte de colectare."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid ""
+"The pre-notification period must be at least %s days to allow enough time "
+"for the customer to check that their account is adequately funded."
+msgstr ""
+"Perioada de pre-notificare trebuie să fie de cel puțin %s zile, pentru ca "
+"clientul să aibă timp să verifice dacă în cont există fonduri suficiente."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_mandate_send_wizard.py:0
+msgid "The selected bank account is invalid for this mandate scheme: %s"
+msgstr ""
+"Contul bancar selectat nu este valid pentru această schemă de mandat: %s"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid ""
+"The selected customer is a child of %s. Make sure the mandate isn't meant "
+"for the parent contact."
+msgstr ""
+"Clientul selectat este un contact secundar al persoanei %s. Asigurați-vă că "
+"mandatul nu este destinat persoanei de contact principale."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid "The selected mandate is not active, this payment cannot be confirmed."
+msgstr "Mandatul selectat nu este activ; plata nu poate fi confirmată."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__name
+msgid "The unique identifier of this mandate."
+msgstr "Identificatorul unic al acestui mandat."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid "This %(payment_method)s payment needs a mandate."
+msgstr "Plata prin %(payment_method)s necesită un mandat."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.report_invoice_document_inherit_account_direct_debit
+msgid ""
+"This invoice will be paid using direct debit and is only\n"
+"                        sent for informative purposes."
+msgstr ""
+"Această factură va fi achitată prin debit direct și este\n"
+"                        și este trimisă numai în scop informativ."
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__one_off
+msgid ""
+"True if and only if this mandate can be used for only one transaction. It "
+"will automatically go from 'active' to 'closed' after its first use in "
+"payment if this option is set.\n"
+msgstr ""
+"Adevărat dacă și numai dacă acest mandat poate fi utilizat pentru o singură "
+"tranzacție. Dacă această opțiune este setată, va trece automat de la "
+"'active' la 'closed' după prima utilizare în plată.\n"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_payment.py:0
+msgid ""
+"Trying to register a payment on a mandate belonging to a different partner."
+msgstr ""
+"Încercarea de a înregistra o plată pe un mandat aparținând unui alt partener."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_search
+msgid "Type"
+msgstr "Tip"
+
+#. module: account_direct_debit
+#: model:ir.model.fields,help:account_direct_debit.field_account_direct_debit_mandate__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipul activității de excepție din înregistrare."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Validate"
+msgstr "Validează"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "Validity"
+msgstr "Dată validare"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_mandate_send_wizard.py:0
+msgid "View Partner(s)"
+msgstr "Vezi partener(ii)"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "View bank account"
+msgstr "Vezi contul bancar"
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_move_line_filter_inherit_account_direct_debit
+msgid "With mandate"
+msgstr "Cu mandat"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/wizard/account_payment_register.py:0
+msgid ""
+"You can't pay any of the selected invoices using direct debit, as no valid "
+"mandate is available."
+msgstr ""
+"Nu puteți plăti niciuna dintre facturile selectate prin debitare directă, "
+"deoarece nu este disponibil niciun mandat valid."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/res_partner_bank.py:0
+msgid ""
+"You cannot delete a bank account linked to an active Direct Debit Mandate."
+msgstr ""
+"Nu puteți șterge un cont bancar asociat unui mandat de debitare directă "
+"activ."
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "You don't have the rights to validate direct debit mandates."
+msgstr ""
+"Nu aveți drepturile necesare pentru a valida mandatele de debitare directă."
+
+#. module: account_direct_debit
+#: model_terms:ir.ui.view,arch_db:account_direct_debit.account_direct_debit_mandate_form
+msgid "day(s)"
+msgstr "zi(le)"
+
+#. module: account_direct_debit
+#. odoo-python
+#: code:addons/account_direct_debit/models/account_direct_debit_mandate.py:0
+msgid "mandate_%s"
+msgstr "mandate_%s"

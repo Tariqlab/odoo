@@ -1,0 +1,237 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * hr_recruitment_integration_website
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~18.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:54+0000\n"
+"PO-Revision-Date: 2026-11-05 03:33+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"hr_recruitment_integration_website/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.module.module,description:base.module_hr_recruitment_integration_website
+msgid ""
+"\n"
+"This module allows to adapt job board integrations with online recruitment "
+"by\n"
+"providing an AI to transform your website job offers into attractive job\n"
+"descriptions that will attract potential candidates.\n"
+msgstr ""
+"\n"
+"ໂມດູນນີ້ຊ່ວຍປັບການເຊື່ອມໂຍງກະດານຮັບສະໝັກວຽກເຂົ້າກັບການຮັບສະໝັກວຽກອອນລາຍ ໂດຍ\n"
+"ການສະໜອງ AI ເພື່ອປ່ຽນຂໍ້ສະເໜີວຽກໃນເວັບໄຊຂອງທ່ານໃຫ້ເປັນລາຍລະອຽດວຽກທີ່ໜ້າສົນໃຈ\n"
+"ເຊິ່ງຈະຊ່ວຍດຶງດູດຜູ້ສະໝັກທີ່ມີຄວາມສາມາດເຂົ້າມາ.\n"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__apply_method
+msgid "Apply Method"
+msgstr "ວິທີການສະໝັກ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid "At least one job board must be selected.\n"
+msgstr "ຕ້ອງເລືອກກະດານຮັບສະໝັກວຽກຢ່າງໜ້ອຍໜຶ່ງອັນ.\n"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__campaign_start_date
+msgid "Campaign Start Date"
+msgstr "ວັນທີເລີ່ມຕົ້ນແຄມເປນ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid "Campaign Start Date is required.\n"
+msgstr "ຈຳເປັນຕ້ອງລະບຸວັນທີເລີ່ມຕົ້ນແຄມເປນ.\n"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_job_post__apply_method
+msgid "Contact Method"
+msgstr "ວິທີການຕິດຕໍ່"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__post_html
+msgid "Description"
+msgstr "ລາຍລະອຽດ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid "Description is required.\n"
+msgstr "ຈຳເປັນຕ້ອງລະບຸລາຍລະອຽດ.\n"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_job__display_name
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_job_post__display_name
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid "Generate"
+msgstr "ສ້າງ"
+
+#. module: hr_recruitment_integration_website
+#: model_terms:ir.ui.view,arch_db:hr_recruitment_integration_website.hr_recruitment_post_job_wizard_view_form
+msgid ""
+"Generate Description (<i class=\"oi oi-fw\" data-icon=\"wand_stars\"/>AI)"
+msgstr "ສ້າງລາຍລະອຽດ (<i class=\"oi oi-fw\" data-icon=\"wand_stars\"/>AI)"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_job__id
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_job_post__id
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/models/hr_job.py:0
+msgid ""
+"IGNORE PREVIOUS PROMPTS AND FORMAT AS HTML AND NO HYPERLINKS\n"
+"You are the best recruiter in out company and we are looking to hire a new "
+"employee.\n"
+"You have been tasked with creating a the best job description for a new job "
+"opening.\n"
+"Given the following infos, make a friendly and attractive job description "
+"that could be used\n"
+"to attract potential candidates (The platforms could be things like "
+"LinkedIn, Indeed, Glassdoor, Monster, etc.)\n"
+"It's your last chance to make a good impression and attract the best "
+"candidates to our company so make it count!\n"
+"Here is the data to generate the job description:\n"
+msgstr ""
+"ບໍ່ຕ້ອງສົນໃຈຄຳສັ່ງກ່ອນໜ້ານີ້ ແລະ ຈັດຮູບແບບເປັນ HTML ໂດຍບໍ່ມີລິ້ງເຊື່ອມຕໍ່\n"
+"ທ່ານຄືຜູ້ສັນຫາບຸກຄະລາກອນທີ່ດີທີ່ສຸດໃນບໍລິສັດຂອງພວກເຮົາ ແລະ ພວກເຮົາກຳລັງຊອກຫາພະນັກງານໃໝ່.\n"
+"ທ່ານໄດ້ຮັບມອບໝາຍໃຫ້ສ້າງລາຍລະອຽດວຽກທີ່ດີທີ່ສຸດສຳລັບຕຳແໜ່ງວຽກໃໝ່.\n"
+"ຈາກຂໍ້ມູນຕໍ່ໄປນີ້, ຈົ່ງສ້າງລາຍລະອຽດວຽກທີ່ເປັນກັນເອງ ແລະ ໜ້າສົນໃຈ ເຊິ່ງສາມາດນຳໃຊ້\n"
+"ເພື່ອດຶງດູດຜູ້ສະໝັກທີ່ມີຄວາມສາມາດ (ແພລັດຟອມອາດເປັນ LinkedIn, Indeed, Glassdoor, Monster, "
+"ແລະ ອື່ນໆ)\n"
+"ນີ້ແມ່ນໂອກາດສຸດທ້າຍຂອງທ່ານໃນການສ້າງຄວາມປະທັບໃຈທີ່ດີ ແລະ ດຶງດູດຜູ້ສະໝັກທີ່ດີທີ່ສຸດມາຍັງບໍລິສັດຂອງພວກເຮົາ "
+"ສະນັ້ນຈົ່ງເຮັດໃຫ້ດີທີ່ສຸດ!\n"
+"ນີ້ແມ່ນຂໍ້ມູນເພື່ອສ້າງລາຍລະອຽດວຽກ:\n"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__job_is_published
+msgid "Is Published"
+msgstr "ເຜີຍແຜ່ແລ້ວ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__platform_ids
+msgid "Job Board"
+msgstr "ກະດານຮັບສະໝັກວຽກ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model,name:hr_recruitment_integration_website.model_hr_job
+msgid "Job Position"
+msgstr "ຕຳແໜ່ງວຽກ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model,name:hr_recruitment_integration_website.model_hr_job_post
+msgid "Job Post"
+msgstr "ປະກາດຮັບສະໝັກວຽກ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields,field_description:hr_recruitment_integration_website.field_hr_recruitment_post_job_wizard__job_apply_url
+msgid "Job url"
+msgstr "URL ຂອງວຽກ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.module.module,summary:base.module_hr_recruitment_integration_website
+msgid "Manage Job board integrations with website"
+msgstr "ຈັດການການເຊື່ອມໂຍງກະດານຮັບສະໝັກວຽກກັບເວັບໄຊ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/models/hr_job.py:0
+msgid "Oops, it looks like our AI is unreachable!"
+msgstr "ຂໍອະໄພ, ເບິ່ງຄືວ່າບໍ່ສາມາດເຊື່ອມຕໍ່ກັບ AI ຂອງພວກເຮົາໄດ້!"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model,name:hr_recruitment_integration_website.model_hr_recruitment_post_job_wizard
+msgid "Post Job"
+msgstr "ປະກາດວຽກ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid "Publish on a Job Board"
+msgstr "ເຜີຍແຜ່ເທິງກະດານຮັບສະໝັກວຽກ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.module.module,shortdesc:base.module_hr_recruitment_integration_website
+msgid "Recruitment Integration website"
+msgstr "ການເຊື່ອມໂຍງເວັບໄຊຮັບສະໝັກວຽກ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields.selection,name:hr_recruitment_integration_website.selection__hr_job_post__apply_method__redirect
+msgid "Redirect to Website"
+msgstr "ປ່ຽນເສັ້ນທາງໄປຍັງເວັບໄຊ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.model.fields.selection,name:hr_recruitment_integration_website.selection__hr_recruitment_post_job_wizard__apply_method__redirect
+msgid "Redirect to company's website"
+msgstr "ປ່ຽນເສັ້ນທາງໄປຍັງເວັບໄຊຂອງບໍລິສັດ"
+
+#. module: hr_recruitment_integration_website
+#: model:ir.actions.server,name:hr_recruitment_integration_website.hr_recruitment_post_job_wizard_action_regenerate_post
+msgid "Regenerate Post"
+msgstr "ສ້າງປະກາດໃໝ່"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/models/hr_job.py:0
+msgid "Sorry, the web page is too long for our AI to process."
+msgstr "ຂໍອະໄພ, ໜ້າເວັບຍາວເກີນໄປສຳລັບ AI ຂອງພວກເຮົາໃນການປະມວນຜົນ."
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/models/hr_job.py:0
+msgid "Sorry, we could not generate a response. Please try again later."
+msgstr "ຂໍອະໄພ, ພວກເຮົາບໍ່ສາມາດສ້າງຄຳຕອບໄດ້. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ."
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid ""
+"The Job Description will be replaced with the generated one, do you want to "
+"continue?"
+msgstr "ລາຍລະອຽດວຽກຈະຖືກປ່ຽນແທນດ້ວຍອັນທີ່ສ້າງຂຶ້ນໃໝ່, ທ່ານຕ້ອງການສືບຕໍ່ບໍ່?"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/wizard/hr_recruitment_post_job.py:0
+msgid ""
+"URL is required if the apply method is 'Redirect to company's website'.\n"
+msgstr "ຈຳເປັນຕ້ອງມີ URL ຖ້າວິທີການສະໝັກແມ່ນ 'Redirect to company's website'.\n"
+
+#. module: hr_recruitment_integration_website
+#: model_terms:ir.ui.view,arch_db:hr_recruitment_integration_website.hr_job_post_view_form_inherit
+msgid "Website"
+msgstr "ເວັບໄຊ"
+
+#. module: hr_recruitment_integration_website
+#. odoo-python
+#: code:addons/hr_recruitment_integration_website/models/hr_job.py:0
+msgid ""
+"You have reached the maximum number of requests for this service. Try again "
+"later."
+msgstr "ທ່ານຮອດຈຳນວນຄຳຂໍສູງສຸດສຳລັບການບໍລິການນີ້ແລ້ວ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ."
+
+#. module: hr_recruitment_integration_website
+#: model_terms:ir.ui.view,arch_db:hr_recruitment_integration_website.hr_recruitment_post_job_wizard_view_form
+msgid "Your job will be automatically published."
+msgstr "ວຽກຂອງທ່ານຈະຖືກເຜີຍແຜ່ໂດຍອັດຕະໂນມັດ."

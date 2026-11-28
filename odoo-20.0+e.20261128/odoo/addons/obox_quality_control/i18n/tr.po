@@ -1,0 +1,84 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * obox_quality_control
+#
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:50+0000\n"
+"PO-Revision-Date: 2026-11-09 13:00+0000\n"
+"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/"
+"obox_quality_control/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: obox_quality_control
+#: model:ir.module.module,description:base.module_obox_quality_control
+msgid ""
+"\n"
+"Use devices connected to an Obox to control the quality of your products.\n"
+msgstr ""
+"\n"
+"Ürünlerinizin kalitesini kontrol etmek için Obox'a bağlı cihazları "
+"kullanın.\n"
+
+#. module: obox_quality_control
+#: model:ir.module.module,summary:base.module_obox_quality_control
+msgid "Control the quality of your products with Obox devices"
+msgstr "Obox cihazları ile ürünlerinizin kalitesini kontrol edin"
+
+#. module: obox_quality_control
+#. odoo-javascript
+#: code:addons/obox_quality_control/static/src/obox_picture_button.js:0
+msgid "Could not capture image."
+msgstr "Görüntü yakalanamadı."
+
+#. module: obox_quality_control
+#. odoo-javascript
+#: code:addons/obox_quality_control/static/src/obox_measure_button.js:0
+msgid "Could not get weight."
+msgstr "Ağırlık alınamadı."
+
+#. module: obox_quality_control
+#: model:ir.model.fields,field_description:obox_quality_control.field_quality_check_wizard__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: obox_quality_control
+#: model:ir.model.fields,field_description:obox_quality_control.field_quality_check_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: obox_quality_control
+#. odoo-javascript
+#: code:addons/obox_quality_control/static/src/obox_picture_button.js:0
+msgid "Image captured successfully"
+msgstr "Görüntü başarıyla yakalandı"
+
+#. module: obox_quality_control
+#: model:ir.model.fields,field_description:obox_quality_control.field_quality_check_wizard__obox_ip
+msgid "Local address"
+msgstr "Yerel adres"
+
+#. module: obox_quality_control
+#: model:ir.model.fields,field_description:obox_quality_control.field_quality_check_wizard__obox_device_identifier
+msgid "Obox Device"
+msgstr "Obox Cihazı"
+
+#. module: obox_quality_control
+#: model:ir.module.module,shortdesc:base.module_obox_quality_control
+msgid "Quality Control & Obox"
+msgstr "Kalite Kontrol ve Obox"
+
+#. module: obox_quality_control
+#: model:ir.model,name:obox_quality_control.model_quality_check_wizard
+msgid "Wizard for Quality Check Pop Up"
+msgstr "Kalite Kontrol Açılır Penceresi Sihirbazı"

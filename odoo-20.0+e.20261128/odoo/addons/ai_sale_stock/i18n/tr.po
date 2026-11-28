@@ -1,0 +1,51 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_sale_stock
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:52+0000\n"
+"PO-Revision-Date: 2026-11-09 14:37+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/"
+"ai_sale_stock/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: ai_sale_stock
+#: model:ir.module.module,shortdesc:base.module_ai_sale_stock
+msgid "AI Sale Stock"
+msgstr "Yapay Zeka Satış Stoku"
+
+#. module: ai_sale_stock
+#: model:ir.module.module,summary:base.module_ai_sale_stock
+msgid "Augment Sale Stock with AI Agents."
+msgstr "Satış Stokunu Yapay Zeka Temsilcileri ile güçlendirin."
+
+#. module: ai_sale_stock
+#: model_terms:ai.prompt.button,prompt:ai_sale_stock.ai_prompt_low_stock_pivot
+msgid ""
+"Open the pivot view of Sales Analysis (model_name: sale.report). Filter the "
+"view by products with less than 5 in stock\n"
+"(field_name: product_id.qty_available). Group by product variant "
+"(field_name: product_id) and set the measure directly as the\n"
+"ordered quantity (measure_name: product_uom_qty) without computing the "
+"available measures.\n"
+"Don't mention model_name, field_name, measure_name or any record ids in the "
+"response."
+msgstr ""
+"Satış Analizi'nin pivot görünümünü açın (model_name: sale.report). Stokta "
+"5'ten az olan ürünlere göre görünümü filtreleyin\n"
+"(field_name: product_id.qty_available). Ürün varyantına göre gruplandırın "
+"(field_name: product_id) ve mevcut ölçüleri hesaplamadan ölçüyü doğrudan\n"
+"sipariş edilen miktar olarak ayarlayın (measure_name: product_uom_qty).\n"
+"Yanıtta model_name, field_name, measure_name veya herhangi bir kayıt kimliği "
+"belirtmeyin."

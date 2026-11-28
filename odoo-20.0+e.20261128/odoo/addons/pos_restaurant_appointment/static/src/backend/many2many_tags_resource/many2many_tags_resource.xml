@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="pos_restaurant_appointment.FieldMany2ManyTagsResource" t-inherit="web.Many2ManyTagsField" t-inherit-mode="primary">
+        <xpath expr="//Many2XAutocomplete" position="attributes">
+            <attribute name="specification">this.specification</attribute>
+            <attribute name="context">this.context</attribute>
+        </xpath>
+    </t>
+    <t t-name="pos_restaurant_appointment.FieldMany2ManyTagsResourceMany2XAutocomplete" t-inherit="web.Many2XAutocomplete" t-inherit-mode="primary">
+        <xpath expr="//t[@t-set-slot='option']/t" position="after">
+            <t t-if="optionScope.data.record">
+                <t t-set="usage" t-value="this.getUsage(optionScope.data.record)"/>
+                <span t-if="usage" class="text-muted ms-3 fst-italic">
+                    <t t-out="usage.start"/> - <t t-out="usage.stop"/> · <t t-out="usage.capacity"/>p
+                </span>
+            </t>
+        </xpath>
+    </t>
+</templates>

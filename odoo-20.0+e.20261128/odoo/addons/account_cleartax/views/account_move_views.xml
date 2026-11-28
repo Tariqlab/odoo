@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_invoice_tree" model="ir.ui.view">
+        <field name="name">account.invoice.list.inherit.account.cleartax</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_invoice_tree"/>
+        <field name="arch" type="xml">
+            <field name="move_sent_values" position="after">
+                <field name="cleartax_send_state" string="ClearTax Status" optional="hide"
+                       widget="badge"
+                       decoration-success="cleartax_send_state == 'delivered'"
+                       decoration-danger="cleartax_send_state == 'failed'"
+                       decoration-info="cleartax_send_state in ('pending', 'submitted', 'sent')"/>
+                <field name="cleartax_authority_state" string="Authority Status" optional="hide"
+                       widget="badge"
+                       decoration-success="cleartax_authority_state == 'accepted'"
+                       decoration-danger="cleartax_authority_state in ('rejected', 'failed')"
+                       decoration-warning="cleartax_authority_state == 'withdrawn'"
+                       decoration-info="cleartax_authority_state in ('not_submitted', 'processing')"/>
+            </field>
+        </field>
+    </record>
+</odoo>

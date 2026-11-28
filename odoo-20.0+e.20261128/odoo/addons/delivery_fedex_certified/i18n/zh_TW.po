@@ -1,0 +1,1359 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * delivery_fedex_certified
+#
+# "Tony Ng (ngto)" <ngto@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:44+0000\n"
+"PO-Revision-Date: 2026-11-12 08:34+0000\n"
+"Last-Translator: \"Tony Ng (ngto)\" <ngto@odoo.com>\n"
+"Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
+"projects/odoo-20/delivery_fedex_certified/zh_Hant/>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"\n"
+"If the existing record is restricted to other companies, add the current "
+"carrier's company to its `Allowed Companies` list."
+msgstr ""
+"\n"
+"若現有記錄只適用於其他公司，請將目前承運商的公司，加入至其「允許的公司」名"
+"單。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__secure_code_pin
+msgid "6 digits secure code"
+msgstr "6 位數安全驗證碼"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "<span class=\"o_form_label\">Package Length Unit</span>"
+msgstr "<span class=\"o_form_label\">包裝長度單位</span>"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid ""
+"<span invisible=\"fedex_certified_weight_unit != 'KG'\">Centimeters</span>\n"
+"                                <span "
+"invisible=\"fedex_certified_weight_unit != 'LB'\">Inches</span>"
+msgstr ""
+"<span invisible=\"fedex_certified_weight_unit != 'KG'\">厘米</span>\n"
+"                                <span "
+"invisible=\"fedex_certified_weight_unit != 'LB'\">英寸</span>"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_eula_form
+msgid "Accept and Continue"
+msgstr "接受並繼續"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__account_auth_token
+msgid "Account Authentication Token"
+msgstr "帳戶驗證權杖(token)"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_account_number
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__account_number
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Account Number"
+msgstr "帳戶號碼"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__company_ids
+msgid "Allowed Companies"
+msgstr "允許的公司"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_residential_address__always
+msgid "Always"
+msgstr "總是"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__auth_token
+msgid "Authorization Token"
+msgstr "授權權杖(token)"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__auth_token_expiration
+msgid "Authorization Token Expiration"
+msgstr "授權權杖(token) 過期"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid ""
+"Automated return label generation is not supported by FedEx for multi-"
+"package shipments. Please generate the return labels manually."
+msgstr ""
+"FedEx 不支援為多件包裝的貨件，自動產生退貨標籤。請手動產生該些退貨標籤。"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "Back"
+msgstr "返回"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_eula_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "Cancel"
+msgstr "取消"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_stock_package_type__package_carrier_type
+msgid "Carrier"
+msgstr "承運商"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_residential_address__check
+msgid "Check using FedEx Address API"
+msgstr "使用 FedEx 地址 API 檢查"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__child_key
+msgid "Child Key"
+msgstr "子項密鑰"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__child_secret
+msgid "Child Secret"
+msgstr "子項秘密"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "Choose how you would like to confirm your identity:"
+msgstr "請選擇確認你身份的方式："
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+msgid "Choose how you would like to receive your secure code:"
+msgstr "請選擇接收安全碼的方式："
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__city
+msgid "City"
+msgstr "城市"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_error_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "Close"
+msgstr "關閉"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_droppoff_type__contact_fedex_to_schedule
+msgid "Contact FedEx for pickup"
+msgstr "聯絡 FedEx 上門收件"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "Continue"
+msgstr "繼續"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Could not decode response"
+msgstr "未能解碼回應"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__country_id
+msgid "Country"
+msgstr "國家"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__create_uid
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__create_uid
+msgid "Created by"
+msgstr "建立人員"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__create_date
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__create_date
+msgid "Created on"
+msgstr "建立於"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__currency_id
+msgid "Currency"
+msgstr "貨幣"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid ""
+"Currency %(code)s (FedEx %(label)s currency) is inactive — activate it in "
+"Settings → Currencies so the rate can be converted to the sale order "
+"currency."
+msgstr ""
+"貨幣 %(code)s（FedEx 稱為 %(label)s 之貨幣）未啟用。請前往「設定」→「貨幣」啟"
+"用，以便將價格轉換至銷售單所用貨幣。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid ""
+"Currency %(code)s (FedEx %(label)s currency) is not registered in this "
+"database; the price is returned as-is in %(rate_code)s."
+msgstr ""
+"貨幣 %(code)s（FedEx 稱為 %(label)s 之貨幣）未在此資料庫中註冊。價格會以原始"
+"格式 %(rate_code)s 傳回。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__customer_name
+msgid "Customer Name"
+msgstr "客戶名稱"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Declared Value"
+msgstr "申報價值"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Declared Value Percentage"
+msgstr "申報價值百分比"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_delivery_carrier
+msgid "Delivery Method"
+msgstr "送貨方式"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_residential_address
+msgid ""
+"Determines whether to mark the recipient address as residential (to "
+"correctly calculate any possible surcharges). Please note: when retrieving "
+"this information using the FedEx Address API, we assume that the address is "
+"residential unless it is marked explicitly as a BUSINESS address."
+msgstr ""
+"決定是否將收件人地址標記為住宅地址（以便正確計算任何可能的附加費）。請注意："
+"使用 FedEx 地址 API 讀取此資訊時，我們會假定該地址是住宅地址，除非已明確標記"
+"為商業地址。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_product__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_template__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_stock_package_type__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_uom_uom__display_name
+msgid "Display Name"
+msgstr "顯示名稱"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_droppoff_type__dropoff_at_fedex_location
+msgid "Drop off at FedEx location"
+msgstr "前往 FedEx 服務站投寄"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Drop-off Type"
+msgstr "投寄類型"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Duties paid by"
+msgstr "關稅由誰繳付"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__epl2
+msgid "EPL2"
+msgstr "EPL2"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__sign_date
+msgid "EULA signing date"
+msgstr "使用授權協議簽署日期"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_documentation_type__etd
+msgid "Electronic Trade Documents"
+msgstr "電子貿易文件"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__email
+msgid "Email"
+msgstr "電郵"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Email Notifications"
+msgstr "電郵通知"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__prod_environment
+msgid "Environment"
+msgstr "環境"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__error_message
+msgid "Error Message"
+msgstr "錯誤訊息"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid ""
+"Error(s) from FedEx:\n"
+"%s"
+msgstr ""
+"FedEx 發送的錯誤資料：\n"
+"%s"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__eula_datetime
+msgid "Eula Datetime"
+msgstr "EULA 日期時間"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra Data"
+msgstr "額外數據"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_options
+msgid "Extra Options"
+msgstr "額外選項"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra data for rate"
+msgstr "費用率額外數據"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra data for request"
+msgstr "請求的額外資料"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra data for ship"
+msgstr "運輸額外數據"
+
+#. module: delivery_fedex_certified
+#. odoo-javascript
+#: code:addons/delivery_fedex_certified/static/src/js/fedex_brand_header/fedex_brand_header.xml:0
+#: model:delivery.carrier,name:delivery_fedex_certified.delivery_carrier_fedex
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__delivery_type__fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__stock_package_type__package_carrier_type__fedex_certified
+#: model:product.template,name:delivery_fedex_certified.product_product_delivery_fedex_inter_product_template
+msgid "FedEx"
+msgstr "FedEx"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_2_day
+msgid "FedEx 2Day®"
+msgstr "FedEx 2Day® 兩日送達"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_2_day_am
+msgid "FedEx 2Day® AM"
+msgstr "FedEx 2Day® 兩日上午送達"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "FedEx Account"
+msgstr "FedEx 帳戶"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__account_number
+msgid "FedEx Account Number"
+msgstr "FedEx 帳戶號碼"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_error_form
+msgid "FedEx Account Registration - Error"
+msgstr "FedEx 帳戶登記：錯誤"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+msgid "FedEx Account Registration - Invoice Validation"
+msgstr "FedEx 帳戶登記：發票驗證"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+msgid "FedEx Account Registration - PIN Generation"
+msgstr "FedEx 帳戶登記：產生 PIN 個人密碼"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "FedEx Account Registration - PIN Validation"
+msgstr "FedEx 帳戶登記：PIN 個人密碼驗證"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "FedEx Account Registration - Shipper Information"
+msgstr "FedEx 帳戶登記：承運商資訊"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "FedEx Account Registration - Success"
+msgstr "FedEx 帳戶登記：成功"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "FedEx Account Registration - Validation Options"
+msgstr "FedEx 帳戶登記：驗證選項"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_fedex_certified_account_registration_wizard
+msgid "FedEx Account Registration Wizard"
+msgstr "FedEx 帳戶登記精靈"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__fedex_carrier_id
+msgid "FedEx Carrier"
+msgstr "FedEx 承運商"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_droppoff_type
+msgid "FedEx Certified - Drop-Off Type"
+msgstr "FedEx 認證：投寄類型"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_email_notifications
+msgid "FedEx Certified - Email Notifications"
+msgstr "FedEx 認證：電郵通知"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_rate_request
+msgid "FedEx Certified - Extra data for rate"
+msgstr "FedEx 認證：運費額外資料"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_return_request
+msgid "FedEx Certified - Extra data for return"
+msgstr "FedEx 認證：退貨額外資料"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_ship_request
+msgid "FedEx Certified - Extra data for ship"
+msgstr "FedEx 認證：送貨額外資料"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_label_file_type
+msgid "FedEx Certified - Label File Type"
+msgstr "FedEx 認證：標籤檔案類型"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_default_package_type_id
+msgid "FedEx Certified - Package Type"
+msgstr "FedEx 認證：包裝類型"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_residential_address
+msgid "FedEx Certified - Residential delivery"
+msgstr "FedEx 認證：住宅送貨"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_override_shipper_vat
+msgid "FedEx Certified - Union tax id (EORI/IOSS)"
+msgstr "FedEx 認證：歐盟稅務編號 (EORI/IOSS)"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_account_id
+msgid "FedEx Certified Account"
+msgstr "FedEx 認證帳戶"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_service_type
+msgid "FedEx Certified Service Type"
+msgstr "FedEx 認證服務類型"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "FedEx Configuration"
+msgstr "FedEx 配置"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__user_id
+msgid "FedEx EULA signatory"
+msgstr "FedEx 使用授權協議簽署人"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_economy
+msgid "FedEx Economy"
+msgstr "FedEx 經濟速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_economy_select
+msgid "FedEx Economy (Only U.K.)"
+msgstr "FedEx 經濟速遞（只限英國）"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_express_saver
+msgid "FedEx Express Saver®"
+msgstr "FedEx Express Saver® 特惠特快速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_first
+msgid "FedEx First"
+msgstr "FedEx 特早速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__first_overnight
+msgid "FedEx First Overnight®"
+msgstr "FedEx 隔夜特早速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__smart_post
+msgid "FedEx Ground® Economy"
+msgstr "FedEx Ground® Economy 地面經濟送遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__ground_home_delivery
+msgid "FedEx Home Delivery®"
+msgstr "FedEx Home Delivery® 住宅送遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_international_connect_plus
+msgid "FedEx International Connect Plus®"
+msgstr "FedEx 國際電商易"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__international_first
+msgid "FedEx International First®"
+msgstr "FedEx 國際特早速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_ground
+msgid "FedEx International Ground® and FedEx Domestic Ground®"
+msgstr "FedEx 國際陸運；FedEx 本地陸運"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_international_priority
+msgid "FedEx International Priority®"
+msgstr "FedEx 國際優先速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_international_priority_express
+msgid "FedEx International Priority® Express"
+msgstr "FedEx 國際優先速遞特快"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_label_stock_type
+msgid "FedEx Label Size"
+msgstr "FedEx 標籤大小"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_priority
+msgid "FedEx Priority"
+msgstr "FedEx 優先速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_priority_express
+msgid "FedEx Priority Express"
+msgstr "FedEx 優先速遞特快"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__priority_overnight
+msgid "FedEx Priority Overnight®"
+msgstr "FedEx 隔夜優先速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__same_day
+msgid "FedEx SameDay®"
+msgstr "FedEx 同日速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__same_day_city
+msgid "FedEx SameDay® City"
+msgstr "FedEx 同日速遞城市"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "FedEx Service Type"
+msgstr "FedEx 服務類型"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__standard_overnight
+msgid "FedEx Standard Overnight®"
+msgstr "FedEx 標準隔夜速遞"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"FedEx account %(account)s is already registered in this database. Continuing "
+"will refresh its credentials (child_key / child_secret) on the existing "
+"record."
+msgstr ""
+"FedEx 帳戶 %(account)s 已在此資料庫中註冊。若繼續此操作，將會更新其現有記錄中"
+"的登入憑證 (child_key / child_secret)。"
+
+#. module: delivery_fedex_certified
+#. odoo-javascript
+#: code:addons/delivery_fedex_certified/static/src/js/fedex_brand_header/fedex_brand_header.xml:0
+msgid ""
+"FedEx service marks are owned by Federal Express Corporation and are used by "
+"permission."
+msgstr ""
+"「FedEx」服務商標由聯邦快遞公司（Federal Express Corporation）擁有，經授權下"
+"使用。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__international_economy
+msgid "FedEx® International Economy"
+msgstr "FedEx 國際經濟速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_regional_economy
+msgid "FedEx® Regional Economy"
+msgstr "FedEx 區域經濟速遞"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_fedex_certified_account
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__fedex_account_id
+msgid "Fedex Account"
+msgstr "FedEx 帳戶"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_documentation_type
+msgid "Fedex Certified - Generate invoice"
+msgstr "FedEx 認證：產生發票"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_duty_payment
+msgid "Fedex Certified Duty Payment"
+msgstr "FedEx 認證關稅支付"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_weight_unit
+msgid "Fedex Certified Weight Unit"
+msgstr "FedEx 認證重量單位"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_uom_uom__fedex_code
+msgid "Fedex Code"
+msgstr "Fedex 代碼"
+
+#. module: delivery_fedex_certified
+#: model:ir.module.module,shortdesc:base.module_delivery_fedex_certified
+msgid "Fedex Shipping"
+msgstr "FedEx 送貨"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_documentation_type
+msgid ""
+"For international shipments (or some intra-country shipments), a commercial "
+"invoice might be required for customs clearance. This commercial invoice can "
+"be generated by FedEx based on shipment data and returned as PDF for "
+"printing and attaching to the shipment or manual electronic submission to "
+"FedEx. It can also be submitted directly as ETD information to FedEx upon "
+"shipment validation."
+msgstr ""
+"國際運送貨件（以及某些國內貨件）可能需要商業發票以辦理清關。此商業發票可由 "
+"FedEx 根據送貨資料產生，並以 PDF 格式傳回，以便列印並附在貨件中，或手動透過電"
+"子方式提交給 FedEx。你也可在驗證送貨後，將商業發票作為 ETD（電子貿易文件）資"
+"訊，直接向 FedEx 提交。"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Generate invoice"
+msgstr "產生發票"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__eula_accepted
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__eula_accepted
+msgid "I accept the terms of FedEx EULA to start shipping"
+msgstr "我同意 FedEx 終端使用者授權協議（EULA）的條款，以開始使用託運服務。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__eula_read
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__eula_read
+msgid "I acknowledge the reading of the FedEx End User License Agreement"
+msgstr "我確認已閱讀並同意 FedEx 終端使用者授權協議（EULA）。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_product__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_template__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_stock_package_type__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_uom_uom__id
+msgid "ID"
+msgstr "識別號"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__residential_address
+msgid ""
+"Indicates whether the address is residential or commercial. This information "
+"is used by FedEx to determine the appropriate delivery options and rates."
+msgstr ""
+"表示該地址是住宅地址或商業地址。FedEx 會使用此資訊，去判定適當的配送選項及運"
+"費。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Invalid registration type"
+msgstr "登記類型無效"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Invalid syntax for FedEx extra data."
+msgstr "FedEx 額外資料的語法無效。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_amount
+msgid "Invoice Amount"
+msgstr "發票金額"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_date
+msgid "Invoice Date"
+msgstr "發票日期"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_failed_once
+msgid "Invoice Failed Once"
+msgstr "發票已失敗一次"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_max_retry_reached
+msgid "Invoice Max Retry Reached"
+msgstr "已達發票重試次數上限"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_number
+msgid "Invoice Number"
+msgstr "發票號碼"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__validation_options__invoice
+msgid "Invoice Validation"
+msgstr "發票驗證"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__is_eula_scrolled
+msgid "Is Eula Scrolled"
+msgstr "EULA 有否已捲動"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_weight_unit__kg
+msgid "Kilograms"
+msgstr "公斤"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Label Format"
+msgstr "標籤格式"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Label Size"
+msgstr "標籤大小"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__write_uid
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__write_uid
+msgid "Last Updated by"
+msgstr "最後更新者"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__write_date
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__write_date
+msgid "Last Updated on"
+msgstr "最後更新於"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account__company_ids
+msgid "Leaving this field empty allows all companies."
+msgstr "若將此欄位留空，表示允許所有公司使用。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"Missing required field(s):\n"
+"\t- %s"
+msgstr ""
+"缺漏必填欄位：\n"
+"\t- %s"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_product__manufacturer_product_id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_template__manufacturer_product_id
+msgid "NS-PID"
+msgstr "NS-PID"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__name
+msgid "Name"
+msgstr "名稱"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_residential_address__never
+msgid "Never"
+msgstr "從不"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_documentation_type__none
+msgid "No"
+msgstr "否"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid ""
+"Note : This account is currently available for all companies.\n"
+"                            <br/>Please proceed to further configuration on "
+"the FedEx Account Form if you wish to change this."
+msgstr ""
+"請留意：此帳戶目前可被所有公司使用。\n"
+"                            <br/>若需要更改此設定，請前往 FedEx 帳戶表單進一"
+"步配置。"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "Open FedEx Account"
+msgstr "開啟 FedEx 帳戶"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "Open FedEx Account Form"
+msgstr "開啟 FedEx 帳戶表單"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "Open existing FedEx Account"
+msgstr "開啟現有 FedEx 帳戶"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Options"
+msgstr "選項"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x6
+msgid "PAPER_4X6"
+msgstr "PAPER_4X6"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x675
+msgid "PAPER_4X675"
+msgstr "PAPER_4X675"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x8
+msgid "PAPER_4X8"
+msgstr "PAPER_4X8"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x9
+msgid "PAPER_4X9"
+msgstr "PAPER_4X9"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_7x475
+msgid "PAPER_7X475"
+msgstr "PAPER_7X475"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_85x11_bottom_half_label
+msgid "PAPER_85X11_BOTTOM_HALF_LABEL"
+msgstr "PAPER_85X11_BOTTOM_HALF_LABEL"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_85x11_top_half_label
+msgid "PAPER_85X11_TOP_HALF_LABEL"
+msgstr "PAPER_85X11_TOP_HALF_LABEL"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_letter
+msgid "PAPER_LETTER"
+msgstr "PAPER_LETTER"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__pin_options
+msgid "PIN Options"
+msgstr "PIN 個人密碼選項"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid "PIN is required for PIN Validation"
+msgstr "PIN 個人密碼驗證，需要有 PIN 個人密碼"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Package Type"
+msgstr "包裝類型"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Package Weight Unit"
+msgstr "包裝重量單位"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Packages:"
+msgstr "貨件："
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_droppoff_type__use_scheduled_pickup
+msgid "Part of regular scheduled pickup"
+msgstr "等候正常預定收件"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid ""
+"Percentage of declared value used when sending shipments via FedEx. Note: "
+"declared value is not insurance and no insurance coverage is provided by "
+"FedEx."
+msgstr ""
+"透過 FedEx 處理貨運時，使用的申報價值百分比。請注意：申報價值不等於保險保額或"
+"投保貨值，而且 FedEx 不提供任何保險保障。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Phone number must be less than 15 alphanumeric characters."
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__pin_failed_once
+msgid "Pin Failed Once"
+msgstr "PIN 個人密碼已失敗一次"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__pin_max_retry_reached
+msgid "Pin Max Retry Reached"
+msgstr "已達 PIN 個人密碼重試次數上限"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "Please enter the 6-digit secure code you received:"
+msgstr "請輸入你收到的 6 位數安全驗證碼："
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__postal_code
+msgid "Postal Code"
+msgstr "郵遞區號"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_weight_unit__lb
+msgid "Pounds"
+msgstr "磅"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_documentation_type__invoice
+msgid "Print PDF"
+msgstr "列印 PDF"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_product_template
+msgid "Product"
+msgstr "商品"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_uom_uom
+msgid "Product Unit of Measure"
+msgstr "產品計量單位"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_product_product
+msgid "Product Variant"
+msgstr "產品款式"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__delivery_type
+msgid "Provider"
+msgstr "服務商"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_duty_payment__recipient
+msgid "Recipient"
+msgstr "收件人"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Register FedEx Account"
+msgstr "登記 FedEx 帳戶"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_error_form
+msgid "Registration Failed"
+msgstr "登記失敗"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "Registration Successful!"
+msgstr "登記成功！"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Required documents:"
+msgstr "所需文件："
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__residential_address
+msgid "Residential Address"
+msgstr "住宅地址"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Residential delivery"
+msgstr "住宅送遞"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Return Label"
+msgstr "退貨單"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__sms
+msgid "SMS"
+msgstr "電話短訊（SMS）"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x105_trailing_doc_tab
+msgid "STOCK_4X105_TRAILING_DOC_TAB"
+msgstr "STOCK_4X105_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x6
+msgid "STOCK_4X6"
+msgstr "STOCK_4X6"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x675_leading_doc_tab
+msgid "STOCK_4X675_LEADING_DOC_TAB"
+msgstr "STOCK_4X675_LEADING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x675_trailing_doc_tab
+msgid "STOCK_4X675_TRAILING_DOC_TAB"
+msgstr "STOCK_4X675_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x8
+msgid "STOCK_4X8"
+msgstr "STOCK_4X8"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x85_trailing_doc_tab
+msgid "STOCK_4X85_TRAILING_DOC_TAB"
+msgstr "STOCK_4X85_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x9
+msgid "STOCK_4X9"
+msgstr "STOCK_4X9"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x9_leading_doc_tab
+msgid "STOCK_4X9_LEADING_DOC_TAB"
+msgstr "STOCK_4X9_LEADING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x9_trailing_doc_tab
+msgid "STOCK_4X9_TRAILING_DOC_TAB"
+msgstr "STOCK_4X9_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__validation_options__pin_generation
+msgid "Secure Code Validation"
+msgstr "安全碼驗證"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+msgid "Send Code"
+msgstr "傳送代碼"
+
+#. module: delivery_fedex_certified
+#: model:ir.module.module,description:base.module_delivery_fedex_certified
+msgid ""
+"Send your shippings through Fedex and track them online. This version of the "
+"FedEx connector iscompatible with the FedEx REST API available at https://"
+"developer.fedex.com/. It is no longercompatible with the older FedEx SOAP "
+"APIs (which have their own credentials)."
+msgstr ""
+"透過 Fedex 傳送貨件，並可線上追蹤。此版本的 FedEx 連接器，與 https://"
+"developer.fedex.com/ 提供的 FedEx REST API 相容，但不再兼容較舊版本的 FedEx "
+"SOAP API（這些 API 有自己的登入憑證）。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_duty_payment__sender
+msgid "Sender"
+msgstr "發送者"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__prod_environment
+msgid "Set to True if your credentials are certified for production."
+msgstr "如果您的證書已通過生產認證，請設定為 True。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Shipment %s has been cancelled"
+msgstr "送貨「%s」已取消"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Shipment created into FedEx"
+msgstr "已向 FedEx 建立送貨"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Something went wrong, please try again later"
+msgstr "出錯了，請稍後再試。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_test_country_code__za
+msgid "South Africa"
+msgstr "南非"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__state
+msgid "State"
+msgstr "州/省"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__state_or_province_code
+msgid "State or Province Code"
+msgstr "州/省/縣代碼"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__state_or_province_code
+msgid ""
+"State or province code of the address. Must be a valid code recognized by "
+"FedEx."
+msgstr "地址的州/省/縣代碼，必須是 FedEx 能識別的有效代碼。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_stock_package_type
+msgid "Stock package type"
+msgstr "庫存包裝類型"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_1
+msgid "Street Line 1"
+msgstr "街道第一行"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_2
+msgid "Street Line 2"
+msgstr "街道第二行"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_1
+msgid ""
+"Street line 1 of the address. Must be a string with a maximum of 35 "
+"characters."
+msgstr "地址的街道資料第一行，必須為文字字串，最多 35 個字元。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_2
+msgid ""
+"Street line 2 of the address. Must be a string with a maximum of 35 "
+"characters."
+msgstr "地址的街道資料第二行，必須為文字字串，最多 35 個字元。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__test_account
+msgid "Test Account"
+msgstr "測試帳戶"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_test_country_code
+msgid "Test Country"
+msgstr "測試國家/地區"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__support_test_environment
+msgid "Test Environment"
+msgstr "測試環境"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_rate_request
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_return_request
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_ship_request
+msgid ""
+"The extra data in FedEx is organized like the inside of a json file.\n"
+"This functionality is advanced/technical and should only be used if you know "
+"what you are doing.\n"
+"More info on https://www.developer.fedex.com"
+msgstr ""
+"FedEx 中的額外資料，組織方式類似 json 檔案的內部。\n"
+"這是進階/技術功能，請只在清楚知道自己在做甚麼時，才使用此功能。\n"
+"更多資訊：https://www.developer.fedex.com"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Tracking Numbers:"
+msgstr "追蹤編號："
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__transborder_distribution
+msgid "Transborder distribution"
+msgstr "跨境分送"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Union tax id (EORI/IOSS)"
+msgstr "歐盟稅務識別碼（EORI / IOSS）"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_uom_uom__fedex_code
+msgid "UoM Code sent to FedEx"
+msgstr "計量單位代碼已傳送至 FedEx"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "Validate Address"
+msgstr "驗證地址"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "Validate Code"
+msgstr "驗證代碼"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+msgid "Validate Invoice"
+msgstr "驗證發票"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__validation_options
+msgid "Validation Option"
+msgstr "驗證選項"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__call
+msgid "Voice Call"
+msgstr "語音通話"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__warning_message
+msgid "Warning Message"
+msgstr "警告訊息"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid ""
+"Warning(s) from FedEx:\n"
+"%s"
+msgstr ""
+"FedEx 發送的警告：\n"
+"%s"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"We are unable to process this request.\n"
+"Please try again later or call FedEx Customer Service and ask for technical "
+"support."
+msgstr ""
+"未能處理此請求。\n"
+"請稍後再試，或致電 FedEx 客戶服務，尋求技術支援。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_email_notifications
+msgid ""
+"When enabled, the customer will receive email notifications from FedEx about "
+"this shipment (when an email address is configured on the customer)"
+msgstr ""
+"啟用後，客戶將收到 FedEx 發出有關此貨件的電郵通知（若有客戶電郵地址資料）"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_override_shipper_vat
+msgid ""
+"Will be provided to Fedex as primary company tax identifier of type "
+"BUSINESS_UNION to put on the generated invoice. Use this when you need to "
+"use an IOSS or EORI number in addition to the national tax number. When not "
+"provided the regular tax id on the company will be used with type "
+"BUSINESS_NATIONAL."
+msgstr ""
+"將提供予 Fedex 作為 BUSINESS_UNION 類型的主要公司稅務識別碼，以在產生的發票上"
+"提供此資料。若除了全國稅務編號之外，還需要使用 IOSS 或 EORI 號碼，便應使用此"
+"選項。若未有提供，公司的一般稅務編號將設為 BUSINESS_NATIONAL 類型使用。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid ""
+"You cannot proceed with the FedEx API until you have fully agreed to the "
+"terms of the FedEx End User Licence Agreement (EULA)."
+msgstr ""
+"若要繼續使用 FedEx API，請先完全同意 FedEx 的終端使用者授權協議（EULA）的條"
+"款。"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "You must select or register your FedEx account on the carrier first"
+msgstr "必須先在承運商記錄選取或登記你的 FedEx 帳戶。"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid ""
+"Your FedEx account has been successfully registered and is ready to use."
+msgstr "你的 FedEx 帳戶已成功登記，現可隨時使用。"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__zplii
+msgid "ZPLII"
+msgstr "ZPLII"

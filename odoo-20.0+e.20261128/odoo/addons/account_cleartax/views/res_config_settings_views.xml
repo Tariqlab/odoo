@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.account.cleartax</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <block id="peppol" position="after">
+                <block id="cleartax_settings" title="ClearTax Electronic Invoicing" invisible="not is_cleartax_eligible">
+                    <setting id="cleartax" company_dependent="1" string="Use ClearTax"
+                             help="Activate to generate and receive e-invoices through ClearTax">
+                        <field name="setting_account_cleartax"/>
+                        <div class="content-group mt-2" invisible="not setting_account_cleartax">
+                            <div class="row">
+                                <label for="cleartax_client_secret" string="Secret" class="col-lg-3 o_light_label"/>
+                                <field name="cleartax_client_secret" password="True" class="col-lg-8"/>
+                            </div>
+                            <div class="row">
+                                <label for="cleartax_purchase_journal_id" string="Incoming Accounting Journal" class="col-lg-3 o_light_label"/>
+                                <field name="cleartax_purchase_journal_id" class="col-lg-8"/>
+                            </div>
+                            <div class="mt-2">
+                                <button name="cleartax_open_signup" type="object" class="btn-link p-0" invisible="cleartax_client_secret">
+                                    <i title="Get ClearTax Credentials" role="img" aria-label="Get ClearTax Credentials" class="oi oi-fw" data-icon="open_in_new"/>
+                                    Get ClearTax Credentials
+                                </button>
+                                <button name="cleartax_test_connection" type="object" class="btn-link p-0" invisible="not cleartax_client_secret">
+                                    <i title="Test connection" role="img" aria-label="Test connection" class="oi oi-fw" data-icon="power"/>
+                                    Test connection
+                                </button>
+                                <a href="https://app.mea.cleartax.com/" target="_blank" role="button" class="btn-link ms-3" invisible="not cleartax_client_secret">
+                                    <i title="Login ClearTax Account" role="img" aria-label="Login ClearTax Account" class="oi oi-fw" data-icon="open_in_new"/>
+                                    Login ClearTax Account
+                                </a>
+                            </div>
+                        </div>
+                        <div class="content-group mt-3 alert alert-warning" role="alert" invisible="not setting_account_cleartax or account_cleartax_edi_mode == 'prod'">
+                            <span invisible="account_cleartax_edi_mode != 'test'">Connected to ClearTax's sandbox.</span>
+                            <span invisible="account_cleartax_edi_mode != 'demo'">Nothing is sent to ClearTax.</span>
+                            <span class="ps-2">
+                                (<field class="oe_inline o_form_label text-uppercase" name="account_cleartax_edi_mode"/>)
+                            </span>
+                        </div>
+                    </setting>
+                </block>
+            </block>
+        </field>
+    </record>
+</odoo>

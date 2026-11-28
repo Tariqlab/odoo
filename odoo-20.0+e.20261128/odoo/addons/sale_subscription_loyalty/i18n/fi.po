@@ -1,0 +1,282 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sale_subscription_loyalty
+#
+# Saara Hakanen <sahak@odoo.com>, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.3+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:57+0000\n"
+"PO-Revision-Date: 2026-11-05 15:33+0000\n"
+"Last-Translator: Saara Hakanen <sahak@odoo.com>\n"
+"Language-Team: Finnish <https://translate.odoo.com/projects/odoo-20/"
+"sale_subscription_loyalty/fi/>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: sale_subscription_loyalty
+#: model:ir.module.module,description:base.module_sale_subscription_loyalty
+msgid ""
+"\n"
+"This module adds loyalty features to the subscription system, by:\n"
+"Offering subscriptions with X free sessions or products each month.\n"
+"Automatically adding loyalty points to the customer's loyalty card at each "
+"renewal.\n"
+"Applying discount on the first X months of the subscription.\n"
+"Automatically applying available rewards at each renewal (if loyalty points "
+"are available).\n"
+"Defining if loyalty rules grant points on each subscription renewal.\n"
+"Defining if rewards can be applied at each renewal (if there are still "
+"enough points).\n"
+msgstr ""
+"\n"
+"Tämä moduuli lisää kanta-asiakkuusominaisuuksia tilausjärjestelmään "
+"seuraavasti:\n"
+"Tarjoamalla tilauksia, joihin sisältyy X ilmaista istuntoa tai tuotetta "
+"kuukausittain.\n"
+"Lisäämällä automaattisesti kanta-asiakaspisteitä asiakkaan kanta-"
+"asiakaskortille jokaisen uusimisen yhteydessä.\n"
+"Soveltamalla alennusta tilauksen ensimmäisiin X kuukauteen.\n"
+"Soveltamalla automaattisesti käytettävissä olevia palkintoja jokaisen "
+"uusimisen yhteydessä (jos kanta-asiakaspisteitä on käytettävissä).\n"
+"Määrittämällä, myöntävätkö kanta-asiakassäännöt pisteitä jokaisen tilauksen "
+"uusimisen yhteydessä.\n"
+"Määrittämällä, voiko palkintoja soveltaa jokaisen uusimisen yhteydessä (jos "
+"pisteitä on vielä tarpeeksi).\n"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_needaction
+msgid "Action Needed"
+msgstr "Vaatii toimenpiteitä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_attachment_count
+msgid "Attachment Count"
+msgstr "Liitteiden lukumäärä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_avg
+msgid "Average Rating"
+msgstr "Keskimääräinen arvio"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_card__display_name
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_program__display_name
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_reward__display_name
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_rule__display_name
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "Näyttönimi"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_follower_ids
+msgid "Followers"
+msgstr "Seuraajat"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seuraajat (kumppanit)"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__has_message
+msgid "Has Message"
+msgstr "Sisältää viestin"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_card__id
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_program__id
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_reward__id
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_rule__id
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order_line__id
+msgid "ID"
+msgstr "Tunnus"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_sale_order__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Jos ruksittu, uudet viestit vaativat huomiotasi."
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_sale_order__message_has_error
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_sale_order__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jos ruksittu, joissain viesteissä on toimitusvirhe."
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_is_follower
+msgid "Is Follower"
+msgstr "On seuraaja"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model,name:sale_subscription_loyalty.model_loyalty_card
+msgid "Loyalty Coupon"
+msgstr "Kanta-asiakkuuskuponki"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model,name:sale_subscription_loyalty.model_loyalty_program
+msgid "Loyalty Program"
+msgstr "Kanta-asiakkuusohjelma"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model,name:sale_subscription_loyalty.model_loyalty_reward
+msgid "Loyalty Reward"
+msgstr "Kanta-asiakaspalkinto"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model,name:sale_subscription_loyalty.model_loyalty_rule
+msgid "Loyalty Rule"
+msgstr "Kanta-asiakkuussääntö"
+
+#. module: sale_subscription_loyalty
+#: model:ir.module.module,summary:base.module_sale_subscription_loyalty
+msgid "Loyalty points and rewards for subscription renewals"
+msgstr "Kanta-asiakkuuspisteet ja palkinnot tilausten uusimisesta"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_has_error
+msgid "Message Delivery error"
+msgstr "Viestin toimitusvirhe"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_ids
+msgid "Messages"
+msgstr "Viestit"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_loyalty_rule__recurring_invoice
+msgid "New points will be granted for each renewed period."
+msgstr "Pisteitä myönnetään jokaisesta uusitusta kaudesta."
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Toimintojen lukumäärä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_has_error_counter
+msgid "Number of errors"
+msgstr "Virheiden lukumäärä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_sale_order__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Toimenpiteitä vaativien viestien määrä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_sale_order__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Toimitusvirheellisten viestien määrä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_avg_text
+msgid "Rating Avg Text"
+msgstr "Arvioiden keskimääräinen teksti"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_last_feedback
+msgid "Rating Last Feedback"
+msgstr "Arvioiden viimeisin palaute"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_last_image
+msgid "Rating Last Image"
+msgstr "Arvioiden viimeisin kuva"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_last_value
+msgid "Rating Last Value"
+msgstr "Arvioiden viimeisin arvo"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_percentage_satisfaction
+msgid "Rating Satisfaction"
+msgstr "Arvioiden tyytyväisyys"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_last_text
+msgid "Rating Text"
+msgstr "Arvioinnin teksti"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_count
+msgid "Rating count"
+msgstr "Arvioiden määrä"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__rating_ids
+msgid "Ratings"
+msgstr "Arvostelut"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_reward__recurring_invoice
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_loyalty_rule__recurring_invoice
+msgid "Recurring"
+msgstr "Toistuva"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,help:sale_subscription_loyalty.field_loyalty_reward__recurring_invoice
+msgid "Reward will be applied for each renewed period if enough points."
+msgstr ""
+"Palkinto myönnetään jokaisesta uusitusta kaudesta, jos pisteitä on "
+"riittävästi."
+
+#. module: sale_subscription_loyalty
+#: model:ir.model.fields,field_description:sale_subscription_loyalty.field_sale_order__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Tekstiviestin toimitusvirhe"
+
+#. module: sale_subscription_loyalty
+#: model:ir.module.module,shortdesc:base.module_sale_subscription_loyalty
+msgid "Sale Subscriptions Loyalty"
+msgstr "Myynti Tilaukset Kanta-asiakkuus"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model,name:sale_subscription_loyalty.model_sale_order
+msgid "Sales Order"
+msgstr "Myyntitilaus"
+
+#. module: sale_subscription_loyalty
+#: model:ir.model,name:sale_subscription_loyalty.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Myyntitilausrivi"
+
+#. module: sale_subscription_loyalty
+#: model_terms:ir.ui.view,arch_db:sale_subscription_loyalty.sale_subscription_loyalty_reward_view_form
+#: model_terms:ir.ui.view,arch_db:sale_subscription_loyalty.sale_subscription_loyalty_rule_view_form
+msgid "Subscription"
+msgstr "Tilaus"
+
+#. module: sale_subscription_loyalty
+#. odoo-python
+#: code:addons/sale_subscription_loyalty/models/loyalty_reward.py:0
+msgid ""
+"The recurring option on a loyalty reward is not available for Gift Card and "
+"eWallet program types."
+msgstr ""
+"Kanta-asiakaspalkkion toistuva vaihtoehto ei ole käytettävissä lahjakortti- "
+"ja eLompakko-ohjelmatyypeissä."
+
+#. module: sale_subscription_loyalty
+#. odoo-python
+#: code:addons/sale_subscription_loyalty/models/loyalty_rule.py:0
+msgid ""
+"The recurring option on a loyalty rule is only available for programs that "
+"apply to future orders."
+msgstr ""
+"Kanta-asiakassäännön toistuva vaihtoehto on käytettävissä vain ohjelmissa, "
+"jotka koskevat tulevia tilauksia."
+
+msgid "Website Messages"
+msgstr "Verkkosivun ilmoitukset"
+
+msgid "Website communication history"
+msgstr "Verkkosivun viestihistoria"

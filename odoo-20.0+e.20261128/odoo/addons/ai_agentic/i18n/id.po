@@ -1,0 +1,1210 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_agentic
+#
+# "Abe Manyo (abem)" <abem@odoo.com>, 2025.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# "Nurul Aini Akrima Sabila (nuaas)" <nuaas@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-02 17:46+0000\n"
+"PO-Revision-Date: 2026-11-17 06:52+0000\n"
+"Last-Translator: \"Nurul Aini Akrima Sabila (nuaas)\" <nuaas@odoo.com>\n"
+"Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-20/"
+"ai_agentic/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid ""
+"\n"
+"            Create and update persistent automations for actions you should "
+"perform later, repeatedly or in response to record event. Use this tool when "
+"the user asks you to perform an action or send a reminder at a future time, "
+"on a recurring schedule, or when records are created, changed, deleted, "
+"messaged, or meet specified conditions.\n"
+"            When creating a new automation, `name`, `description`, "
+"`trigger`, `ai_action_prompt` and `explanation` are required.\n"
+"            When editing an existing automation, `automation_id` and "
+"`explanation` are required. For the other parameters, only provide the ones "
+"that need to be updated.\n"
+"            ## Trigger type\n"
+"            Prefer the time-based triggers (`on_time_created`, "
+"`on_time_updated`, `on_time`) over the synchronous ones (`on_create`, "
+"`on_create_or_write`): they run shortly after the event instead of during "
+"the user's save. \"When a ticket is created, …\" is `on_time_created` with a "
+"1 minute delay; \"whenever a lead is updated, …\" is `on_time_updated`. Use "
+"`on_create` / `on_create_or_write` only when the user explicitly asks for an "
+"immediate, synchronous action, or for a transition on specific fields that "
+"needs `filter_pre_domain`.\n"
+"            ## Trigger examples\n"
+"            - Tag every new ticket (preferred creation trigger): "
+"`{\"trigger\": {\"type\": \"on_time_created\", \"target_model\": "
+"\"helpdesk.ticket\", \"date_offset_or_interval\": {\"amount\": 1, \"unit\": "
+"\"minutes\"}}}`\n"
+"            - Trigger when the tag \"Bug\" is added on my tasks (a field "
+"transition, hence `on_create_or_write`): `{\"trigger\": {\"type\": "
+"\"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], "
+"\"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", "
+"\"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` "
+"(if the ID of the user is 3).\n"
+"            - Trigger the day before the expected closing date: "
+"`{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": "
+"\"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", "
+"\"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Trigger on creation if the record is unassigned: "
+"`{\"trigger\": {\"type\": \"on_time_created\", \"filter_domain\": "
+"\"[('user_id', '=', False)]\", \"date_offset_or_interval\": {\"amount\": 5, "
+"\"unit\": \"minutes\"}}}`\n"
+"            - Trigger on each Monday: `{\"trigger\": {\"type\": "
+"\"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": "
+"\"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (if next Monday "
+"is 2026-08-24)\n"
+"        "
+msgstr ""
+"\n"
+"            Buat dan perbarui otomatisasi persisten untuk tindakan yang "
+"harus Anda lakukan nanti, berulang kali, atau sebagai respons terhadap "
+"peristiwa record. Gunakan alat ini saat user meminta Anda untuk melakukan "
+"tindakan atau mengirim pengingat pada waktu mendatang, dengan jadwal "
+"berulang, atau saat record dibuat, diubah, dihapus, dikirim pesan, atau "
+"memenuhi kondisi tertentu.\n"
+"            Saat membuat otomatisasi baru, `name`, `description`, `trigger`, "
+"`ai_action_prompt`, dan `explanation` wajib diisi.\n"
+"            Saat mengedit otomatisasi yang sudah ada, `automation_id` dan "
+"`explanation` wajib diisi. Untuk parameter lainnya, hanya berikan parameter "
+"yang perlu diperbarui.\n"
+"            ## Tipe pemicu (Trigger)\n"
+"            Pilih pemicu berbasis waktu (`on_time_created`, "
+"`on_time_updated`, `on_time`) dibandingkan pemicu sinkron (`on_create`, "
+"`on_create_or_write`): pemicu berbasis waktu berjalan tak lama setelah "
+"peristiwa terjadi, bukan saat user menyimpan data. \"Saat tiket dibuat, …\" "
+"adalah `on_time_created` dengan penundaan 1 menit; \"kapan pun prospek "
+"diperbarui, …\" adalah `on_time_updated`. Gunakan `on_create` / "
+"`on_create_or_write` hanya jika user secara eksplisit meminta tindakan "
+"langsung dan sinkron, atau untuk transisi pada field tertentu yang "
+"memerlukan `filter_pre_domain`.\n"
+"            ## Contoh pemicu (Trigger)\n"
+"            - Beri tag pada setiap tiket baru (pemicu pembuatan yang "
+"disarankan): `{\"trigger\": {\"type\": \"on_time_created\", "
+"\"target_model\": \"helpdesk.ticket\", \"date_offset_or_interval\": "
+"{\"amount\": 1, \"unit\": \"minutes\"}}}`\n"
+"            - Pemicu saat tag \"Bug\" ditambahkan pada tugas saya (transisi "
+"field, maka `on_create_or_write`): `{\"trigger\": {\"type\": "
+"\"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], "
+"\"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", "
+"\"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` "
+"(jika ID User adalah 3).\n"
+"            - Pemicu satu hari sebelum tanggal penutupan yang diharapkan: `"
+"{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": "
+"\"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", "
+"\"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Pemicu saat pembuatan jika record tidak ditetapkan: `"
+"{\"trigger\": {\"type\": \"on_time_created\", \"filter_domain\": \"["
+"('user_id', '=', False)]\", \"date_offset_or_interval\": {\"amount\": 5, "
+"\"unit\": \"minutes\"}}}`\n"
+"            - Pemicu setiap hari Senin: `{\"trigger\": {\"type\": "
+"\"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": "
+"\"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (jika hari Senin "
+"berikutnya adalah 24-08-2026)\n"
+"        "
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_run_automation
+msgid ""
+"\n"
+"            Runs a time-based automation right now, exactly as its schedule "
+"would: spawns an duplicate of the agent that executes the actions "
+"instructions in a headless run, and shows the result of it in the chat.\n"
+"            Use it when the user asks to run, test or try an automation now, "
+"instead of ever executing the automation's steps yourself in the "
+"conversation. Only time-based automations (scheduled actions and time rules) "
+"can run on demand; an event-based rule is tested by creating or updating a "
+"record that matches its trigger.\n"
+"            After creating a time-based automation, offer the user to run it "
+"once by CALLING this tool right away: its confirmation card (\"Run\" / \"Not "
+"now\") is the offer. Never ask \"should I run it?\" in your message text "
+"instead, that leaves the user without the Run button.\n"
+"        "
+msgstr ""
+"\n"
+"            Menjalankan otomatisasi berbasis waktu sekarang juga, persis "
+"seperti jadwalnya: membuat duplikat agen yang menjalankan instruksi tindakan "
+"dalam eksekusi headless, dan menampilkan hasilnya di chat.\n"
+"            Gunakan alat ini saat user meminta untuk menjalankan, menguji, "
+"atau mencoba otomatisasi sekarang, alih-alih mengeksekusi sendiri langkah-"
+"langkah otomatisasi dalam percakapan. Hanya otomatisasi berbasis waktu "
+"(tindakan terjadwal dan aturan waktu) yang dapat dijalankan sesuai "
+"permintaan; aturan berbasis peristiwa diuji dengan membuat atau memperbarui "
+"record yang cocok dengan pemicunya.\n"
+"            Setelah membuat otomatisasi berbasis waktu, tawarkan kepada user "
+"untuk menjalankannya sekali dengan MEMANGGIL alat ini segera: kartu "
+"konfirmasinya (\"Jalankan\" / \"Tidak sekarang\") adalah penawarannya. "
+"Jangan pernah bertanya \"haruskah saya menjalankannya?\" di teks pesan Anda, "
+"karena hal itu membuat user tidak memiliki tombol Jalankan.\n"
+"        "
+
+#. module: ai_agentic
+#: model:ir.module.module,description:base.module_ai_agentic
+msgid ""
+"\n"
+"* Create and manage AI agents for various business tasks\n"
+"* Integrate with popular AI models and services\n"
+"* Process documents and extract information automatically\n"
+"* Enhance customer service with AI-powered responses\n"
+"* Automate routine tasks with intelligent workflows\n"
+msgstr ""
+"\n"
+"* Buat dan kelola agen AI untuk beragam tugas-tugas bisnis\n"
+"* Integrasikan model-model dan layanan AI yang populer\n"
+"* Proses dokumen dan ekstrak informasi secara otomatis\n"
+"* Tingkatkan customer service dengan tanggapan bertenaga AI\n"
+"* Otomatiskan tugas-tugas rutin dengan alur kerja yang cerdas\n"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid ""
+"\"%s\" ran. The full transcript is in its own chat, under the Automation tab."
+msgstr ""
+"\"%s\" dijalankan. Transkrip lengkap ada di obrolannya sendiri, di tab "
+"Otomatisasi."
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/base_automation.py:0
+msgid "%(agent)s: %(automation)s"
+msgstr "%(agent)s: %(automation)s"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"archive\"/>Archive"
+msgstr "<i class=\"oi me-1\" role=\"img\" data-icon=\"archive\"/>Arsipkan"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"delete\"/>Delete"
+msgstr "<i class=\"oi me-1\" role=\"img\" data-icon=\"delete\"/>Hapus"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"unarchive\"/>Unarchive"
+msgstr ""
+"<i class=\"oi me-1\" role=\"img\" data-icon=\"unarchive\"/>Batalkan "
+"pengarsipan"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid ""
+"<span class=\"text-muted\" invisible=\"(not is_system_default or "
+"focused_model_id) and interface_key != 'systray_ai_button'\">All Models</"
+"span>"
+msgstr ""
+"<span class=\"text-muted\" invisible=\"(not is_system_default or "
+"focused_model_id) and interface_key != 'systray_ai_button'\">Semua Model</"
+"span>"
+
+#. module: ai_agentic
+#: model:ir.module.module,summary:base.module_ai_agentic
+msgid ""
+"A powerful suite of AI tools and agents integrated directly into your Odoo "
+"environment"
+msgstr ""
+"Rangkaian alat dan agen AI yang kuat serta terintegrasi langsung ke "
+"environment Odoo Anda"
+
+#. module: ai_agentic
+#: model:ir.module.module,shortdesc:base.module_ai_agentic
+#: model:ir.ui.menu,name:ai_agentic.ai_menu_root
+msgid "AI"
+msgstr "AI"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_agent
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_agent_id
+msgid "AI Agent"
+msgstr "Agen AI"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_agent_source
+msgid "AI Agent Source"
+msgstr "Sumber Agen AI"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_automation_trigger
+msgid "AI Automation Trigger"
+msgstr "Pemicu Otomatisasi AI"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_automation_trigger_ids
+msgid "AI Automation Triggers"
+msgstr "Pemicu Otomatisasi AI"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_session
+msgid "AI Session"
+msgstr "Sesi AI"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_tool
+msgid "AI Tool"
+msgstr "Alat AI"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid "AI Tool: Create or Update Automation"
+msgstr "Alat AI: Buat atau Perbarui Otomatisasi"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ir_actions_server_ai_run_automation
+msgid "AI Tool: Run Automation"
+msgstr "Alat AI: Jalankan Otomatisasi"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_list
+msgid "AI Tools"
+msgstr "Alat AI"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ir_actions_server_view_form
+msgid "Actions"
+msgstr "Tindakan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_list.xml:0
+msgid "Add"
+msgstr "Tambahkan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add Links"
+msgstr "Tambahkan Link"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add Sources"
+msgstr "Tambahkan Sumber"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Add a Link"
+msgstr "Tambahkan Link"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.js:0
+msgid "Add skills to expand what your agent can do."
+msgstr "Tambahkan keahlian untuk memperluas kemampuan agen Anda."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_panel_sources.js:0
+msgid ""
+"Add sources to give your agent the information it needs to answer accurately."
+msgstr ""
+"Tambahkan sumber untuk memberikan informasi yang dibutuhkan agen Anda agar "
+"dapat menjawab dengan akurat."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add sources to your AI Agent to get answers based on specific content."
+msgstr ""
+"Tambahkan sumber ke Agen AI untuk mendapatkan jawaban berdasarkan konten "
+"tertentu."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid ""
+"Add triggers to let your agent run automatically on a schedule or when key "
+"events happen."
+msgstr ""
+"Tambahkan pemicu agar agen dapat berjalan otomatis sesuai jadwal atau saat "
+"peristiwa penting terjadi."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Adding sources..."
+msgstr "Menambahkan sumber..."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "After Creation"
+msgstr "Setelah Pembuatan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "After Update"
+msgstr "Setelah Pembaruan"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Agent"
+msgstr "Agen"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Agent Name"
+msgstr "Nama Agen"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Agent Subtitle"
+msgstr "Subjudul Agen"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/thread_actions_patch.js:0
+msgid "Agent configuration"
+msgstr "Konfigurasi agen"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_base_automation__ai_agent_id
+msgid ""
+"Agent that runs the AI actions of this automation rule. Its tool calls are "
+"auto-confirmed and each run is kept in a chat for inspection."
+msgstr ""
+"Agen yang menjalankan tindakan AI dari aturan otomatisasi ini. Panggilan "
+"alatnya dikonfirmasi secara otomatis dan setiap eksekusi disimpan dalam "
+"obrolan untuk diperiksa."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/command_palette.js:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_agent_action
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__agent_ids
+#: model:ir.ui.menu,name:ai_agentic.ai_agent_menu_action
+msgid "Agents"
+msgstr "Agen-Agen"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_agent_action
+msgid "Agents help you manage and organize your AI operations."
+msgstr "Agen-Agen membantu Anda mengelola dan mengatur operasi AI Anda."
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_action_prompt
+msgid "Ai Action Prompt"
+msgstr "Prompt Tindakan AI"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_next_trigger_date
+msgid "Ai Next Trigger Date"
+msgstr "Tanggal Pemicu AI Berikutnya"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "All Models"
+msgstr "Semua Model"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_allowed_agents.js:0
+msgid "Allow this Agent to ask for help to other Agents"
+msgstr "Izinkan Agen ini untuk meminta bantuan kepada Agen lain"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__architect
+msgid "Architect"
+msgstr "Arsitek"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Archive"
+msgstr "Arsip"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Archived"
+msgstr "Diarsipkan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Are you sure that you want to archive this agent?"
+msgstr "Yakin ingin mengarsipkan agen ini?"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Are you sure that you want to delete this agent?"
+msgstr "Yakin ingin menghapus agen ini?"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__artist
+msgid "Artist"
+msgstr "Seniman"
+
+#. module: ai_agentic
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__automation_id
+msgid "Automation"
+msgstr "Otomatisasi"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_base_automation
+msgid "Automation Rule"
+msgstr "Peraturan Otomatisasi"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Automation Rule %(name)s"
+msgstr "Aturan Otomatisasi %(name)s"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__automation_ids
+msgid "Automation rules that run this agent by themselves."
+msgstr "Aturan otomatisasi yang menjalankan agen ini secara mandiri."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid "Automation triggered!"
+msgstr "Otomatisasi dipicu!"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__avatar_role
+msgid "Avatar Role"
+msgstr "Peran Avatar"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Based on a Date Field"
+msgstr "Berdasarkan field Tanggal"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Buttons"
+msgstr "Tombol-Tombol"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Call the Agent"
+msgstr "Panggil Agen"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_discuss_channel__from_ai_automation
+msgid "Channel opened by an automation rule or scheduled action."
+msgstr "Saluran dibuka oleh aturan otomatisasi atau tindakan terjadwal."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "Close"
+msgstr "Tutup"
+
+#. module: ai_agentic
+#: model:ir.ui.menu,name:ai_agentic.ai_config_menu
+msgid "Configuration"
+msgstr "Konfigurasi"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ai_agent_action_create
+msgid "Create Agent"
+msgstr "Buat Agen"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_skill
+msgid ""
+"Create a skill that leverages instructions and tools to direct Odoo AI in "
+"assisting the user with their tasks."
+msgstr ""
+"Buat keterampilan yang memanfaatkan instruksi dan alat untuk mengarahkan "
+"Odoo AI membantu user menyelesaikan tugas."
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_agent_action
+msgid "Create your first Agent!"
+msgstr "Buat Agen pertama Anda!"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_skill_action
+msgid "Create your first skill!"
+msgstr "Buat keterampilan pertama Anda!"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Created a Trigger"
+msgstr "Pemicu Dibuat"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "Custom Rules"
+msgstr "Aturan Kustom"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__custom_skill_ids
+msgid "Custom Skills"
+msgstr "Keterampilan Kustom"
+
+#. module: ai_agentic
+#: model:ir.actions.act_window,name:ai_agentic.ai_composer_action
+#: model:ir.ui.menu,name:ai_agentic.menu_ai_composer
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_tree
+msgid "Default Prompts"
+msgstr "Prompt Default"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid ""
+"Define your agent's operating framework:\n"
+"- Which role should it take?\n"
+"- What can it do?\n"
+"- How should it work?"
+msgstr ""
+"Tentukan kerangka kerja operasional agen Anda:\n"
+"- Peran apa yang harus diambilnya?\n"
+"- Apa yang dapat dilakukannya?\n"
+"- Bagaimana cara kerjanya?"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Delete"
+msgstr "Hapus"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__detective
+msgid "Detective"
+msgstr "Detektif"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Disable"
+msgstr "Nonaktifkan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Discard"
+msgstr "Buang"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "Saluran Diskusi"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_tool__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ir_actions_server__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.xml:0
+msgid "Dropdown menu"
+msgstr "Menu dropdown"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+msgid "Edit"
+msgstr "Edi"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Enable"
+msgstr "Aktifkan"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "Explain to the Agent what they need to do..."
+msgstr "Jelaskan ke Agen apa yang mereka harus lakukan..."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_icons.js:0
+msgid "File"
+msgstr "File"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__from_ai_automation
+msgid "From AI Automation"
+msgstr "Dari Otomatisasi AI"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__headset
+msgid "Headset"
+msgstr "Headset"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__hoodie
+msgid "Hoodie"
+msgstr "Hoodie"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "I need help to choose"
+msgstr "Saya butuh bantuan untuk memilih"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_tool__id
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__id
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ir_actions_server__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Instructions"
+msgstr "Instruksi"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Interval"
+msgstr "Interval"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__avatar_role
+msgid ""
+"Job role the agent depicts. Setting it redraws the avatar in the agent's own "
+"color."
+msgstr ""
+"Peran pekerjaan yang digambarkan agen. Pengaturan ini akan menggambar ulang "
+"avatar dengan warna khas agen tersebut."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "Key"
+msgstr "Kunci"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Knowledge"
+msgstr "Pengetahuan"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__prev_trigger_date
+msgid "Last Trigger Date"
+msgstr "Tanggal Pemicu Terakhir"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__write_date
+msgid "Last Updated on"
+msgstr "Terakhir diperbarui pada"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid ""
+"Let's create a new Trigger together, I'm not sure what setup is best for my "
+"use case."
+msgstr ""
+"Mari buat Pemicu baru bersama-sama, saya belum yakin setup mana yang terbaik "
+"untuk kasus penggunaan saya."
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__librarian
+msgid "Librarian"
+msgstr "Pustakawan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_icons.js:0
+msgid "Link"
+msgstr "Link"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Mail Template extra prompt"
+msgstr "Prompt tambahan untuk template email"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_agent.py:0
+msgid "My agent"
+msgstr "Agen saya"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_tree
+msgid "Name"
+msgstr "Nama"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__next_trigger_date
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Next Trigger Date"
+msgstr "Tanggal Pemicu Berikutnya"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_composer_action
+msgid "No Default Prompts found!"
+msgstr "Tidak Ada Prompt Default yang ditemukan!"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_tool_action
+msgid "No Tools found!"
+msgstr "Belum ada Alat!"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "No automation runs yet."
+msgstr "Belum ada otomatisasi yang dijalankan."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "No valid URLs found to process."
+msgstr "Tidak ada URL valid yang ditemukan untuk diproses."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"No valid files to upload. Only PDF, Word, PowerPoint, Excel, Text, CSV, "
+"OpenDocument, and Markdown files are allowed."
+msgstr ""
+"Tidak ada file yang valid untuk diunggah. Hanya file PDF, Word, PowerPoint, "
+"Excel, Text, CSV, OpenDocument, dan Markdown yang diizinkan."
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Not now"
+msgstr "Jangan sekarang"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__file_sources_count
+msgid "Number of file sources"
+msgstr "Jumlah sumber file"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "On a Schedule"
+msgstr "Sesuai Jadwal"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "On the Model"
+msgstr "Pada Model"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Paste your links, one per line"
+msgstr "Tempel link Anda, satu per baris"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Prompt"
+msgstr "Prompt"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+msgid "Properties"
+msgstr "Properti"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Ran the trigger %(name)s"
+msgstr "Pemicu dijalankan %(name)s"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__system_prompt_rendered
+msgid ""
+"Read-only rendering of the Markdown instructions, shown in the agent panel."
+msgstr "Rendering instruksi Markdown read-only, ditampilkan di panel agen."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.xml:0
+msgid "Remove"
+msgstr "Hapus"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__system_prompt_rendered
+msgid "Rendered Instructions"
+msgstr "Instruksi yang Dirender"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Reprocess"
+msgstr "Proses ulang"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_panel_sources.xml:0
+msgid "Restrict answers to Sources"
+msgstr "Batasi jawaban ke Sumber"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Retry"
+msgstr "Retry"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Rule Name"
+msgstr "Aturan nama"
+
+#. module: ai_agentic
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.xml:0
+msgid "Run"
+msgstr "Jalankan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run automatically at a set frequency, e.g. on Mondays 8AM"
+msgstr ""
+"Jalankan secara otomatis pada frekuensi tertentu, misalnya setiap Senin "
+"pukul 08.00"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run once per record, when a specific date is reached"
+msgstr "Jalankan sekali per record, ketika tanggal tertentu tercapai"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Run this automation now?"
+msgstr "Jalankan otomatisasi ini sekarang?"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run whenever a new record is added"
+msgstr "Jalankan setiap kali ada record baru yang ditambahkan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run whenever a specific field gets updated"
+msgstr "Jalankan setiap kali field tertentu diperbarui"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_thinking_text:ai_agentic.ir_actions_server_ai_run_automation
+msgid "Running the automation"
+msgstr "Menjalankan otomatisasi"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__sales
+msgid "Sales"
+msgstr "Sales"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Save"
+msgstr "Simpan"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Select an action..."
+msgstr "Pilih tindakan..."
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ir_actions_server
+msgid "Server Action"
+msgstr "Tindakan Server"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_search
+msgid "Skill"
+msgstr "Keterampilan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_skill_action
+#: model:ir.ui.menu,name:ai_agentic.ai_skill_menu_action
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+msgid "Skills"
+msgstr "Keterampilan"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__custom_skill_ids
+msgid "Skills configured by the user, excluding built-in native skills."
+msgstr ""
+"Keterampilan yang dikonfigurasikan oleh user, tidak termasuk keterampilan "
+"bawaan sistem."
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_skill_action
+msgid "Skills help you manage and organize your AI operations."
+msgstr "Keterampilan mempermudah pengelolaan dan pengaturan operasi AI Anda."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"Some URLs are invalid and were skipped. URLs must start with http://, "
+"https://, or ftp://"
+msgstr ""
+"Beberapa URL tidak valid dan dilewati. URL harus dimulai dengan http://, "
+"https://, atau ftp://"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"Some files have invalid formats and were skipped: %s. Only PDF, Word, "
+"PowerPoint, Excel, Text, CSV, and OpenDocument files are allowed."
+msgstr ""
+"Beberapa file memiliki format tidak valid dan dilewati: %s. Hanya file PDF, "
+"Word, PowerPoint, Excel, Text, CSV, dan OpenDocument yang diizinkan."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Sources"
+msgstr "Sumber"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_allowed_agents.xml:0
+msgid "Subagents"
+msgstr "Subagen"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+msgid "Summarize the chatter"
+msgstr "Rangkum isi chatter"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "Summarize what this skill does"
+msgstr "Rangkum fungsi keterampilan ini"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "System Rules"
+msgstr "Aturan Sistem"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_composer_action
+msgid ""
+"Those are used to configure when to call a specific agent, or to add an "
+"extra prompt to your request."
+msgstr ""
+"Mereka digunakan untuk mengonfigurasi kapan untuk memanggil agen tertentu, "
+"atau untuk menambahkan prompt ekstra ke permintaan Anda."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_list
+msgid "Title"
+msgstr "Judul"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_native_skills.xml:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_tool_action
+#: model:ir.ui.menu,name:ai_agentic.ai_tool_menu_action
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "Tools"
+msgstr "Alat"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_tool_action
+msgid ""
+"Tools are the specific actions an AI agent can take in your database (like \n"
+"                generating an image or updating a record) when called by an "
+"Agent."
+msgstr ""
+"Alat adalah tindakan spesifik yang dapat dilakukan agen AI dalam database "
+"Anda (seperti \n"
+"                membuat gambar atau memperbarui catatan) saat dipanggil Agen."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__automation_ids
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "Triggers"
+msgstr "Pemicu"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Unarchive"
+msgstr "Batalkan Pengarsipan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Unread"
+msgstr "Belum dibaca"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Updated a Trigger"
+msgstr "Pemicu Diperbarui"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Upload a File"
+msgstr "Unggah File"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_tool_view_search
+msgid "Use in AI is set"
+msgstr "Penggunaan dalam AI telah ditetapkan"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "When should your agent be triggered?"
+msgstr "Kapan agen Anda harus dipicu?"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "When users need to"
+msgstr "Ketika user harus"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__worker
+msgid "Worker"
+msgstr "Pekerja"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_thinking_text:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid "Working on your automation"
+msgstr "Mengolah informasi Anda"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Write your prompt..."
+msgstr "Tulis prompt..."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "e.g. Chat with customers"
+msgstr "contoh. Chat dengan pelanggan"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "e.g. Get tips to close more sales"
+msgstr "contoh. Dapatkan tips untuk menutup lebih banyak sales"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "e.g. SDR Advisor"
+msgstr "contoh. SDR Advisor"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+msgid "e.g. write a one paragraph summary of the chatter conversation"
+msgstr "misalnya, tulis ringkasan satu paragraf dari percakapan di chatter"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "has run %s"
+msgstr "telah menjalankan %s"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "self-updated its configuration"
+msgstr "mengonfigurasi ulang secara mandiri"
+
+#~ msgid "Model"
+#~ msgstr "Model"
+
+#~ msgid "Providers"
+#~ msgstr "Penyedia"
+
+#~ msgid "Settings"
+#~ msgstr "Pengaturan"
+
+#~ msgid ""
+#~ "<i class=\"oi me-2\" data-icon=\"schedule\"/>\n"
+#~ "                            <span>Processing your sources, it might take "
+#~ "a few minutes...</span>"
+#~ msgstr ""
+#~ "<i class=\"oi me-2\" data-icon=\"schedule\"/>\n"
+#~ "                            <span>Memproses sumber Anda, mungkin "
+#~ "memerlukan beberapa menit...</span>"
+
+#~ msgid ""
+#~ "<span class=\"me-1\">Refresh</span>\n"
+#~ "                            <i class=\"oi me-1\" data-icon=\"refresh\"/>"
+#~ msgstr ""
+#~ "<span class=\"me-1\">Refresh</span>\n"
+#~ "                            <i class=\"oi me-1\" data-icon=\"refresh\"/>"

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="pos_mobile.QrCodeCustomerDisplay" t-inherit="point_of_sale.QrCodeCustomerDisplay" t-inherit-mode="extension">
+        <xpath expr="//t[@t-if='this.ui.isSmall']" position="attributes">
+            <attribute name="t-if">this.ui.isSmall or this.qrOnly</attribute>
+        </xpath>
+        <xpath expr="//a[@target='_blank']" position="attributes">
+            <attribute name="t-if">!this.qrOnly</attribute>
+        </xpath>
+    </t>
+</templates>

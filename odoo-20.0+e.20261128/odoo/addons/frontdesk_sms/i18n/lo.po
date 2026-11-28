@@ -1,0 +1,99 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * frontdesk_sms
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:53+0000\n"
+"PO-Revision-Date: 2026-11-08 16:56+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"frontdesk_sms/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: frontdesk_sms
+#. odoo-python
+#: code:addons/frontdesk_sms/models/frontdesk_frontdesk.py:0
+msgid ""
+"%(host_names)s must have a valid Phone to be informed about visitor arrival."
+msgstr ""
+"%(host_names)s ຕ້ອງມີເບີໂທລະສັບທີ່ຖືກຕ້ອງ ເພື່ອຮັບການແຈ້ງເຕືອນເມື່ອມີຜູ້ມາຢ້ຽມຢາມມາຮອດ."
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__display_name
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_visitor__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: frontdesk_sms
+#: model:ir.module.module,description:base.module_frontdesk_sms
+msgid ""
+"Enable SMS alerts to hosts when visitors check in, or when hosts are "
+"unavailable. This bridge module extends Frontdesk with SMS delivery options, "
+"using host phone numbers and configurable templates."
+msgstr ""
+"ເປີດໃຊ້ການແຈ້ງເຕືອນຜ່ານ SMS ຫາເຈົ້າພາບ ເມື່ອຜູ້ມາຢ້ຽມຢາມລົງທະບຽນເຂົ້າ, ຫຼື ເມື່ອເຈົ້າພາບບໍ່ຫວ່າງ. ໂມດູ"
+"ນເຊື່ອມຕໍ່ນີ້ຊ່ວຍຂະຫຍາຍ Frontdesk ດ້ວຍຕົວເລືອກການສົ່ງ SMS, ໂດຍໃຊ້ເບີໂທລະສັບຂອງເຈົ້າພາບ ແລະ ແມ່ແ"
+"ບບທີ່ສາມາດກຳນົດຄ່າໄດ້."
+
+#. module: frontdesk_sms
+#: model:ir.model,name:frontdesk_sms.model_frontdesk_frontdesk
+msgid "Frontdesk"
+msgstr "ໂຕະຕ້ອນຮັບ"
+
+#. module: frontdesk_sms
+#: model:ir.module.module,shortdesc:base.module_frontdesk_sms
+msgid "Frontdesk - SMS"
+msgstr "ໂຕະຕ້ອນຮັບ - SMS"
+
+#. module: frontdesk_sms
+#: model:sms.template,name:frontdesk_sms.frontdesk_sms_template
+msgid "Frontdesk SMS Template"
+msgstr "ແມ່ແບບ SMS ໂຕະຕ້ອນຮັບ"
+
+#. module: frontdesk_sms
+#: model:ir.model,name:frontdesk_sms.model_frontdesk_visitor
+msgid "Frontdesk Visitor"
+msgstr "ຜູ້ມາຢ້ຽມຢາມໂຕະຕ້ອນຮັບ"
+
+#. module: frontdesk_sms
+#: model:sms.template,body:frontdesk_sms.frontdesk_sms_template
+msgid ""
+"Hello, Your visitor {{ object.name }} {{ '(%s)' % object.phone if "
+"object.phone else '' }} {{ '(%s)' % object.company if object.company else "
+"'' }} wants to meet you at {{ object.station_id.name }}. Please let them "
+"know you'll be there shortly."
+msgstr ""
+"ສະບາຍດີ, ແຂກຂອງທ່ານ {{ object.name }} {{ '(%s)' % object.phone if object.phone "
+"else '' }} {{ '(%s)' % object.company if object.company else '' }} ຕ້ອງການພົບທ່າ"
+"ນຢູ່ທີ່ {{ object.station_id.name }}. ກະລຸນາແຈ້ງໃຫ້ພວກເຂົາຮູ້ວ່າ ທ່ານຈະໄປຮອດໃນໄວໆນີ້."
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__id
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_visitor__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__notify_sms
+#: model_terms:ir.ui.view,arch_db:frontdesk_sms.frontdesk_frontdesk_view_form
+msgid "Notify by SMS"
+msgstr "ແຈ້ງເຕືອນຜ່ານ SMS"
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__sms_template_id
+msgid "SMS Template"
+msgstr "ແມ່ແບບ SMS"
+
+#. module: frontdesk_sms
+#: model:ir.module.module,summary:base.module_frontdesk_sms
+msgid "Send SMS notifications for visitor check-ins"
+msgstr "ສົ່ງການແຈ້ງເຕືອນ SMS ສຳລັບການລົງທະບຽນເຂົ້າຂອງຜູ້ມາຢ້ຽມຢາມ"

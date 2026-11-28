@@ -1,0 +1,87 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_portal
+#
+# "Chloe Wang (chwa)" <chwa@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-02 17:48+0000\n"
+"PO-Revision-Date: 2026-11-19 09:21+0000\n"
+"Last-Translator: \"Chloe Wang (chwa)\" <chwa@odoo.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+"projects/odoo-20/ai_portal/zh_Hans/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh_CN\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_portal
+#: model:ir.module.module,description:base.module_ai_portal
+msgid ""
+"\n"
+"This module integrates AI functionality with the portal user experience.\n"
+"\n"
+"It provides the foundation for AI-related access management through the portal,\n"
+"including the generation and handling of MCP keys for authenticated portal users.\n"
+msgstr ""
+"\n"
+"本模块将AI功能与门户用户体验相集成。\n"
+"\n"
+"它为通过门户进行AI相关访问管理奠定了基础，\n"
+"包括为已认证的门户用户生成和处理MCP密钥。\n"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "/mcp"
+msgstr ""
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "<Pick a name>"
+msgstr ""
+
+#. module: ai_portal
+#: model:ir.module.module,shortdesc:base.module_ai_portal
+msgid "AI Portal"
+msgstr ""
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Authorization: Bearer"
+msgstr ""
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Header:"
+msgstr ""
+
+#. module: ai_portal
+#: model:ir.module.module,summary:base.module_ai_portal
+msgid "Portal integration for AI services"
+msgstr ""
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Server Name:"
+msgstr "服务器名称："
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Server URL:"
+msgstr "服务器 URL："
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "To connect via MCP, add these details to your AI Assistant's settings:"
+msgstr "要通过 MCP 连接，请将以下详细信息添加到您的 AI 助手设置中："

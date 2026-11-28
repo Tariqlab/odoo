@@ -1,0 +1,607 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_pl_hr_payroll
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# "Marta (wacm)" <wacm@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 18:19+0000\n"
+"PO-Revision-Date: 2026-11-12 10:41+0000\n"
+"Last-Translator: \"Marta (wacm)\" <wacm@odoo.com>\n"
+"Language-Team: Polish <https://translate.odoo.com/projects/odoo-20/"
+"l10n_pl_hr_payroll/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.module.module,description:base.module_l10n_pl_hr_payroll
+msgid ""
+"\n"
+"Polish Payroll Rules.\n"
+"=========================\n"
+"\n"
+"    * Employee Details\n"
+"    * Employee Contracts\n"
+"    * Passport based Contract\n"
+"    * Allowances/Deductions\n"
+"    * Allow to configure Basic/Gross/Net Salary\n"
+"    * Employee Payslip\n"
+"    * Integrated with Leaves Management\n"
+msgstr ""
+"\n"
+"Polskie zasady płacowe.\n"
+"=========================\n"
+"\n"
+"    * Dane pracownika\n"
+"    * Umowy pracownika\n"
+"    * Umowa na podstawie paszportu\n"
+"    * Dodatki/Odliczenia\n"
+"    * Możliwość skonfigurowania płacy Podstawowej/Brutto/Netto\n"
+"    * Pasek wypłaty pracownika\n"
+"    * Integracja z zarządzaniem urlopami\n"
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.actions.report,print_report_name:l10n_pl_hr_payroll.action_report_payslip_pl
+msgid "'Payslip - %s' % (object.employee_id.name)"
+msgstr "'Pasek wypłaty - %s' % (object.employee_id.name)"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "1 Onsite Interview"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "1 Phone Call"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "12 days / year, including <br>6 of your choice."
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "2 open days"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "4 Days after Interview"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid ""
+"<a href=\"/\" class=\"btn btn-primary o_translate_inline\" "
+"target=\"_blank\"><small><b>READ</b></small></a>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<span class=\"text-muted small\">Days to get an Offer</span>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<span class=\"text-muted small\">Process</span>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,job_details:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<span class=\"text-muted small\">Time to Answer</span>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Administrative Work</strong>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Autonomy</strong>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Customer Relationship</strong>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Personal Evolution</strong>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Technical Expertise</strong>"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "A full-time position <br>Attractive salary package."
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_accident_contribution_employer
+msgid "Accident Insurance Contribution (Employer)"
+msgstr "Składka na ubezpieczenie wypadkowe (pracodawca)"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Achieve monthly sales objectives"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Additional languages"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid ""
+"As an employee of our company, you will <b>collaborate with each department\n"
+"to create and deploy disruptive products.</b> Come work at a growing "
+"company\n"
+"that offers great benefits with opportunities to moving forward and learn\n"
+"alongside accomplished leaders. We're seeking an experienced and "
+"outstanding\n"
+"member of staff.\n"
+"<br><br>\n"
+"This position is both <b>creative and rigorous</b> by nature you need to "
+"think\n"
+"outside the box. We expect the candidate to be proactive and have a \"get it "
+"done\"\n"
+"spirit. To be successful, you will have solid solving problem skills."
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_assignment_of_salary_rule
+msgid "Assignment of Salary"
+msgstr "Przypisanie wynagrodzenia"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_attachment_of_salary_rule
+msgid "Attachment of Salary"
+msgstr "Załącznik do wynagrodzenia"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Bachelor Degree or Higher"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_basic_salary_rule
+msgid "Basic Salary"
+msgstr "Wynagrodzenie podstawowe"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_child_support
+msgid "Child Support"
+msgstr "Alimenty na dzieci"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_childcare_relief
+msgid "Childcare relief"
+msgstr "Ulga na dzieci"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Create content that will help our users on a daily basis"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_deduction_salary_rule
+msgid "Deduction"
+msgstr "Potrącenie"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_disability_contribution
+msgid "Disability Insurance Contribution"
+msgstr "Składka na ubezpieczenie od niepełnosprawności"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_disability_contribution_employer
+msgid "Disability Insurance Contribution (Employer)"
+msgstr "Składka na ubezpieczenie od niepełnosprawności (pracodawca)"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Discover our products."
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.model.fields,field_description:l10n_pl_hr_payroll.field_hr_payroll_structure_type__display_name
+#: model:ir.model.fields,field_description:l10n_pl_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:l10n_pl_hr_payroll.field_hr_work_entry_type__display_name
+msgid "Display Name"
+msgstr "Nazwa wyświetlana"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid ""
+"Each employee has a chance to see the impact of his work.\n"
+"                    You can make a real contribution to the success of the "
+"company.\n"
+"                    <br>\n"
+"                    Several activities are often organized all over the "
+"year, such as weekly\n"
+"                    sports sessions, team building events, monthly drink, "
+"and much more"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Eat &amp; Drink"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Expand your knowledge of various business industries"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_expenses_reimbursement
+msgid "Expenses Reimbursement"
+msgstr "Zwrot wydatków"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Experience in writing online content"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.job,name:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Experienced Developer"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Fruit, coffee and <br>snacks provided."
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Google Adwords experience"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Great team of smart people, in a friendly and open culture"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_health_insurance
+msgid "Health Insurance Contributions"
+msgstr "Składki na ubezpieczenie zdrowotne"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Highly creative and autonomous"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.model.fields,field_description:l10n_pl_hr_payroll.field_hr_payroll_structure_type__id
+#: model:ir.model.fields,field_description:l10n_pl_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:l10n_pl_hr_payroll.field_hr_work_entry_type__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_labour_contribution_employer
+msgid "Labour Fund and Solidarity Fund (Employer)"
+msgstr "Fundusz Pracy i Fundusz Solidarnościowy (pracodawca)"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Lead the entire sales cycle"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Master demos of our software"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Must Have"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Negotiate and contract"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_net_salary
+msgid "Net Salary"
+msgstr "Wynagrodzenie netto"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Nice to have"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "No dumb managers, no stupid tools to use, no rigid working hours"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid ""
+"No waste of time in enterprise processes, real responsibilities and autonomy"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Our Product"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.actions.report,name:l10n_pl_hr_payroll.action_report_payslip_pl
+msgid "PL: Payslip"
+msgstr "PL: Pasek wypłaty"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Passion for software products"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.model,name:l10n_pl_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Pasek wypłaty"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_pension_contribution
+msgid "Pension Contribution"
+msgstr "Składka emerytalna"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_pension_contribution_employer
+msgid "Pension Contribution (Employer)"
+msgstr "Składka emerytalna (pracodawca)"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Perfect written English"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Perks"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Play any sport with colleagues, <br>the bill is covered."
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.module.module,shortdesc:base.module_l10n_pl_hr_payroll
+msgid "Poland - Payroll"
+msgstr "Polska - Lista płac"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_accident_employer_rate
+msgid "Poland: Accident Insurance Contribution Employer Rate"
+msgstr "Polska: Stopa składki na ubezpieczenie wypadkowe płatnika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_childcare_relief
+msgid "Poland: Chilcare Relief"
+msgstr "Polska: Ulga na dzieci"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_disability_employee_rate
+msgid "Poland: Disability Insurance Contribution Employee Rate"
+msgstr "Polska: Stopa składki na ubezpieczenie rentowe pracownika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_disability_employer_rate
+msgid "Poland: Disability Insurance Contribution Employer Rate"
+msgstr "Polska: Stopa składki na ubezpieczenie rentowe płatnika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.payroll.structure.type,name:l10n_pl_hr_payroll.structure_type_employee_pl
+msgid "Poland: Employee"
+msgstr "Polska: Pracownik"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_health_employee_rate
+msgid "Poland: Health Insurance Contributions"
+msgstr "Polska: Składki na ubezpieczenie zdrowotne"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_laour_employer_rate
+msgid "Poland: Labour Fund and Solidarity Fund Employer Rate"
+msgstr ""
+"Polska: Stopa składki na Fundusz Pracy i Fundusz Solidarnościowy płatnika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_pension_employee_rate
+msgid "Poland: Pension Contribution Employee Rate"
+msgstr "Polska: Stopa składki na ubezpieczenie emerytalne pracownika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_pension_employer_rate
+msgid "Poland: Pension Contribution Employer Rate"
+msgstr "Polska: Stopa składki na ubezpieczenie emerytalne płatnika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.payroll.structure,name:l10n_pl_hr_payroll.hr_payroll_structure_pl_employee_salary
+msgid "Poland: Regular Pay"
+msgstr "Polska: Wynagrodzenie podstawowe"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_sickness_employee_rate
+msgid "Poland: Sickness Insurance Contribution Employee Rate"
+msgstr "Polska: Stopa składki na ubezpieczenie chorobowe pracownika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_social_security_cap
+msgid "Poland: Social Security Cap"
+msgstr "Polska: Limit składek na ubezpieczenia społeczne"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_standard_earning
+msgid "Poland: Standard Earning"
+msgstr "Polska: Standardowe wynagrodzenie"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_withholding_tax_rate_high
+msgid "Poland: Wihholding Tax Rate High"
+msgstr "Polska: Wysoka stawka podatku u źródła"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_withholding_tax_rate_low
+msgid "Poland: Wihholding Tax Rate Low"
+msgstr "Polska: Niska stawka podatku u źródła"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_withholding_tax_threshold_high
+msgid "Poland: Wihholding Tax Threshold High"
+msgstr "Polska: Wysoki próg podatku u źródła"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.rule.parameter,name:l10n_pl_hr_payroll.rule_parameter_withholding_tax_threshold_low
+msgid "Poland: Wihholding Tax Threshold Low"
+msgstr "Polska: Niski próg podatku u źródła"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Qualify the customer needs"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.department,name:l10n_pl_hr_payroll.pl_hr_department_rd
+msgid "R&D PL"
+msgstr "R&D PL"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Real responsibilities and challenges in a fast evolving company"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_reimbursement_salary_rule
+msgid "Reimbursement"
+msgstr "Zwrot kosztów"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Responsibilities"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.model,name:l10n_pl_hr_payroll.model_hr_payroll_structure_type
+msgid "Salary Structure Type"
+msgstr "Rodzaj struktury wynagrodzeń"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_sickness_contribution
+msgid "Sickness Insurance Contribution"
+msgstr "Składka chorobowa"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.social_security_employee
+msgid "Social Security Employee"
+msgstr "Składki na ubezpieczenia społeczne pracownika"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.social_security_employee_total
+msgid "Social Security Employee (TOTAL)"
+msgstr "Składki na ubezpieczenia społeczne pracownika (SUMA)"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.social_security_employer
+msgid "Social Security Employer"
+msgstr "Składki na ubezpieczenia społeczne pracodawcy"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.social_security_employer_total
+msgid "Social Security Employer (TOTAL)"
+msgstr "Składki na ubezpieczenia społeczne pracodawcy (SUMA)"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_social_employee_total
+msgid "Social Security Total (Employee)"
+msgstr "Suma ubezpieczeń społecznych (Pracownik)"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_social_employer_total
+msgid "Social Security Total (Employer)"
+msgstr "Suma ubezpieczeń społecznych (Pracodawca)"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Sport Activity"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_standard_earning_costs
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.standard_earning
+msgid "Standard Earning Costs"
+msgstr "Standardowe koszty uzyskania przychodu"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Strong analytical skills"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_taxable_amount
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.taxable_amount
+msgid "Taxable Amount"
+msgstr "Kwota podlegająca opodatkowaniu"
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_hr_payroll_structure_pl_employee_salary_gross_salary_rule
+msgid "Taxable Salary"
+msgstr "Opodatkowane wynagrodzenie"
+
+#. module: l10n_pl_hr_payroll
+#: model:ir.model,name:l10n_pl_hr_payroll.model_hr_work_entry_type
+msgid "Time Type"
+msgstr "Typ czasu pracy"
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Trainings"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "Valid work permit for Belgium"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "What We Offer"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model_terms:hr.job,website_description:l10n_pl_hr_payroll.pl_hr_job_developer
+msgid "What's great in the job?"
+msgstr ""
+
+#. module: l10n_pl_hr_payroll
+#: model:hr.salary.rule,name:l10n_pl_hr_payroll.l10n_pl_withholding_taxes
+#: model:hr.salary.rule.category,name:l10n_pl_hr_payroll.withholding_taxes
+msgid "Withholding Taxes"
+msgstr "Podatki u źródła"
+
+#. module: l10n_pl_hr_payroll
+#. odoo-python
+#: code:addons/l10n_pl_hr_payroll/models/hr_payroll_structure_type.py:0
+msgid "month"
+msgstr "miesiąc"

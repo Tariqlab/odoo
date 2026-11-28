@@ -1,0 +1,30 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sign_ai
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:57+0000\n"
+"PO-Revision-Date: 2026-11-09 14:37+0000\n"
+"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/sign_ai/"
+"tr/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: tr\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: sign_ai
+#: model:ir.module.module,shortdesc:base.module_sign_ai
+msgid "Sign AI Integration"
+msgstr "Sign AI Entegrasyonu"
+
+#. module: sign_ai
+#: model:ir.module.module,summary:base.module_sign_ai
+msgid "Sign AI integration"
+msgstr "Yapay zeka entegrasyonunu imzalayın"

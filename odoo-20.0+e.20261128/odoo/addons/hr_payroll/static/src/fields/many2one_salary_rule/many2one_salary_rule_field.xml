@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="hr_payroll.Many2OneSalaryRuleField">
+        <Many2One t-props="this.m2oProps">
+            <t t-set-slot="autoCompleteItem" t-slot-scope="scope">
+                <div class="o_hr_payroll_rule_option d-flex flex-column lh-sm py-1">
+                    <span class="fw-bold text-truncate" t-out="scope.label"/>
+                    <t t-set="explanation" t-value="this.explanation(scope.record)"/>
+                    <small class="o_hr_payroll_rule_option_help text-muted" t-if="explanation" t-out="explanation"/>
+                </div>
+            </t>
+        </Many2One>
+    </t>
+
+</templates>

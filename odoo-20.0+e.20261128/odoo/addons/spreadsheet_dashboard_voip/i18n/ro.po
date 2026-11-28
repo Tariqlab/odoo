@@ -1,0 +1,208 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * spreadsheet_dashboard_voip
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.1a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:58+0000\n"
+"PO-Revision-Date: 2026-11-20 11:03+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"spreadsheet_dashboard_voip/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "/call"
+msgstr "/apel"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Average duration"
+msgstr "Durata medie"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Avg Duration"
+msgstr "Durată medie"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Call Count Breakdown"
+msgstr "Defalcare număr apeluri"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Calls over Time"
+msgstr "Apeluri în timp"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Chart"
+msgstr "Grafic"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Company"
+msgstr "Companie"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Completed calls"
+msgstr "Apeluri finalizate"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Contact"
+msgstr "Persoană de contact"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Count"
+msgstr "Număr"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Country"
+msgstr "Țară"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Current"
+msgstr "Curent"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Data"
+msgstr "Date"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Date"
+msgstr "Dată"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Direction"
+msgstr "Direcție"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Duration (sec)"
+msgstr "Durată (sec.)"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Incoming calls"
+msgstr "Apeluri primite"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Outgoing calls"
+msgstr "Apeluri efectuate"
+
+#. module: spreadsheet_dashboard_voip
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_voip.dashboard_phone
+msgid "Phone"
+msgstr "Telefon"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Previous"
+msgstr "Anterior"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Production Calls"
+msgstr "Apeluri de producție"
+
+#. module: spreadsheet_dashboard_voip
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_voip
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_voip
+msgid "Spreadsheet"
+msgstr "Foaie de calcul"
+
+#. module: spreadsheet_dashboard_voip
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_voip
+msgid "Spreadsheet dashboard for Phone"
+msgstr "Tablou de bord pentru telefonie"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Status"
+msgstr "Stare"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Top Callers"
+msgstr "Cei mai frecvenți apelanți"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Top Countries"
+msgstr "Țările de top"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "Total Duration"
+msgstr "Durată Totală"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "Total duration"
+msgstr "Durată totală"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+msgid "User"
+msgstr "Operator"
+
+#. module: spreadsheet_dashboard_voip
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_voip/data/files/phone_sample_dashboard.json:0
+msgid "since last period"
+msgstr "de la ultima perioadă"

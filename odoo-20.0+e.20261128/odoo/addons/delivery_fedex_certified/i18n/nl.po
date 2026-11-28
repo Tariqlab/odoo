@@ -1,0 +1,1378 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * delivery_fedex_certified
+#
+# Bren Driesen <brdri@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:44+0000\n"
+"PO-Revision-Date: 2026-11-18 09:36+0000\n"
+"Last-Translator: Bren Driesen <brdri@odoo.com>\n"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-20/"
+"delivery_fedex_certified/nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"\n"
+"If the existing record is restricted to other companies, add the current "
+"carrier's company to its `Allowed Companies` list."
+msgstr ""
+"\n"
+"Als het bestaande record beperkt is tot andere bedrijven, voeg dan het "
+"bedrijf van de huidige vervoerder toe aan de lijst `Toegestane bedrijven`."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__secure_code_pin
+msgid "6 digits secure code"
+msgstr "6-cijferige beveiligingscode"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "<span class=\"o_form_label\">Package Length Unit</span>"
+msgstr "<span class=\"o_form_label\">Lengte-eenheid pakket</span>"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid ""
+"<span invisible=\"fedex_certified_weight_unit != 'KG'\">Centimeters</span>\n"
+"                                <span "
+"invisible=\"fedex_certified_weight_unit != 'LB'\">Inches</span>"
+msgstr ""
+"<span invisible=\"fedex_certified_weight_unit != 'KG'\">Centimeter</span>\n"
+"                                <span "
+"invisible=\"fedex_certified_weight_unit != 'LB'\">Inch</span>"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_eula_form
+msgid "Accept and Continue"
+msgstr "Accepteren en doorgaan"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__account_auth_token
+msgid "Account Authentication Token"
+msgstr "Accountauthenticatietoken"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_account_number
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__account_number
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Account Number"
+msgstr "Accountnummer"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__company_ids
+msgid "Allowed Companies"
+msgstr "Toegestane bedrijven"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_residential_address__always
+msgid "Always"
+msgstr "Altijd"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__auth_token
+msgid "Authorization Token"
+msgstr "Autorisatietoken"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__auth_token_expiration
+msgid "Authorization Token Expiration"
+msgstr "Verlooptijd autorisatietoken"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid ""
+"Automated return label generation is not supported by FedEx for multi-"
+"package shipments. Please generate the return labels manually."
+msgstr ""
+"Automatische generatie van retourlabels wordt niet ondersteund door FedEx "
+"voor multi-pakket zendingen. Genereer de retourlabels handmatig."
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "Back"
+msgstr "Terug"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_eula_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "Cancel"
+msgstr "Annuleren"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_stock_package_type__package_carrier_type
+msgid "Carrier"
+msgstr "Vervoerder"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_residential_address__check
+msgid "Check using FedEx Address API"
+msgstr "Controleren met FedEx Adres API"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__child_key
+msgid "Child Key"
+msgstr "Onderliggende sleutel"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__child_secret
+msgid "Child Secret"
+msgstr "Onderliggend geheim"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "Choose how you would like to confirm your identity:"
+msgstr "Kies hoe je je identiteit wilt bevestigen:"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+msgid "Choose how you would like to receive your secure code:"
+msgstr "Kies hoe je je beveiligingscode wilt ontvangen:"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__city
+msgid "City"
+msgstr "Stad"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_error_form
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "Close"
+msgstr "Sluiten"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__company_id
+msgid "Company"
+msgstr "Bedrijf"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_droppoff_type__contact_fedex_to_schedule
+msgid "Contact FedEx for pickup"
+msgstr "FedEx contacteren voor ophalen"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "Continue"
+msgstr "Doorgaan"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Could not decode response"
+msgstr "Kon het antwoord niet decoderen"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__country_id
+msgid "Country"
+msgstr "Land"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__create_uid
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__create_uid
+msgid "Created by"
+msgstr "Aangemaakt door"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__create_date
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__create_date
+msgid "Created on"
+msgstr "Aangemaakt op"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__currency_id
+msgid "Currency"
+msgstr "Valuta"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid ""
+"Currency %(code)s (FedEx %(label)s currency) is inactive — activate it in "
+"Settings → Currencies so the rate can be converted to the sale order "
+"currency."
+msgstr ""
+"Valuta %(code)s (FedEx %(label)s-valuta) is inactief — activeer in "
+"Instellingen → Valuta zodat het tarief kan worden omgerekend naar de valuta "
+"van de verkooporder."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid ""
+"Currency %(code)s (FedEx %(label)s currency) is not registered in this "
+"database; the price is returned as-is in %(rate_code)s."
+msgstr ""
+"Valuta %(code)s (FedEx %(label)s valuta) is niet geregistreerd in deze "
+"database; de prijs wordt ongewijzigd geretourneerd in %(rate_code)s."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__customer_name
+msgid "Customer Name"
+msgstr "Naam klant"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Declared Value"
+msgstr "Aangegeven waarde"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Declared Value Percentage"
+msgstr "Percentage aangegeven waarde"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_delivery_carrier
+msgid "Delivery Method"
+msgstr "Leveringsmethode"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_residential_address
+msgid ""
+"Determines whether to mark the recipient address as residential (to "
+"correctly calculate any possible surcharges). Please note: when retrieving "
+"this information using the FedEx Address API, we assume that the address is "
+"residential unless it is marked explicitly as a BUSINESS address."
+msgstr ""
+"Bepaalt of het adres van de ontvanger als woonadres moet worden gemarkeerd "
+"(om eventuele toeslagen correct te berekenen). Let op: bij het ophalen van "
+"deze informatie via de FedEx Adres API gaan we ervan uit dat het adres "
+"woonachtig is, tenzij het adres expliciet als BUSINESS is gemarkeerd."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_product__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_template__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_stock_package_type__display_name
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_uom_uom__display_name
+msgid "Display Name"
+msgstr "Schermnaam"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_droppoff_type__dropoff_at_fedex_location
+msgid "Drop off at FedEx location"
+msgstr "Afgeven op FedEx-locatie"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Drop-off Type"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Duties paid by"
+msgstr "Rechten betaald door"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__epl2
+msgid "EPL2"
+msgstr "EPL2"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__sign_date
+msgid "EULA signing date"
+msgstr "Gebruikersovereenkomst datum ondertekening"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_documentation_type__etd
+msgid "Electronic Trade Documents"
+msgstr "Elektronische handelsdocumenten"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__email
+msgid "Email"
+msgstr "E-mail"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Email Notifications"
+msgstr "E-mailmeldingen"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__prod_environment
+msgid "Environment"
+msgstr "Omgeving"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__error_message
+msgid "Error Message"
+msgstr "Foutmelding"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid ""
+"Error(s) from FedEx:\n"
+"%s"
+msgstr ""
+"Fout(en) van FedEx:\n"
+"%s"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__eula_datetime
+msgid "Eula Datetime"
+msgstr "Gebruikersovereenkomst datum en tijd"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra Data"
+msgstr "Extra gegevens"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_options
+msgid "Extra Options"
+msgstr "Extra opties"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra data for rate"
+msgstr "Extra gegevens voor tarief"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra data for request"
+msgstr "Extra gegevens voor verzoek"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Extra data for ship"
+msgstr "Extra gegevens voor verzending"
+
+#. module: delivery_fedex_certified
+#. odoo-javascript
+#: code:addons/delivery_fedex_certified/static/src/js/fedex_brand_header/fedex_brand_header.xml:0
+#: model:delivery.carrier,name:delivery_fedex_certified.delivery_carrier_fedex
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__delivery_type__fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__stock_package_type__package_carrier_type__fedex_certified
+#: model:product.template,name:delivery_fedex_certified.product_product_delivery_fedex_inter_product_template
+msgid "FedEx"
+msgstr "FedEx"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_2_day
+msgid "FedEx 2Day®"
+msgstr "FedEx 2Day®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_2_day_am
+msgid "FedEx 2Day® AM"
+msgstr "FedEx 2Day® AM"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "FedEx Account"
+msgstr "FedEx-account"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__account_number
+msgid "FedEx Account Number"
+msgstr "FedEx account nummer"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_error_form
+msgid "FedEx Account Registration - Error"
+msgstr "FedEx accountregistratie - Fout"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+msgid "FedEx Account Registration - Invoice Validation"
+msgstr "FedEx accountregistratie - Factuurvalidatie"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+msgid "FedEx Account Registration - PIN Generation"
+msgstr "FedEx accountregistratie - Pin genereren"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "FedEx Account Registration - PIN Validation"
+msgstr "FedEx accountregistratie - Pin valideren"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "FedEx Account Registration - Shipper Information"
+msgstr "FedEx-accountregistratie - Verzendergegevens"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "FedEx Account Registration - Success"
+msgstr "FedEx-accountregistratie - succes"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_validation_options_form
+msgid "FedEx Account Registration - Validation Options"
+msgstr "FedEx-accountregistratie - Validatie-opties"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_fedex_certified_account_registration_wizard
+msgid "FedEx Account Registration Wizard"
+msgstr "Wizard registratie FedEx-account"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__fedex_carrier_id
+msgid "FedEx Carrier"
+msgstr "FedEx-vervoerder"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_droppoff_type
+msgid "FedEx Certified - Drop-Off Type"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_email_notifications
+msgid "FedEx Certified - Email Notifications"
+msgstr "FedEx Certified - E-mailmeldingen"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_rate_request
+msgid "FedEx Certified - Extra data for rate"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_return_request
+msgid "FedEx Certified - Extra data for return"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_ship_request
+msgid "FedEx Certified - Extra data for ship"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_label_file_type
+msgid "FedEx Certified - Label File Type"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_default_package_type_id
+msgid "FedEx Certified - Package Type"
+msgstr "FedEx Certified - Pakkettype"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_residential_address
+msgid "FedEx Certified - Residential delivery"
+msgstr "FedEx Certified - Residentiële levering"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_override_shipper_vat
+msgid "FedEx Certified - Union tax id (EORI/IOSS)"
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_account_id
+msgid "FedEx Certified Account"
+msgstr "Account FedEx Certified"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_service_type
+msgid "FedEx Certified Service Type"
+msgstr "FedEx Certified servicetype"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "FedEx Configuration"
+msgstr "FedEx-configuratie"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__user_id
+msgid "FedEx EULA signatory"
+msgstr "Ondertekenaar FedEx-gebruikersovereenkomst"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_economy
+msgid "FedEx Economy"
+msgstr "FedEx Economy"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_economy_select
+msgid "FedEx Economy (Only U.K.)"
+msgstr "FedEx Economy (Only U.K.)"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_express_saver
+msgid "FedEx Express Saver®"
+msgstr "FedEx Express Saver®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_first
+msgid "FedEx First"
+msgstr "FedEx First"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__first_overnight
+msgid "FedEx First Overnight®"
+msgstr "FedEx First Overnight®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__smart_post
+msgid "FedEx Ground® Economy"
+msgstr "FedEx Ground® Economy"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__ground_home_delivery
+msgid "FedEx Home Delivery®"
+msgstr "FedEx Home Delivery®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_international_connect_plus
+msgid "FedEx International Connect Plus®"
+msgstr "FedEx International Connect Plus®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__international_first
+msgid "FedEx International First®"
+msgstr "FedEx International First®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_ground
+msgid "FedEx International Ground® and FedEx Domestic Ground®"
+msgstr "FedEx International Ground® en FedEx Domestic Ground®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_international_priority
+msgid "FedEx International Priority®"
+msgstr "FedEx International Priority®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_international_priority_express
+msgid "FedEx International Priority® Express"
+msgstr "FedEx International Priority® Express"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_label_stock_type
+msgid "FedEx Label Size"
+msgstr "FedEx labelformaat"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_priority
+msgid "FedEx Priority"
+msgstr "FedEx Priority"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_priority_express
+msgid "FedEx Priority Express"
+msgstr "FedEx Priority Express"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__priority_overnight
+msgid "FedEx Priority Overnight®"
+msgstr "FedEx Priority Overnight®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__same_day
+msgid "FedEx SameDay®"
+msgstr "FedEx SameDay®"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__same_day_city
+msgid "FedEx SameDay® City"
+msgstr "FedEx SameDay® City"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "FedEx Service Type"
+msgstr "FedEx Servicetype"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__standard_overnight
+msgid "FedEx Standard Overnight®"
+msgstr "FedEx Standard Overnight®"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"FedEx account %(account)s is already registered in this database. Continuing "
+"will refresh its credentials (child_key / child_secret) on the existing "
+"record."
+msgstr ""
+"FedEx-account %(account)s is al geregistreerd in deze database. Als je "
+"doorgaat, worden de inloggegevens (child_key / child_secret) op het "
+"bestaande record vernieuwd."
+
+#. module: delivery_fedex_certified
+#. odoo-javascript
+#: code:addons/delivery_fedex_certified/static/src/js/fedex_brand_header/fedex_brand_header.xml:0
+msgid ""
+"FedEx service marks are owned by Federal Express Corporation and are used by "
+"permission."
+msgstr ""
+"FedEx-servicemerken zijn eigendom van Federal Express Corporation en worden "
+"met toestemming gebruikt."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__international_economy
+msgid "FedEx® International Economy"
+msgstr "FedEx® International Economy"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__fedex_regional_economy
+msgid "FedEx® Regional Economy"
+msgstr "FedEx® Regional Economy"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_fedex_certified_account
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__fedex_account_id
+msgid "Fedex Account"
+msgstr "Fedex-account"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_documentation_type
+msgid "Fedex Certified - Generate invoice"
+msgstr "Fedex Certified - Factuur genereren"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_duty_payment
+msgid "Fedex Certified Duty Payment"
+msgstr "Fedex Certified betaling van douanerechten"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_weight_unit
+msgid "Fedex Certified Weight Unit"
+msgstr "Fedex Certified gewichtseenheid"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_uom_uom__fedex_code
+msgid "Fedex Code"
+msgstr "Fedex Code"
+
+#. module: delivery_fedex_certified
+#: model:ir.module.module,shortdesc:base.module_delivery_fedex_certified
+msgid "Fedex Shipping"
+msgstr "Fedex verzending"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_documentation_type
+msgid ""
+"For international shipments (or some intra-country shipments), a commercial "
+"invoice might be required for customs clearance. This commercial invoice can "
+"be generated by FedEx based on shipment data and returned as PDF for "
+"printing and attaching to the shipment or manual electronic submission to "
+"FedEx. It can also be submitted directly as ETD information to FedEx upon "
+"shipment validation."
+msgstr ""
+"Voor internationale zendingen (of sommige binnenlandse zendingen) kan een "
+"handelsfactuur nodig zijn voor inklaring. Deze handelsfactuur kan door FedEx "
+"worden gegenereerd op basis van de zendingsgegevens en als pdf worden "
+"geretourneerd om af te drukken en bij de zending te voegen of om handmatig "
+"elektronisch bij FedEx in te dienen. De factuur kan ook rechtstreeks als ETD-"
+"informatie bij FedEx worden ingediend na validatie van de zending."
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Generate invoice"
+msgstr "Factuur genereren"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__eula_accepted
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__eula_accepted
+msgid "I accept the terms of FedEx EULA to start shipping"
+msgstr ""
+"Ik accepteer de voorwaarden van de FedEx-gebruikersovereenkomst om te "
+"beginnen met verzenden"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__eula_read
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__eula_read
+msgid "I acknowledge the reading of the FedEx End User License Agreement"
+msgstr "Ik bevestig dat ik de FedEx-gebruikersovereenkomst heb gelezen"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_product__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_template__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_stock_package_type__id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_uom_uom__id
+msgid "ID"
+msgstr "ID"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__residential_address
+msgid ""
+"Indicates whether the address is residential or commercial. This information "
+"is used by FedEx to determine the appropriate delivery options and rates."
+msgstr ""
+"Geeft aan of het adres residentieel of commercieel is. Deze informatie wordt "
+"door FedEx gebruikt om de juiste leveringsopties en tarieven te bepalen."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Invalid registration type"
+msgstr "Ongeldig registratietype"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Invalid syntax for FedEx extra data."
+msgstr "Ongeldige syntaxis voor extra FedEx-gegevens."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_amount
+msgid "Invoice Amount"
+msgstr "Factuurbedrag"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_date
+msgid "Invoice Date"
+msgstr "Factuurdatum"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_failed_once
+msgid "Invoice Failed Once"
+msgstr "Factuur eenmaal mislukt"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_max_retry_reached
+msgid "Invoice Max Retry Reached"
+msgstr "Factuur maximumaantal pogingen bereikt"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__invoice_number
+msgid "Invoice Number"
+msgstr "Factuurnummer"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__validation_options__invoice
+msgid "Invoice Validation"
+msgstr "Factuurvalidatie"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__is_eula_scrolled
+msgid "Is Eula Scrolled"
+msgstr "Is Eula doorgescrold"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_weight_unit__kg
+msgid "Kilograms"
+msgstr "Kilogram"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Label Format"
+msgstr "Labelformaat"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Label Size"
+msgstr "Labelformaat"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__write_uid
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Laatst bijgewerkt door"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__write_date
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__write_date
+msgid "Last Updated on"
+msgstr "Laatst bijgewerkt op"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account__company_ids
+msgid "Leaving this field empty allows all companies."
+msgstr "Laat dit veld leeg om alle bedrijven toe te staan."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"Missing required field(s):\n"
+"\t- %s"
+msgstr ""
+"Vereiste velden ontbreken:\n"
+"\t- %s"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_product__manufacturer_product_id
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_product_template__manufacturer_product_id
+msgid "NS-PID"
+msgstr "NS-PID"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__name
+msgid "Name"
+msgstr "Naam"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_residential_address__never
+msgid "Never"
+msgstr "Nooit"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_documentation_type__none
+msgid "No"
+msgstr "Nee"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid ""
+"Note : This account is currently available for all companies.\n"
+"                            <br/>Please proceed to further configuration on "
+"the FedEx Account Form if you wish to change this."
+msgstr ""
+"Opmerking: dit account is momenteel beschikbaar voor alle bedrijven.\n"
+"                            <br/>Ga naar het FedEx-accountformulier voor "
+"verdere configuratie als je dit wilt wijzigen."
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "Open FedEx Account"
+msgstr "FedEx-account openen"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "Open FedEx Account Form"
+msgstr "FedEx-accountformulier openen"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "Open existing FedEx Account"
+msgstr "Bestaand FedEx-account openen"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Options"
+msgstr "Opties"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x6
+msgid "PAPER_4X6"
+msgstr "PAPER_4X6"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x675
+msgid "PAPER_4X675"
+msgstr "PAPER_4X675"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x8
+msgid "PAPER_4X8"
+msgstr "PAPER_4X8"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_4x9
+msgid "PAPER_4X9"
+msgstr "PAPER_4X9"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_7x475
+msgid "PAPER_7X475"
+msgstr "PAPER_7X475"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_85x11_bottom_half_label
+msgid "PAPER_85X11_BOTTOM_HALF_LABEL"
+msgstr "PAPER_85X11_BOTTOM_HALF_LABEL"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_85x11_top_half_label
+msgid "PAPER_85X11_TOP_HALF_LABEL"
+msgstr "PAPER_85X11_TOP_HALF_LABEL"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__paper_letter
+msgid "PAPER_LETTER"
+msgstr "PAPER_LETTER"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__pin_options
+msgid "PIN Options"
+msgstr "Pin opties"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid "PIN is required for PIN Validation"
+msgstr "Pincode is vereist voor pincodevalidatie"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Package Type"
+msgstr "Pakkettype"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Package Weight Unit"
+msgstr "Gewichtseenheid pakket"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Packages:"
+msgstr "Pakketten:"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_droppoff_type__use_scheduled_pickup
+msgid "Part of regular scheduled pickup"
+msgstr "Deel van de reguliere geplande ophaling"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid ""
+"Percentage of declared value used when sending shipments via FedEx. Note: "
+"declared value is not insurance and no insurance coverage is provided by "
+"FedEx."
+msgstr ""
+"Percentage van de aangegeven waarde dat wordt gebruikt bij het versturen van "
+"zendingen via FedEx. Opmerking: de aangegeven waarde is geen verzekering en "
+"FedEx biedt geen verzekeringsdekking."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Phone number must be less than 15 alphanumeric characters."
+msgstr ""
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__pin_failed_once
+msgid "Pin Failed Once"
+msgstr "Pin eenmaal mislukt"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__pin_max_retry_reached
+msgid "Pin Max Retry Reached"
+msgstr "Pin maximumaantal pogingen bereikt"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "Please enter the 6-digit secure code you received:"
+msgstr "Voer de 6-cijferige beveiligingscode in die je hebt ontvangen:"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__postal_code
+msgid "Postal Code"
+msgstr "Postcode"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_weight_unit__lb
+msgid "Pounds"
+msgstr "Pond"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_documentation_type__invoice
+msgid "Print PDF"
+msgstr "Pdf afdrukken"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_product_template
+msgid "Product"
+msgstr "Product"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_uom_uom
+msgid "Product Unit of Measure"
+msgstr "Maateenheid product"
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_product_product
+msgid "Product Variant"
+msgstr "Productvariant"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__delivery_type
+msgid "Provider"
+msgstr "Provider"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_duty_payment__recipient
+msgid "Recipient"
+msgstr "Ontvanger"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Register FedEx Account"
+msgstr "FedEx-account registreren"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_error_form
+msgid "Registration Failed"
+msgstr "Registratie mislukt"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid "Registration Successful!"
+msgstr "Registratie gelukt!"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Required documents:"
+msgstr "Vereiste documenten:"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__residential_address
+msgid "Residential Address"
+msgstr "Woonadres"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Residential delivery"
+msgstr "Thuisbezorging"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Return Label"
+msgstr "Retourlabel"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__sms
+msgid "SMS"
+msgstr "Sms"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x105_trailing_doc_tab
+msgid "STOCK_4X105_TRAILING_DOC_TAB"
+msgstr "STOCK_4X105_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x6
+msgid "STOCK_4X6"
+msgstr "STOCK_4X6"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x675_leading_doc_tab
+msgid "STOCK_4X675_LEADING_DOC_TAB"
+msgstr "STOCK_4X675_LEADING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x675_trailing_doc_tab
+msgid "STOCK_4X675_TRAILING_DOC_TAB"
+msgstr "STOCK_4X675_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x8
+msgid "STOCK_4X8"
+msgstr "STOCK_4X8"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x85_trailing_doc_tab
+msgid "STOCK_4X85_TRAILING_DOC_TAB"
+msgstr "STOCK_4X85_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x9
+msgid "STOCK_4X9"
+msgstr "STOCK_4X9"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x9_leading_doc_tab
+msgid "STOCK_4X9_LEADING_DOC_TAB"
+msgstr "STOCK_4X9_LEADING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_stock_type__stock_4x9_trailing_doc_tab
+msgid "STOCK_4X9_TRAILING_DOC_TAB"
+msgstr "STOCK_4X9_TRAILING_DOC_TAB"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__validation_options__pin_generation
+msgid "Secure Code Validation"
+msgstr "Validatie beveiligingscode"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_generation_form
+msgid "Send Code"
+msgstr "Code verzenden"
+
+#. module: delivery_fedex_certified
+#: model:ir.module.module,description:base.module_delivery_fedex_certified
+msgid ""
+"Send your shippings through Fedex and track them online. This version of the "
+"FedEx connector iscompatible with the FedEx REST API available at https://"
+"developer.fedex.com/. It is no longercompatible with the older FedEx SOAP "
+"APIs (which have their own credentials)."
+msgstr ""
+"Verstuur je zendingen via FedEx en volg ze online. Deze versie van de FedEx-"
+"connector is compatibel met de FedEx REST-API die beschikbaar is op https://"
+"developer.fedex.com/. Deze is niet langer compatibel met de oudere FedEx "
+"SOAP-API's (die hun eigen inloggegevens hebben)."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_duty_payment__sender
+msgid "Sender"
+msgstr "Afzender"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__prod_environment
+msgid "Set to True if your credentials are certified for production."
+msgstr ""
+"Zet op Waar wanneer je inloggegevens gecertificeerd zijn voor productie."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Shipment %s has been cancelled"
+msgstr "Verzending %s is geannuleerd"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Shipment created into FedEx"
+msgstr "Verzending aangemaakt in Fedex"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "Something went wrong, please try again later"
+msgstr "Er is iets misgegaan, probeer het later nog eens"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_test_country_code__za
+msgid "South Africa"
+msgstr "Zuid-Afrika"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__state
+msgid "State"
+msgstr "Provincie"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__state_or_province_code
+msgid "State or Province Code"
+msgstr "Code staat of provincie"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__state_or_province_code
+msgid ""
+"State or province code of the address. Must be a valid code recognized by "
+"FedEx."
+msgstr ""
+"Staat- of provinciecode van het adres. Moet een geldige code zijn die door "
+"FedEx wordt herkend."
+
+#. module: delivery_fedex_certified
+#: model:ir.model,name:delivery_fedex_certified.model_stock_package_type
+msgid "Stock package type"
+msgstr "Pakkettype"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_1
+msgid "Street Line 1"
+msgstr "Straat 1"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_2
+msgid "Street Line 2"
+msgstr "Straat 2"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_1
+msgid ""
+"Street line 1 of the address. Must be a string with a maximum of 35 "
+"characters."
+msgstr "Straatregel 1 van het adres. Maximaal 35 tekens."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__street_line_2
+msgid ""
+"Street line 2 of the address. Must be a string with a maximum of 35 "
+"characters."
+msgstr "Straatregel 2 van het adres. Maximaal 35 tekens."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account__test_account
+msgid "Test Account"
+msgstr "Testaccount"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__fedex_certified_test_country_code
+msgid "Test Country"
+msgstr "Land test"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_delivery_carrier__support_test_environment
+msgid "Test Environment"
+msgstr "Testomgeving"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_rate_request
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_return_request
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_extra_data_ship_request
+msgid ""
+"The extra data in FedEx is organized like the inside of a json file.\n"
+"This functionality is advanced/technical and should only be used if you know "
+"what you are doing.\n"
+"More info on https://www.developer.fedex.com"
+msgstr ""
+"De extra gegevens in FedEx zijn georganiseerd als een json-bestand.\n"
+"Deze functionaliteit is geavanceerd/technisch en mag alleen worden gebruikt "
+"door bevoegden.\n"
+"Meer info op https://www.developer.fedex.com"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid "Tracking Numbers:"
+msgstr "Traceernummers:"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_service_type__transborder_distribution
+msgid "Transborder distribution"
+msgstr "Grensoverschrijdende distributie"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_delivery_carrier_form_with_provider_fedex
+msgid "Union tax id (EORI/IOSS)"
+msgstr "Union btw-ID (EORI/IOSS)"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_uom_uom__fedex_code
+msgid "UoM Code sent to FedEx"
+msgstr "Code Maateenheid verzonden naar FedEx"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_address_form
+msgid "Validate Address"
+msgstr "Adres valideren"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_pin_validation_form
+msgid "Validate Code"
+msgstr "Code valideren"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_invoice_form
+msgid "Validate Invoice"
+msgstr "Factuur valideren"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__validation_options
+msgid "Validation Option"
+msgstr "Validatie-optie"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__fedex_certified_account_registration_wizard__pin_options__call
+msgid "Voice Call"
+msgstr "Spraakoproep"
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,field_description:delivery_fedex_certified.field_fedex_certified_account_registration_wizard__warning_message
+msgid "Warning Message"
+msgstr "Waarschuwingsmelding"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/delivery_fedex.py:0
+msgid ""
+"Warning(s) from FedEx:\n"
+"%s"
+msgstr ""
+"Waarschuwing(en) van FedEx:\n"
+"%s"
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/wizard/account_registration_wizard.py:0
+msgid ""
+"We are unable to process this request.\n"
+"Please try again later or call FedEx Customer Service and ask for technical "
+"support."
+msgstr ""
+"We konden dit verzoek niet verwerken.\n"
+"Probeer het later opnieuw of bel de klantendienst van FedEx en vraag om "
+"technische ondersteuning."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_email_notifications
+msgid ""
+"When enabled, the customer will receive email notifications from FedEx about "
+"this shipment (when an email address is configured on the customer)"
+msgstr ""
+"Indien ingeschakeld, ontvangt de klant e-mailberichten van FedEx over deze "
+"zending (als er voor de klant een e-mailadres is ingesteld)."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields,help:delivery_fedex_certified.field_delivery_carrier__fedex_certified_override_shipper_vat
+msgid ""
+"Will be provided to Fedex as primary company tax identifier of type "
+"BUSINESS_UNION to put on the generated invoice. Use this when you need to "
+"use an IOSS or EORI number in addition to the national tax number. When not "
+"provided the regular tax id on the company will be used with type "
+"BUSINESS_NATIONAL."
+msgstr ""
+"Wordt aan Fedex verstrekt als primaire bedrijfsbelastingcode van het type "
+"BUSINESS_UNION voor gebruik op de gegenereerde factuur. Gebruik dit als je "
+"naast het nationale belastingnummer ook een IOSS- of EORI-nummer moet "
+"gebruiken. Als dit niet wordt opgegeven, wordt het reguliere belastingnummer "
+"van het bedrijf gebruikt met het type BUSINESS_NATIONAL."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid ""
+"You cannot proceed with the FedEx API until you have fully agreed to the "
+"terms of the FedEx End User Licence Agreement (EULA)."
+msgstr ""
+"Je kunt niet verdergaan met de FedEx-API totdat je volledig akkoord bent "
+"gegaan met de voorwaarden van de FedEx-gebruikersovereenkomst (EULA)."
+
+#. module: delivery_fedex_certified
+#. odoo-python
+#: code:addons/delivery_fedex_certified/models/fedex_request.py:0
+msgid "You must select or register your FedEx account on the carrier first"
+msgstr ""
+"Je moet eerst je FedEx-account bij de vervoerder selecteren of registreren"
+
+#. module: delivery_fedex_certified
+#: model_terms:ir.ui.view,arch_db:delivery_fedex_certified.view_fedex_account_registration_success_form
+msgid ""
+"Your FedEx account has been successfully registered and is ready to use."
+msgstr "Je FedEx-account is succesvol aangemaakt en is klaar voor gebruik."
+
+#. module: delivery_fedex_certified
+#: model:ir.model.fields.selection,name:delivery_fedex_certified.selection__delivery_carrier__fedex_certified_label_file_type__zplii
+msgid "ZPLII"
+msgstr "ZPLII"

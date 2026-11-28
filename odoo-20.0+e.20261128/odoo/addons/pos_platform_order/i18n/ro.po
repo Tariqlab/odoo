@@ -1,0 +1,934 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_platform_order
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:55+0000\n"
+"PO-Revision-Date: 2026-11-21 09:24+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"pos_platform_order/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_platform_order
+#: model:ir.module.module,description:base.module_pos_platform_order
+msgid ""
+"\n"
+"This module integrates the Odoo Point of Sale with various ordering "
+"platforms.\n"
+msgstr ""
+"\n"
+"Acest modul integrează Punctul de vânzare Odoo cu diverse platforme de "
+"comandă.\n"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "<span class=\"o_stat_text text-success\">Entites</span>"
+msgstr "<span class=\"o_stat_text text-success\">Entități</span>"
+
+#. module: pos_platform_order
+#: model:ir.model.constraint,message:pos_platform_order.constraint_platform_order_entity_entity_id_uniq
+msgid "A store with the same external ID already exists for this provider."
+msgstr "Există deja un magazin cu același ID extern pentru acest furnizor."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.xml:0
+msgid "Accept Order"
+msgstr "Acceptă comanda"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__accepted
+msgid "Accepted"
+msgstr "Acceptat"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Accounting"
+msgstr "Contabilitate"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "An unknown error occurred."
+msgstr "A apărut o eroare necunoscută."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__available_categ_ids_domain
+msgid "Available Categ Ids Domain"
+msgstr "Domeniu pentru ID-urile categoriilor disponibile"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__available_categ_ids
+msgid "Available Product Categories"
+msgstr "Categorii de produse disponibile"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_product_product__platform_order_available
+#: model:ir.model.fields,field_description:pos_platform_order.field_product_template__platform_order_available
+msgid "Available for Platform Orders"
+msgstr "Disponibil pentru comenzile de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_cancel_reason
+msgid "Cancellation Reason"
+msgstr "Motivul anulării"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__cancelled
+msgid "Cancelled"
+msgstr "Anulat"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Cannot reject the order as the driver has already arrived."
+msgstr "Comanda nu poate fi respinsă deoarece curierul a ajuns deja."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Cannot update state for orders that are not in the allowed states: %s."
+msgstr ""
+"Starea nu poate fi actualizată pentru comenzile care nu sunt în stările "
+"permise: %s."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__provider_code
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__code
+msgid "Code"
+msgstr "Cod"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__collected
+msgid "Collected"
+msgstr "Ridicată"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_res_company
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__company_id
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__company_id
+msgid "Company"
+msgstr "Companie"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Configuration"
+msgstr "Configurare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__module_id
+msgid "Corresponding Module"
+msgstr "Modul corespondent"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__country_id
+msgid "Country"
+msgstr "Țară"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__country_code
+msgid "Country Code"
+msgstr "Codul tarii"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__create_uid
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__create_uid
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__create_date
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__create_date
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__create_date
+msgid "Created on"
+msgstr "Creat în"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Credentials"
+msgstr "Date autentificare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__currency_id
+msgid "Currency"
+msgstr "Moneda"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__default_payment_method_id
+msgid "Default Payment Method"
+msgstr "Metodă de plată implicită"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__default_pricelist_id
+msgid "Default Price List"
+msgstr "Listă de prețuri implicită"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_provider__sequence
+msgid "Define the display order"
+msgstr "Definiți ordinea de afișare"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__delivered
+msgid "Delivered"
+msgstr "Livrat"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_type__delivery
+msgid "Delivery"
+msgstr "Livrare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__delivery_preset_id
+msgid "Delivery Preset"
+msgstr "Presetare pentru livrare"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Device is offline. Platform order requires an internet connection."
+msgstr ""
+"Dispozitivul este offline. Comenzile de pe platformă necesită o conexiune la "
+"internet."
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_type__dine_in
+msgid "Dine In"
+msgstr "Consumă la fața locului"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__dinein_preset_id
+msgid "Dine-in Preset"
+msgstr "Presetare pentru servire la masă"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_provider__state__disabled
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Disabled"
+msgstr "Dezactivat"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_category__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_payment__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_session__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_product_template__display_name
+#: model:ir.model.fields,field_description:pos_platform_order.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_entity__menu_sync_state__done
+msgid "Done"
+msgstr "Efectuat"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_entity__menu_sync_state__draft
+msgid "Draft"
+msgstr "Ciornă"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__driver_allocated
+msgid "Driver Allocated"
+msgstr "Curier alocat"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__driver_arrived
+msgid "Driver Arrived"
+msgstr "Curier sosit"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_provider__state__enabled
+msgid "Enabled"
+msgstr "Activ"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__external_id
+msgid "External ID"
+msgstr "ID extern"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_entity__external_id
+msgid "External ID used in the provider's system"
+msgstr "ID extern folosit în sistemul furnizorului"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__external_key
+msgid "External Key"
+msgstr "Cheie externă"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_entity__menu_sync_state__failed
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__failed
+msgid "Failed"
+msgstr "Eșuat"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid ""
+"Failed to reject order. Please reject the order manually from the %s "
+"terminal."
+msgstr ""
+"Comanda nu a putut fi respinsă. Respinge manual comanda de la terminalul %s."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.xml:0
+msgid "Food Is Ready"
+msgstr "Mâncarea este gata"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_food_ready
+msgid "Food Ready"
+msgstr "Mâncare gata"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Food is already marked as ready for pickup or delivery."
+msgstr "Mâncarea este deja marcată ca gata pentru ridicare sau livrare."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Food is now marked as ready for pickup or delivery."
+msgstr "Mâncarea este acum marcată ca gata pentru ridicare sau livrare."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Food marked as ready successfully."
+msgstr "Mâncarea a fost marcată ca gata."
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Food ordering provider"
+msgstr "Furnizor de comenzi de mâncare"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+msgid "General"
+msgstr "General"
+
+#. module: pos_platform_order
+#: model:platform.order.provider,name:pos_platform_order.platform_order_provider_gofood
+msgid "GoFood"
+msgstr "GoFood"
+
+#. module: pos_platform_order
+#: model:platform.order.provider,name:pos_platform_order.platform_order_provider_grabfood
+msgid "GrabFood"
+msgstr "GrabFood"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_category__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_payment__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_session__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_product_template__id
+#: model:ir.model.fields,field_description:pos_platform_order.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+msgid "If no categories are selected, all categories will be available."
+msgstr ""
+"Dacă nu selectezi nicio categorie, vor fi disponibile toate categoriile."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_product_product__platform_order_available
+#: model:ir.model.fields,help:pos_platform_order.field_product_template__platform_order_available
+msgid "If this product is available for platform orders."
+msgstr ""
+"Indică dacă acest produs este disponibil pentru comenzile de pe platformă."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/provider_logo.xml:0
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__image_1920
+msgid "Image"
+msgstr "Imagine"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__image_1024
+msgid "Image 1024"
+msgstr "Imagine 1024"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__image_128
+msgid "Image 128"
+msgstr "Imagine 128"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__image_256
+msgid "Image 256"
+msgstr "Imagine 256"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__image_512
+msgid "Image 512"
+msgstr "Imagine 512"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_kanban
+msgid "Install"
+msgstr "Instalare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__module_state
+msgid "Installation State"
+msgstr "Stare Instalare"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_search
+msgid "Installed"
+msgstr "Instalat"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__last_menu_synced
+msgid "Last Menu Synced"
+msgstr "Ultima sincronizare a meniului"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__write_uid
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__write_uid
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__write_uid
+msgid "Last Updated by"
+msgstr "Ultima actualizare făcută de"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__write_date
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__write_date
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualizare pe"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_entity__pricelist_line_ids
+msgid "List of pricelist configurations for this entity."
+msgstr "Lista configurărilor listei de prețuri pentru această entitate."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__menu_sync_state
+msgid "Menu Sync Status"
+msgstr "Starea sincronizării meniului"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__name
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__name
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__name
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_list
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Name"
+msgstr "Nume"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_status__new
+msgid "New"
+msgstr "Nou(ă)"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "New platform order received."
+msgstr "A fost primită o comandă nouă de pe platformă."
+
+#. module: pos_platform_order
+#: model_terms:ir.actions.act_window,help:pos_platform_order.action_platform_order_providers
+msgid "No Platform Order Providers found"
+msgstr "Nu s-au găsit furnizori de comenzi de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_provider__code__none
+msgid "No Provider Set"
+msgstr "Nici un furnizor setat"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+msgid "Ongoing"
+msgstr "În curs de desfășurare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_ref
+msgid "Online Order Reference"
+msgstr "Referința comenzii online"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_pos_category__service_hours_id
+msgid ""
+"Only work for Platform Order. This calendar defines the service hours for "
+"this category."
+msgstr ""
+"Se aplică doar comenzilor de pe platformă. Acest calendar definește "
+"programul de servire pentru această categorie."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Order %s has a total of %s. Are you sure you want to reject it?"
+msgstr "Comanda %s are totalul de %s. Sigur vrei să o respingi?"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_pin
+msgid "Order PIN"
+msgstr "PIN-ul comenzii"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Order Reference: %s"
+msgstr "Referința comenzii: %s"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_status
+msgid "Order Status"
+msgstr "Statusul comenzii"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_type
+msgid "Order Type"
+msgstr "Tipul comenzii"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Order cancelled with reason: %s"
+msgstr "Comandă anulată. Motiv: %s"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Order has been accepted successfully."
+msgstr "Comanda a fost acceptată."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Order has been rejected successfully."
+msgstr "Comanda a fost respinsă."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Order rejected successfully."
+msgstr "Comanda a fost respinsă."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__source
+msgid "Origin"
+msgstr "Origine"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/components/order_display/order_display.xml:0
+msgid "PIN"
+msgstr "Cod PIN"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+msgid "Paid"
+msgstr "Plătit"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__payment_method_id
+msgid "Payment Method"
+msgstr "Metoda de plată"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__platform_order_type__pickup
+msgid "Pickup"
+msgstr "Ridicare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__pickup_preset_id
+msgid "Pickup Preset"
+msgstr "Presetare pentru ridicare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__pos_order__source__platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.product_template_form_view
+msgid "Platform Order"
+msgstr "Comandă de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.actions.act_window,name:pos_platform_order.action_platform_order_entity
+msgid "Platform Order Entities"
+msgstr "Entități de comandă de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_platform_order_entity
+msgid "Platform Order Entity"
+msgstr "Entitate de comandă de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_platform_order_pricelist_line
+msgid "Platform Order Pricelist Line"
+msgstr "Linie de listă de prețuri pentru comenzi de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_printed
+msgid "Platform Order Printed"
+msgstr "Comandă de pe platformă tipărită"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_platform_order_provider
+msgid "Platform Order Provider"
+msgstr "Furnizor de comenzi de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.actions.act_window,name:pos_platform_order.action_platform_order_providers
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_list
+msgid "Platform Order Providers"
+msgstr "Furnizori de comenzi de pe platformă"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.product_pos_category_form_view_inherit
+msgid "Platform Order Settings"
+msgstr "Setări pentru comenzile de pe platformă"
+
+#. module: pos_platform_order
+#: model:ir.ui.menu,name:pos_platform_order.menu_pos_platform_order_root
+msgid "Platform Orders"
+msgstr "Comenzi de pe platformă"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Platform status updated to %s."
+msgstr "Starea platformei a fost actualizată la %s."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__config_id
+msgid "Point of Sale"
+msgstr "Punct de vânzare"
+
+#. module: pos_platform_order
+#: model:ir.module.module,shortdesc:base.module_pos_platform_order
+msgid "Point of Sale - Platform Order Integration"
+msgstr "Punct de vânzare – integrarea comenzilor de pe platforme"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_pos_category
+msgid "Point of Sale Category"
+msgstr "Categorie Punct de vânzare"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configurarea Punctului de Vânzare"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_pos_order
+msgid "Point of Sale Order"
+msgstr "Comandă la punctul de vânzare"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_pos_payment
+msgid "Point of Sale Payment"
+msgstr "Plată POS"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_pos_session
+msgid "Point of Sale Session"
+msgstr "Sesiune Punct de vânzare"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+msgid "Presets"
+msgstr "Presetări"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__pricelist_id
+msgid "Pricelist"
+msgstr "Listă de prețuri"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__pricelist_line_ids
+msgid "Pricelist Lines"
+msgstr "Linii ale listei de prețuri"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_entity__menu_sync_state__processing
+msgid "Processing"
+msgstr "Se procesează"
+
+#. module: pos_platform_order
+#: model:ir.model,name:pos_platform_order.model_product_template
+msgid "Product"
+msgstr "Produs"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__provider_id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_provider_id
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_search
+msgid "Provider"
+msgstr "Furnizor"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_provider_code
+msgid "Provider Code"
+msgstr "Cod furnizor"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_list
+msgid "Provider Entities"
+msgstr "Entități ale furnizorului"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+msgid "Provider Store"
+msgstr "Magazinul furnizorului"
+
+#. module: pos_platform_order
+#: model:ir.ui.menu,name:pos_platform_order.menu_platform_order_providers
+msgid "Providers"
+msgstr "Furnizori"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_entity__menu_sync_state__queuing
+msgid "Queuing"
+msgstr "În așteptare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_pos_order__platform_order_ref
+msgid "Reference of the order in the food ordering platform."
+msgstr "Referința comenzii pe platforma de comenzi de mâncare."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Reject Order"
+msgstr "Respinge comanda"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Reject reason"
+msgstr "Motivul respingerii"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Rejected by user with error: %s"
+msgstr "Respinsă de utilizator cu eroarea: %s"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Review Orders"
+msgstr "Revizuiește comenzile"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/components/order_display/order_display.xml:0
+msgid "Rider"
+msgstr "Curier"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_rider_name
+msgid "Rider Name"
+msgstr "Numele curierului"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__sequence
+msgid "Sequence"
+msgstr "Secvență"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Server Error: Unable to fetch order."
+msgstr "Eroare de server: comanda nu a putut fi preluată."
+
+#. module: pos_platform_order
+#: model:ir.actions.act_window,name:pos_platform_order.action_platform_order_service_hours
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_entity__service_hours_id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_category__service_hours_id
+#: model:ir.ui.menu,name:pos_platform_order.menu_platform_order_service_hours
+msgid "Service Hours"
+msgstr "Program de servire"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.xml:0
+msgid "Set Food Ready"
+msgstr "Marchează mâncarea ca gata"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/platform_order_entity.py:0
+msgid "Shop is closed."
+msgstr "Magazinul este închis."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__state
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_search
+msgid "State"
+msgstr "Stare"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/components/order_display/order_display.xml:0
+msgid "Status"
+msgstr "Stare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_pricelist_line__store_id
+#: model:ir.model.fields,field_description:pos_platform_order.field_pos_order__platform_order_store_id
+msgid "Store"
+msgstr "Magazin"
+
+#. module: pos_platform_order
+#: model:ir.ui.menu,name:pos_platform_order.menu_platform_order_entity
+msgid "Stores"
+msgstr "Magazine"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__support_combo
+msgid "Supports Combo"
+msgstr "Acceptă meniuri combo"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_form
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_entity_list
+msgid "Sync Menu"
+msgstr "Sincronizează meniul"
+
+#. module: pos_platform_order
+#: model:ir.model.fields.selection,name:pos_platform_order.selection__platform_order_provider__state__test
+msgid "Test"
+msgstr "Testează"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_form
+msgid "Test Mode"
+msgstr "Mod testare"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_provider__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"Codul ISO al țării din două caractere.\n"
+"Puteți utiliza acest câmp pentru căutări rapide."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_provider__default_payment_method_id
+msgid "The default payment method to use for this provider."
+msgstr "Metoda de plată implicită pentru acest furnizor."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_provider__default_pricelist_id
+msgid "The default price list to use for this provider."
+msgstr "Lista de prețuri implicită pentru acest furnizor."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/platform_order_provider.py:0
+msgid "The following fields must be filled: %s"
+msgstr "Următoarele câmpuri trebuie completate: %s"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/platform_order_pricelist_line.py:0
+msgid "The pricelist currency must match the store currency."
+msgstr "Moneda listei de prețuri trebuie să fie aceeași cu moneda magazinului."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "The provider '%s' is disabled."
+msgstr "Furnizorul „%s” este dezactivat."
+
+#. module: pos_platform_order
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_entity__provider_code
+#: model:ir.model.fields,help:pos_platform_order.field_platform_order_provider__code
+#: model:ir.model.fields,help:pos_platform_order.field_pos_order__platform_order_provider_code
+msgid "The technical code of this platform order provider."
+msgstr "Codul tehnic al acestui furnizor de comenzi de pe platformă."
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "This delivery order has already been printed automatically."
+msgstr "Această comandă de livrare a fost deja tipărită automat."
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/models/pos_order.js:0
+msgid "Unknown"
+msgstr "Necunoscut"
+
+#. module: pos_platform_order
+#. odoo-javascript
+#: code:addons/pos_platform_order/static/src/app/screens/ticket_screen/ticket_screen.js:0
+#: code:addons/pos_platform_order/static/src/app/services/pos_store.js:0
+msgid "Unknown error"
+msgstr "Eroare necunoscută"
+
+#. module: pos_platform_order
+#. odoo-python
+#: code:addons/pos_platform_order/models/pos_order.py:0
+msgid "Unsupported status update action: %s"
+msgstr "Acțiune neacceptată pentru actualizarea stării: %s"
+
+#. module: pos_platform_order
+#: model:ir.model.fields,field_description:pos_platform_order.field_platform_order_provider__valid_for_seconds
+msgid "Valid for (Seconds)"
+msgstr "Valabil pentru (secunde)"
+
+#. module: pos_platform_order
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_kanban
+#: model_terms:ir.ui.view,arch_db:pos_platform_order.view_platform_order_provider_search
+msgid "provider"
+msgstr "furnizor"

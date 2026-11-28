@@ -1,0 +1,2843 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_fr_reports
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025, 2026.
+# "Manon Rondou (ronm)" <ronm@odoo.com>, 2026.
+# "Cécile Collart (cco)" <cco@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-13 18:33+0000\n"
+"PO-Revision-Date: 2026-11-19 15:33+0000\n"
+"Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
+"l10n_fr_reports/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_fr_reports
+#: model:ir.module.module,description:base.module_l10n_fr_reports
+msgid ""
+"\n"
+"Accounting reports for France\n"
+"================================\n"
+"\n"
+"This module also allows exporting the French vat report and send it to the "
+"DGFiP, an OGA or an expert accountant.\n"
+"\n"
+"It adds a new button \"EDI VAT\" on the French vat report and a new menu "
+"item \"EDI exports\" (below \"Reporting\",\n"
+"in the \"Statement Reports\" section).\n"
+msgstr ""
+"\n"
+"Rapports comptables pour la France\n"
+"================================\n"
+"\n"
+"Ce module permet également d’exporter la déclaration de TVA française et de "
+"l’envoyer à la DGFiP, à un OGA ou à un expert-comptable.\n"
+"\n"
+"Il ajoute un bouton \"EDI TVA\" à la déclaration de TVA française et un "
+"nouveau menu \"Exports EDI\" (sous \"Rapports\",\n"
+"dans la section \"États financiers\").\n"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid ""
+"\n"
+"Form %(form)s:"
+msgstr ""
+"\n"
+"Formulaire %(form)s :"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid ""
+" Please try again.\n"
+"If the error still persists please contact the support."
+msgstr ""
+" Veuillez réessayer.\n"
+"Si l’erreur persiste, veuillez contacter l’assistance."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "%(company)s has an invalid siret: %(siret)s."
+msgstr "%(company)s comporte un SIRET invalide : %(siret)s."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "%(field)s is required on %(model)s"
+msgstr "%(field)s est requis sur %(model)s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "%(missing_fields)s are not set on %(partner)s"
+msgstr "%(missing_fields)s ne sont pas renseignés sur %(partner)s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "%(report_common_name)s_reimbursement"
+msgstr "%(report_common_name)s_reimbursement"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2031_annexes_report_handler
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2031_report_handler
+msgid "2031 Report Handler"
+msgstr "Gestionnaire du rapport 2031"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2031
+msgid "2031-SD - Income tax"
+msgstr "2031-SD - Impôt sur le revenu"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033A
+msgid "2033 A - Simplified Balance Sheet"
+msgstr "2033 A - Bilan simplifié"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_a_report_handler
+msgid "2033 A Report Handler"
+msgstr "Gestionnaire du rapport 2033 A"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033B
+msgid "2033 B - Simplified Profit and Loss"
+msgstr "2033 B - Compte de résultat simplifié"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_b_report_handler
+msgid "2033 B Report Handler"
+msgstr "Gestionnaire du rapport 2033 B"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033C
+msgid "2033 C - Fixed Assets – Depreciation"
+msgstr "2033 C - Immobilisations et amortissements"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033D
+msgid "2033 D - Statement of Provisions, Depreciation & Deficits"
+msgstr "2033 D - Relevé des provisions, amortissements et déficits"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033E
+msgid "2033 E - Added value"
+msgstr "2033 E - Valeur ajoutée"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_e_report_handler
+msgid "2033 E Report Handler"
+msgstr "Gestionnaire du rapport 2033 E"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033F
+msgid "2033 F - Share capital structure"
+msgstr "2033 F - Composition du capital social"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_f_report_handler
+msgid "2033 F Report Handler"
+msgstr "Gestionnaire du rapport 2033 F"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2033G
+msgid "2033 G - Subsidiaries and Investments"
+msgstr "2033 G - Filiales et participations"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_c_report_handler
+msgid "2033-C Fixed Assets – Depreciation – Capital Gains – Capital Losses"
+msgstr "2033-C Immobilisations – Amortissements – Plus-values – Moins-values"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_g_report_handler
+msgid "2033G Subsidiaries and Investments Report Custom Handler"
+msgstr ""
+"Gestionnaire personnalisé du rapport 2033 G relatif aux filiales et "
+"participations"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2065
+msgid "2065-SD - Corporate tax return"
+msgstr "2065-SD - Déclaration d'impôt sur les sociétés"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__send_2069
+msgid "2069 - Tax credits"
+msgstr "2069 - Crédits d'impôt"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2069_rci_report_handler
+msgid "2069 Rci Report Handler"
+msgstr "Gestionnaire du rapport 2069 RCI"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid ""
+"2LI - Tax Claim for Institutional Investors in Intermediate Rental Housing"
+msgstr ""
+"2LI - Demande fiscale pour les investisseurs institutionnels dans le "
+"logement locatif intermédiaire"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid ""
+"<span invisible=\"vat_amount\">\n"
+"                            There is no amount in your Tax report, Odoo will "
+"send an empty declaration (check box \"declaration of nil\" checked)\n"
+"                        </span>\n"
+"                        <span invisible=\"not "
+"has_wrongly_configured_account\">\n"
+"                            Your account is wrongly configured. For the VAT "
+"declaration we need an account number and\n"
+"                            the BIC code.\n"
+"                        </span>\n"
+"                        <span invisible=\"is_vat_due or computed_vat_amount "
+"&gt;= vat_amount\">\n"
+"                            The VAT amount does not match the amount you "
+"want to receive.<br/>\n"
+"                            If you proceed without matching the VAT amount,\n"
+"                            the difference will be carried over to the next "
+"period.\n"
+"                        </span>\n"
+"                        <span invisible=\"not is_vat_due or "
+"computed_vat_amount &gt;= vat_amount\">\n"
+"                            The VAT amount does not match to the amount you "
+"have to pay to the administration.\n"
+"                        </span>"
+msgstr ""
+"<span invisible=\"vat_amount\">\n"
+"                            Aucun montant ne figure dans votre déclaration "
+"de TVA. Odoo enverra une déclaration néant (case \"Déclaration néant\" "
+"cochée)\n"
+"                        </span>\n"
+"                        <span invisible=\"not "
+"has_wrongly_configured_account\">\n"
+"                            Votre compte est mal configuré. Pour la "
+"déclaration de TVA, un numéro de compte et\n"
+"                            un code BIC sont nécessaires.\n"
+"                        </span>\n"
+"                        <span invisible=\"is_vat_due or computed_vat_amount "
+"&gt;= vat_amount\">\n"
+"                            Le montant de TVA ne correspond pas au montant "
+"que vous souhaitez recevoir.<br/>\n"
+"                            Si vous poursuivez sans faire correspondre le "
+"montant de TVA,\n"
+"                            la différence sera reportée sur la période "
+"suivante.\n"
+"                        </span>\n"
+"                        <span invisible=\"not is_vat_due or "
+"computed_vat_amount &gt;= vat_amount\">\n"
+"                            Le montant de TVA ne correspond pas au montant "
+"que vous devez payer à l'administration.\n"
+"                        </span>"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "A bank account is needed to send this VAT return."
+msgstr ""
+"Un compte bancaire est nécessaire pour envoyer cette déclaration de TVA."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "A network error occurred while connecting to ASPOne."
+msgstr "Une erreur réseau est survenue lors de la connexion à ASPOne."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "A validation error occurred: %(error_code)s."
+msgstr "Une erreur de validation est survenue : %(error_code)s."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "APR - Apprenticeship Tax Credit"
+msgstr "APR - Crédit d'impôt apprentissage"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "ART - Artistic Crafts Tax Credit (Métiers d'Art)"
+msgstr "ART - Crédit d'impôt métiers d'art"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_aspone_sso_wizard
+msgid "ASPOne Single Sign-On Wizard"
+msgstr "Assistant d'authentification unique ASPOne"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_document__state__accepted
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__state__accepted
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_search
+msgid "Accepted"
+msgstr "Accepté"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Accepted by %s"
+msgstr "Accepté par %s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Access denied."
+msgstr "Accès refusé."
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Modèle de plan comptable"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_report_async_document
+msgid "Account Report Async Document"
+msgstr "Document asynchrone du rapport de compte"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_report_async_export
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__account_report_async_export_id
+msgid "Account Report Async Export"
+msgstr "Exportation asynchrone du rapport de compte"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Account Representative with missing information"
+msgstr "Représentant comptable dont les informations sont manquantes"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_config_settings__l10n_fr_rounding_difference_loss_account_id
+msgid "Account used for losses from rounding the lines of French tax reports"
+msgstr ""
+"Compte à utiliser pour les écarts (pertes) causés par l'arrondi dans les "
+"rapports de taxe français"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_config_settings__l10n_fr_rounding_difference_profit_account_id
+msgid "Account used for profits from rounding the lines of French tax reports"
+msgstr ""
+"Compte à utiliser pour les écarts (gains) causés par l'arrondi dans les "
+"rapports de taxe français"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_report
+msgid "Accounting Report"
+msgstr "Rapport comptable"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_report_column
+msgid "Accounting Report Column"
+msgstr "Colonne de rapport comptable"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_report_expression
+msgid "Accounting Report Expression"
+msgstr "Expression de rapport comptable"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_return
+msgid "Accounting Return"
+msgstr "Déclaration comptable"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Accounts with DAS2 tags"
+msgstr "Comptes avec étiquettes DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Acquisition Price"
+msgstr "Prix d'acquisition"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_company__l10n_fr_das2_activity
+msgid "Activity"
+msgstr "Activité"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Add DAS2 tags to at least one account."
+msgstr "Ajoutez des étiquettes DAS2 à au moins un compte."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_C_report_handler.py:0
+msgid "Add asset"
+msgstr "Ajouter une immobilisation"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_D_report_handler.py:0
+msgid "Add compensation"
+msgstr "Ajouter une indemnisation"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Add new section"
+msgstr "Ajouter une section"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__is_reimbursement_comment
+msgid "Add reimbursement comment"
+msgstr "Ajouter un commentaire de remboursement"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Add section"
+msgstr "Ajouter une section"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_G_report_handler.py:0
+msgid "Add subsidiary"
+msgstr "Ajouter une filiale"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__address_city
+msgid "Address City"
+msgstr "Ville de l'adresse"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__address_country_code
+msgid "Address Country Code"
+msgstr "Code pays de l'adresse"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__address_street_name
+msgid "Address Street Name"
+msgstr "Rue de l'adresse"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__address_street_name2
+msgid "Address Street Name2"
+msgstr "Complément d'adresse"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__address_zip
+msgid "Address Zip"
+msgstr "Code postal de l'adresse"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__admin_id
+msgid "Admin"
+msgstr "Administrateur"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid ""
+"All the sheets were skipped, please upload a valid file following the "
+"template."
+msgstr ""
+"Toutes les feuilles ont été ignorées. Veuillez importer un fichier valide "
+"conforme au modèle."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_D_report_handler.py:0
+msgid "Amount"
+msgstr "Montant"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Amount of sums paid"
+msgstr "Montant des sommes versées"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "An error has occurred when trying to verify your subscription."
+msgstr "Une erreur s'est produite lors de la vérification de votre abonnement."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "An internal error occurred."
+msgstr "Une erreur interne est survenue."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "An unexpected error occured"
+msgstr "Une erreur inattendue est survenue"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "As other fees"
+msgstr "Au titre des autres honoraires"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "As representation, mission and travel expenses"
+msgstr "Au titre des frais de représentation, de mission et de déplacement"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "As salaries, emoluments and allowances properly speaking"
+msgstr "Au titre des salaires, émoluments et indemnités proprement dits"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Ask Reimbursement"
+msgstr "Demander le remboursement"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Aspone credentials are not configured."
+msgstr "Les identifiants ASPOne ne sont pas configurés."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Asset Nature"
+msgstr "Nature de l'immobilisation"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_vat_report__reimbursement_type__assignment_cessation
+msgid "Assignment, cessation, death, entry into a VAT group"
+msgstr "Cession, cessation, décès, entrée dans un groupe TVA"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "At least one DAS2 beneficiary"
+msgstr "Au moins un bénéficiaire DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "At least one account with DAS2 tags"
+msgstr "Au moins un compte avec des étiquettes DAS2"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__attachment
+msgid "Attachment"
+msgstr "Pièce jointe"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__attachment_name
+msgid "Attachment Name"
+msgstr "Nom de la pièce jointe"
+
+#. module: l10n_fr_reports
+#: model:account.return.type,name:l10n_fr_reports.l10n_fr_audit_return_type
+msgid "Audit (FR)"
+msgstr "Audit (FR)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "BIO - Organic Farming Tax Credit"
+msgstr "BIO - Crédit d'impôt en faveur de l'agriculture biologique"
+
+#. module: l10n_fr_reports
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2031_annexes_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2031_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2033_E_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2033_F_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2033_G_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2033_d_2_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2065_bis_sd_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2065_sd_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2069_rci_balance_column
+#: model:account.report.column,name:l10n_fr_reports.l10n_fr_2069_rci_donations_balance_column
+msgid "Balance"
+msgstr "Solde"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "Balance tax current account (receivable)"
+msgstr "Solde du compte courant fiscal (créance)"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__bank_partner_id
+msgid "Bank Partner"
+msgstr "Banque partenaire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Beneficiary Partner"
+msgstr "Partenaire bénéficiaire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+msgid "Birth City"
+msgstr "Ville de naissance"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+msgid "Birth Country"
+msgstr "Pays de naissance"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_partner__birth_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_users__birth_date
+msgid "Birth Date"
+msgstr "Date de naissance"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_partner__birth_date
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_users__birth_date
+msgid ""
+"Birth Date of the partner (Required for DAS2 beneficiaries that are not "
+"French residents but live in the EU)"
+msgstr ""
+"Date de naissance du partenaire (obligatoire pour les bénéficiaires DAS2 qui "
+"ne résident pas en France mais résident dans l'UE)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+msgid "Birth Postal Code"
+msgstr "Code postal du lieu de naissance"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+msgid "Birth address"
+msgstr "Adresse de naissance"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "CIC - Competitiveness and Employment Tax Credit (CICE)"
+msgstr "CIC - Crédit d'impôt pour la compétitivité et l'emploi (CICE)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "CIR - Research Tax Credit"
+msgstr "CIR - Crédit d'impôt recherche"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid ""
+"COM - Tax Reduction for Productive Investments in Overseas Collectivities "
+"(and New Caledonia)"
+msgstr ""
+"COM - Réduction d'impôt pour investissements productifs dans les "
+"collectivités d'outre-mer (et en Nouvelle-Calédonie)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid ""
+"CPE - Tax Credit on Repayable Advances for Energy Performance Improvement "
+"Works"
+msgstr ""
+"CPE - Crédit d'impôt sur les avances remboursables pour les travaux "
+"d'amélioration de la performance énergétique"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "CRC - Collaborative Research Tax Credit"
+msgstr "CRC - Crédit d'impôt en faveur de la recherche collaborative"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_das2_report_wizard
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_fiscal_declaration_wizard
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Capital Gain"
+msgstr "Plus-value"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "Carryover reimbursement from %(date_from)s to %(date_to)s"
+msgstr "Report du remboursement du %(date_from)s au %(date_to)s"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "City"
+msgstr "Ville"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_res_company
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__company_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__company_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__company_id
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Company"
+msgstr "Entreprise"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_G_report_handler.py:0
+msgid "Company Information"
+msgstr "Informations de l'entreprise"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_aspone_sso_wizard.py:0
+msgid "Company must have SIRET set."
+msgstr "Le SIRET de l'entreprise doit être renseigné."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Company with missing information"
+msgstr "Entreprise dont les informations sont manquantes"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__computed_vat_amount
+msgid "Computed Vat Amount"
+msgstr "Montant calculé de la TVA"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_fiscal_declaration_wizard
+msgid "Configuration"
+msgstr "Configuration"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Consideration Value"
+msgstr "Valeur de la contrepartie"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Contact Person with missing information"
+msgstr "Personne de contact dont les informations sont manquantes"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_fiscal_declaration_wizard
+msgid "Continue in web declaration mode"
+msgstr "Continuer en mode de déclaration en ligne"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_fiscal_declaration__tax_type__is
+msgid "Corporate tax (IS)"
+msgstr "Impôt sur les sociétés (IS)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_aspone_sso_wizard.py:0
+msgid "Could not get Single Sign-On URL."
+msgstr "Impossible d'obtenir l'URL d'authentification unique."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Country Code"
+msgstr "Code pays"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "Create Closing Entry"
+msgstr "Créer une écriture de clôture"
+
+#. module: l10n_fr_reports
+#: model:ir.model,website_form_label:l10n_fr_reports.model_res_partner
+msgid "Create a Customer"
+msgstr "Créer un client"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Create account"
+msgstr "Créer un compte"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__create_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__create_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: l10n_fr_reports
+#: model:account.return.type,name:l10n_fr_reports.das2_return_type
+msgid "DAS2"
+msgstr "DAS2"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_partner__l10n_fr_profession_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_users__l10n_fr_profession_id
+msgid "DAS2 - Profession"
+msgstr "DAS2 - Profession"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_partner__l10n_fr_profession_id
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_users__l10n_fr_profession_id
+msgid "DAS2 - Profession of the partner"
+msgstr "DAS2 - Profession du partenaire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "DAS2 Journal Items"
+msgstr "Écritures comptables DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+#: model:account.report.line,name:l10n_fr_reports.das2_report_line
+#: model:ir.actions.client,name:l10n_fr_reports.action_l10n_fr_das2_report
+#: model:ir.ui.menu,name:l10n_fr_reports.menu_action_l10n_fr_das2_report
+msgid "DAS2 Report"
+msgstr "Rapport DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_das2_report.py:0
+msgid "DAS2 Report %s"
+msgstr "Rapport DAS2 %s"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_das2_report_handler
+msgid "DAS2 Report Custom Handler"
+msgstr "Gestionnaire personnalisé du rapport DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "DAS2 Report Generation"
+msgstr "Génération du rapport DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid ""
+"DAS2 cannot be generated due to missing or misconfigured fields: \n"
+"%s"
+msgstr ""
+"La DAS2 ne peut pas être générée en raison de champs manquants ou mal "
+"configurés : \n"
+"%s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "DAS2 cannot be generated: %s"
+msgstr "La DAS2 ne peut pas être générée : %s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "DETAIL"
+msgstr "DÉTAIL"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__recipient__dgi_edi_tva
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_vat_report__recipient__dgi_edi_tva
+msgid "DGFiP"
+msgstr "DGFiP"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__recipient__dgi_edi_tdfc
+msgid "DGFiP (TDFC)"
+msgstr "DGFiP (TDFC)"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__reimbursement_date
+msgid "Date"
+msgstr "Date"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__date_from
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__date_from
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__date_from
+msgid "Date From"
+msgstr "Date de début"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__date_to
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__date_to
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__date_to
+msgid "Date To"
+msgstr "Date de fin"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_column__figure_type__datetime_year
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_expression__figure_type__datetime_year
+msgid "Datetime Year"
+msgstr "Année de la date et de l'heure"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_fiscal_declaration__special_circ__dcd
+msgid "Death"
+msgstr "Décès"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__declaration_uid
+msgid "Declaration Uid"
+msgstr "UID de déclaration"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Default contact person with missing information"
+msgstr "Personne de contact par défaut dont les informations sont manquantes"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__deposit_uid
+msgid "Deposit Uid"
+msgstr "UID de dépôt"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_chart_template__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_general_ledger_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_column__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_expression__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_return__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_balance_sheet_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_das2_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_fec_export_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2031_annexes_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2031_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_a_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_b_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_c_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_d_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_e_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_f_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_g_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2065_sd_bis_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2065_sd_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2069_rci_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_fiscal_declaration_handler__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__document_ids
+msgid "Document"
+msgstr "Document"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Donation Amount"
+msgstr "Montant du don"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_import_fiscal_declaration_form
+msgid "Download Template"
+msgstr "Télécharger le modèle"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "Download XML"
+msgstr "Télécharger le fichier XML"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "EDI DAS2"
+msgstr "EDI DAS2"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__recipient__dgi_edi_part
+msgid "EDI PART"
+msgstr "EDI PART"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+#: code:addons/l10n_fr_reports/models/tax_report.py:0
+msgid "EDI VAT"
+msgstr "EDI TVA"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.l10n_fr_reports_account_return_kanban_view
+msgid "EDI export"
+msgstr "Export EDI"
+
+#. module: l10n_fr_reports
+#: model:ir.actions.act_window,name:l10n_fr_reports.action_account_report_async_export
+#: model:ir.ui.menu,name:l10n_fr_reports.menu_action_account_report_async_export
+msgid "EDI exports"
+msgstr "Exports EDI"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "EOM - Tax Credit for Music Publishers"
+msgstr "EOM - Crédit d'impôt en faveur des éditeurs d'œuvres musicales"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Email"
+msgstr "E-mail"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_das2_report.py:0
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_fiscal_declaration_wizard.py:0
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid ""
+"Error occurred while sending the report to the government : '%(response)s'"
+msgstr "Erreur lors de l'envoi du rapport à l'administration : '%(response)s'"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Establishment"
+msgstr "Établissement"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__recipient__cec_edi_tva
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_vat_report__recipient__cec_edi_tva
+msgid "Expert Accountant"
+msgstr "Expert Comptable"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__express_mention_reason
+msgid "Express Mention Reason"
+msgstr "Motif de mention expresse"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Express mention"
+msgstr "Mention expresse"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/fec_report.py:0
+msgid "FEC"
+msgstr "FEC"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Failed to retrieve INSEE codes: %s"
+msgstr "Échec de la récupération des codes INSEE : %s"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_fec_export_wizard
+msgid "Fichier Echange Informatise"
+msgstr "Fichier Échange Informatisé"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_column__figure_type
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_expression__figure_type
+msgid "Figure Type"
+msgstr "Type de chiffre"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__data
+msgid "File"
+msgstr "Fichier"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__filename
+msgid "File Name"
+msgstr "Nom du fichier"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_vat_report__reimbursement_type__first_asking
+msgid "First asking"
+msgstr "Première demande"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Firstname"
+msgstr "Prénom"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+#: model:ir.actions.client,name:l10n_fr_reports.action_account_report_l10n_fr_fiscal_declaration
+#: model:ir.actions.client,name:l10n_fr_reports.action_fiscal_declaration_menu_router
+#: model:ir.ui.menu,name:l10n_fr_reports.menu_action_account_report_l10n_fr_fiscal_declaration
+msgid "Fiscal Declaration"
+msgstr "Déclaration fiscale"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_fiscal_declaration_wizard.py:0
+msgid "Fiscal Declaration %s"
+msgstr "Déclaration fiscale %s"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_fiscal_declaration_handler
+msgid "Fiscal Declaration Report Handler"
+msgstr "Gestionnaire de la déclaration fiscale"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid ""
+"Fiscal Declaration cannot be generated due to missing fields on linked "
+"partners: \n"
+"%(missing_fields)s"
+msgstr ""
+"La déclaration fiscale ne peut pas être générée en raison de champs "
+"manquants sur les partenaires associés : \n"
+"%(missing_fields)s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid ""
+"Fiscal Declaration cannot be generated: \n"
+"\n"
+"[%(missing_fields)s] fields are missing or are misconfigured"
+msgstr ""
+"La déclaration fiscale ne peut pas être générée : \n"
+"\n"
+"Les champs [%(missing_fields)s] sont manquants ou mal configurés"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "Fiscal_Declaration"
+msgstr "Fiscal_Declaration"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "For SARLs"
+msgstr "Pour les SARL"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid ""
+"For the period %(date_from)s to %(date_to)s, a duplicate declaration exist."
+msgstr ""
+"Pour la période du %(date_from)s au %(date_to)s, une déclaration en double "
+"existe."
+
+#. module: l10n_fr_reports
+#: model:ir.module.module,shortdesc:base.module_l10n_fr_reports
+msgid "France - Accounting Reports"
+msgstr "France - Rapports comptables"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_balance_sheet_report_handler
+msgid "French Balance Sheet Custom Handler"
+msgstr "Gestionnaire personnalisé du bilan français"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_report_handler
+msgid "French Report Custom Handler"
+msgstr "Gestionnaire personnalisé du rapport français"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Function"
+msgstr "Fonction"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "GDPR Contact"
+msgstr "Contact RGPD"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__gdpr_contact_email
+msgid "Gdpr Contact Email"
+msgstr "E-mail du contact RGPD"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__gdpr_contact_firstname
+msgid "Gdpr Contact Firstname"
+msgstr "Prénom du contact RGPD"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__gdpr_contact_function
+msgid "Gdpr Contact Function"
+msgstr "Fonction du contact RGPD"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__gdpr_contact_name
+msgid "Gdpr Contact Name"
+msgstr "Nom du contact RGPD"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__gdpr_contact_phone
+msgid "Gdpr Contact Phone"
+msgstr "Téléphone du contact RGPD"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid ""
+"HVE - Tax Credit for Agricultural Businesses with High Environmental Value "
+"(HVE) Certification"
+msgstr ""
+"HVE - Crédit d'impôt en faveur des exploitations agricoles certifiées Haute "
+"Valeur Environnementale (HVE)"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2033_d_report_handler
+msgid "Handler of the 2033 D report"
+msgstr "Gestionnaire du rapport 2033 D"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2065_sd_report_handler
+msgid "Handler of the 2065-SD report"
+msgstr "Gestionnaire du rapport 2065-SD"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_2065_sd_bis_report_handler
+msgid "Handler of the 2065-bis-SD report"
+msgstr "Gestionnaire du rapport 2065-bis-SD"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__has_wrongly_configured_account
+msgid "Has Wrongly Configured Account"
+msgstr "Compte mal configuré"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_chart_template__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_general_ledger_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_column__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_expression__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_return__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_balance_sheet_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_das2_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_fec_export_wizard__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2031_annexes_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2031_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_a_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_b_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_c_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_d_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_e_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_f_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2033_g_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2065_sd_bis_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2065_sd_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_2069_rci_report_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_fiscal_declaration_handler__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_config_settings__id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_import_fiscal_declaration_form
+msgid ""
+"If you do not have the template, download it, fill it out, and upload it."
+msgstr ""
+"Si vous ne disposez pas du modèle, téléchargez-le, remplissez-le et importez-"
+"le."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "Import Datas"
+msgstr "Importer les données"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_import_fiscal_declaration_form
+msgid "Import Fiscal Declaration"
+msgstr "Importer une déclaration fiscale"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_import_fiscal_declaration
+msgid "Import Fiscal Declaration Wizard"
+msgstr "Assistant d'importation d'une déclaration fiscale"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid "Import completed"
+msgstr "Importation terminée"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_fiscal_declaration__tax_type__ir
+msgid "Income tax (IR)"
+msgstr "Impôt sur le revenu (IR)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+msgid "Individual infos"
+msgstr "Informations personnelles"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Intermediate Partner"
+msgstr "Partenaire intermédiaire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid "Invalid XLSX file (in worksheet %s) , follow the given template"
+msgstr ""
+"Fichier XLSX non valide (dans la feuille %s), respectez le modèle fourni"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__is_accounting_firm_foreign
+msgid "Is Accounting Firm Foreign"
+msgstr "Le cabinet comptable est-il étranger"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__is_vat_due
+msgid "Is Vat Due"
+msgstr "TVA due"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "It seems you're trying to"
+msgstr "Il semble que vous essayez"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_company__l10n_fr_aspone_sso_client_id
+msgid "L10N Fr Aspone Sso Client"
+msgstr "Client SSO ASPOne L10N Fr"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_company__l10n_fr_fiscal_regime
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_config_settings__l10n_fr_fiscal_regime
+msgid "L10N Fr Fiscal Regime"
+msgstr "Régime fiscal L10N Fr"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_return__l10n_fr_reports_export
+msgid "L10N Fr Reports Export"
+msgstr "Export des rapports L10N Fr"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_D_report_handler.py:0
+msgid "Label"
+msgstr "Libellé"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__write_uid
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__write_uid
+msgid "Last Updated by"
+msgstr "Dernière mise à jour par"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__write_date
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__write_date
+msgid "Last Updated on"
+msgstr "Dernière mise à jour le"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Lastname"
+msgstr "Nom de famille"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Lump-sum compensation"
+msgstr "Indemnité forfaitaire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "MAI - Master Restaurateur Tax Credit"
+msgstr "MAI - Crédit d'impôt maître restaurateur"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Manager Status"
+msgstr "Statut du dirigeant"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__message
+msgid "Message"
+msgstr "Message"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Missing account representative data"
+msgstr "Données manquantes du représentant comptable"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Missing contact person data"
+msgstr "Données manquantes de la personne de contact"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Missing informations on the Company"
+msgstr "Informations manquantes sur l'entreprise"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "Missing partner data"
+msgstr "Données manquantes du partenaire"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__state__mixed
+msgid "Mixed"
+msgstr "Mélangé"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_aspone_sso_wizard__subscriber_title__mr
+msgid "Mr"
+msgstr "M."
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_aspone_sso_wizard__subscriber_title__ms
+msgid "Ms./Mrs."
+msgstr "Mme"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "NIC"
+msgstr "NIC"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__name
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__name
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Name"
+msgstr "Nom"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__nic
+msgid "Nic"
+msgstr "NIC"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid ""
+"No closing entry was found. Please create one it before sending your report."
+msgstr ""
+"Aucune écriture de clôture n'a été trouvée. Veuillez en créer une avant "
+"d'envoyer votre déclaration."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "No interchange was found for this deposit."
+msgstr "Aucun échange n'a été trouvé pour ce dépôt."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid ""
+"No provider reaches the DAS2 reporting threshold: there is nothing to "
+"declare. Make sure the vendor bills are posted on accounts with DAS2 tags "
+"and that their partners have a profession."
+msgstr ""
+"Aucun prestataire n'atteint le seuil de déclaration DAS2 : il n'y a rien à "
+"déclarer. Assurez-vous que les factures fournisseurs sont comptabilisées sur "
+"des comptes avec des étiquettes DAS2 et que les partenaires ont une "
+"profession renseignée."
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__res_company__l10n_fr_fiscal_regime__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_fiscal_declaration__special_circ__nor
+msgid "Not applicable"
+msgstr "Sans objet"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Number of Shares"
+msgstr "Nombre de parts"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__recipient__oga_edi_tva
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_vat_report__recipient__oga_edi_tva
+msgid "OGA"
+msgstr "OGA"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "One or more fields are missing."
+msgstr "Un ou plusieurs champs sont manquants."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_das2_report_wizard
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_fiscal_declaration_wizard
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Options"
+msgstr "Options"
+
+#. module: l10n_fr_reports
+#: model:account.report.line,name:l10n_fr_reports.account_financial_report_line_fr_cdrc16_2024
+msgid "Other expenses"
+msgstr "Autres charges"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_vat_report__reimbursement_type__others
+msgid "Others"
+msgstr "Autres"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_F_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2033_G_report_handler.py:0
+msgid "Ownership Percentage"
+msgstr "Pourcentage de détention"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "PTR - Enhanced Zero-Interest Loan Tax Credit (PTZ+)"
+msgstr "PTR - Crédit d'impôt prêt à taux zéro renforcé (PTZ+)"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid ""
+"PTZ - Tax Credit for First-Time Home Ownership (Standard Zero-Interest Loan)"
+msgstr ""
+"PTZ - Crédit d'impôt prêt à taux zéro pour la première accession à la "
+"propriété"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__partial_amount
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Partial amount"
+msgstr "Montant partiel"
+
+#. module: l10n_fr_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+#: code:addons/l10n_fr_reports/static/src/components/das2_report/line_name/das2_line_name.xml:0
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__company_partner_id
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_partner_das2_required_partner_fields
+msgid "Partner with missing information for DAS2"
+msgstr "Partenaire avec informations manquantes pour la DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Partners with missing information"
+msgstr "Partenaires dont les informations sont manquantes"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Payment Date"
+msgstr "Date de paiement"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Pending / Sent to %s"
+msgstr "En attente / Envoyé à %s"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Phone"
+msgstr "Téléphone"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid ""
+"Please fill in the information needed to create a Single Sign-On account on "
+"ASPOne"
+msgstr ""
+"Veuillez renseigner les informations nécessaires pour créer un compte "
+"d'authentification unique sur ASPOne"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid "Please upload a file."
+msgstr "Veuillez importer un fichier."
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__contact_person
+msgid "Point of Contact"
+msgstr "Personne de contact"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_account_general_ledger_report_handler
+msgid "Polish JPK KR PD Custom Handler"
+msgstr "Gestionnaire personnalisé JPK KR PD polonais"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_form
+msgid "Process now"
+msgstr "Traiter maintenant"
+
+#. module: l10n_fr_reports
+#: model:ir.actions.server,name:l10n_fr_reports.ir_cron_l10n_fr_reports_ir_actions_server
+msgid "Process the pending async exports"
+msgstr "Traiter les exports asynchrones en attente"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_res_partner_profession__name
+msgid "Profession"
+msgstr "Profession"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_res_partner_profession
+msgid "Profession for French partners"
+msgstr "Profession des partenaires français"
+
+#. module: l10n_fr_reports
+#: model:ir.actions.client,name:l10n_fr_reports.account_financial_report_l10n_fr_cdr_action
+msgid "Profit and loss account"
+msgstr "Compte de résultat"
+
+#. module: l10n_fr_reports
+#: model:ir.actions.client,name:l10n_fr_reports.account_financial_report_l10n_fr_cdr_asso_action
+msgid "Profit and loss account associations"
+msgstr "Associations du compte de résultat"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_fiscal_declaration__special_circ__dpr
+msgid "Provisional declaration"
+msgstr "Déclaration provisoire"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__l10n_fr_rof_type
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_company__l10n_fr_rof_type
+msgid "ROF"
+msgstr "ROF"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__recipient
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__recipient
+msgid "Recipient"
+msgstr "Destinataire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Refunds"
+msgstr "Remboursements"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.res_config_settings_view_form
+msgid "Regime"
+msgstr "Régime"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__reimbursement_comment
+msgid "Reimbursement Comment"
+msgstr "Commentaire sur le remboursement"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__reimbursement_type
+msgid "Reimbursement type"
+msgstr "Type de remboursement"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_document__state__rejected
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__state__rejected
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_search
+msgid "Rejected"
+msgstr "Rejeté"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Rejected by %s"
+msgstr "Rejeté par %s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Remuneration paid to each partner during the tax period"
+msgstr "Rémunération versée à chaque associé au cours de la période fiscale"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2065_bis_SD_report_handler.py:0
+msgid "Remuneration year"
+msgstr "Année de rémunération"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__report_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_import_fiscal_declaration__report_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__report_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__report_id
+msgid "Report"
+msgstr "Rapport"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__report_async_document_ids
+msgid "Report Async Document"
+msgstr "Document de rapport asynchrone"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_fiscal_declaration_wizard
+msgid "Report to send"
+msgstr "Rapport à envoyer"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_tree
+msgid "Reports"
+msgstr "Rapports"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__return_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__return_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__return_id
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__return_id
+msgid "Return"
+msgstr "Déclaration"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Revalued Value"
+msgstr "Valeur réévaluée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Review partners having missing information."
+msgstr "Vérifiez les partenaires dont les informations sont manquantes."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid ""
+"Review partners having missing information. For addresses, simply enter ' / "
+"' for non-address required fields."
+msgstr ""
+"Vérifiez les partenaires dont les informations sont manquantes. Pour les "
+"adresses, saisissez simplement '/' dans les champs non obligatoires."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Review the Account Representative's missing information."
+msgstr "Vérifiez les informations manquantes du représentant comptable."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Review the Contact Person's missing information."
+msgstr "Vérifiez les informations manquantes de la personne de contact."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid "Review the company's missing information."
+msgstr "Vérifiez les informations manquantes de l'entreprise."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_return.py:0
+msgid ""
+"Review the company's missing information. Make sure that both the address "
+"and company registry are accurately completed."
+msgstr ""
+"Vérifiez les informations manquantes de l'entreprise. Assurez-vous que "
+"l'adresse et l'immatriculation de l'entreprise sont correctement renseignées."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "SIREN"
+msgstr "SIREN"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_das2_report_wizard
+msgid "Send DAS2 Report"
+msgstr "Envoyer le rapport DAS2"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_send_das2_report
+msgid "Send DAS2 Report Wizard"
+msgstr "Assistant d'envoi du rapport DAS2"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.send_fiscal_declaration_wizard
+msgid "Send Fiscal Declaration"
+msgstr "Envoyer la déclaration fiscale"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_send_fiscal_declaration
+msgid "Send Fiscal Declaration Wizard"
+msgstr "Assistant d'envoi de la déclaration fiscale"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Send VAT"
+msgstr "Envoyer la TVA"
+
+#. module: l10n_fr_reports
+#: model:ir.model,name:l10n_fr_reports.model_l10n_fr_reports_send_vat_report
+msgid "Send VAT Report Wizard"
+msgstr "Wizard d'envoi du rapport de TVA"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_document__state__sent
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__state__sent
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_search
+msgid "Sent"
+msgstr "Envoyé"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Share Capital Gains"
+msgstr "Quote-part des plus-values"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Share Non-Professional Profit/Loss"
+msgstr "Quote-part du résultat non professionnel"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Share Professional Profit/Loss"
+msgstr "Quote-part du résultat professionnel"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2031_annexes_report_handler.py:0
+msgid "Share Profit/Loss"
+msgstr "Quote-part du résultat"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__show_express_mention
+msgid "Show Express Mention"
+msgstr "Afficher la mention express"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__res_company__l10n_fr_fiscal_regime__simplified
+msgid "Simplified"
+msgstr "Simplifié"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_aspone_sso_wizard.py:0
+msgid "Single Sign-On ASPOne Account Creation"
+msgstr "Création d'un compte ASPOne avec authentification unique"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__siren
+msgid "Siren"
+msgstr "SIREN"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__state
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_export__state
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_search
+msgid "State"
+msgstr "Etat"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__step_1_logs
+msgid "Step 1 Logs"
+msgstr "Journaux de l'étape 1"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_account_report_async_document__step_2_logs
+msgid "Step 2 Logs"
+msgstr "Journaux de l'étape 2"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Street"
+msgstr "Rue"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Street 2"
+msgstr "Complément d'adresse"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Subscriber"
+msgstr "Souscripteur"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__subscriber_email
+msgid "Subscriber Email"
+msgstr "E-mail du souscripteur"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__subscriber_firstname
+msgid "Subscriber Firstname"
+msgstr "Prénom du souscripteur"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__subscriber_name
+msgid "Subscriber Name"
+msgstr "Nom du souscripteur"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__subscriber_phone
+msgid "Subscriber Phone"
+msgstr "Téléphone du souscripteur"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__subscriber_title
+msgid "Subscriber Title"
+msgstr "Civilité du souscripteur"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Subscriber title must be 'MS' or 'MR'."
+msgstr "La civilité du souscripteur doit être 'MS' ou 'MR'."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/tax_report.py:0
+msgid ""
+"Sum of field 08+09+9B+10+11+T1->T7 is not equal to sum of field "
+"A1+A2+A3+B2+B3+B4"
+msgstr ""
+"La somme des champs 08+09+9B+10+11+T1->T7 n'est pas égale à la somme des "
+"champs A1+A2+A3+B2+B3+B4"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "TZM - Tax Reduction for the Zero-Interest Mobility Loan"
+msgstr "TZM - Réduction d'impôt pour le prêt à taux zéro mobilité"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Tax Credit"
+msgstr "Crédit d'impôt"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_2069_rci_report_handler.py:0
+msgid "Tax Credit Value"
+msgstr "Montant du crédit d'impôt"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Tax Report Error: %s"
+msgstr "Tax Report Erreur: %s"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_config_settings__l10n_fr_rounding_difference_loss_account_id
+msgid "Tax Rounding Loss Account"
+msgstr "Compte de pertes d'arrondi TVA"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_config_settings__l10n_fr_rounding_difference_profit_account_id
+msgid "Tax Rounding Profit Account"
+msgstr "Compte de gains d'arrondi TVA"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.res_config_settings_view_form
+msgid "Tax closing rounding differences:"
+msgstr "Différences d'arrondi sur la cloture fiscale"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__l10n_fr_rof_type
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_company__l10n_fr_rof_type
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_config_settings__l10n_fr_rof_type
+msgid "Tax obligation reference"
+msgstr "Référence d'obligation fiscale"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "TaxReport_%(date_from)s"
+msgstr "TaxReport_%(date_from)s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "TaxReport_%(date_from)s-%(date_to)s"
+msgstr "TaxReport_%(date_from)s-%(date_to)s"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Technical Contact"
+msgstr "Contact technique"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__technical_contact_email
+msgid "Technical Contact Email"
+msgstr "E-mail du contact technique"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__technical_contact_name
+msgid "Technical Contact Name"
+msgstr "Nom du contact technique"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_aspone_sso_wizard__technical_contact_phone
+msgid "Technical Contact Phone"
+msgstr "Téléphone du contact technique"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "The DAS2 report can only be generated for a full fiscal year."
+msgstr ""
+"Le rapport DAS2 ne peut être généré que pour un exercice fiscal complet."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The INSEE code could not be found for the given commune / country."
+msgstr "Le code INSEE est introuvable pour la commune ou le pays indiqué."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid ""
+"The chosen bank account needs to have a BIC and an account number set up."
+msgstr ""
+"Le compte bancaire sélectionné doit comporter un code BIC et un numéro de "
+"compte."
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_res_company__l10n_fr_das2_activity
+msgid "The company's main activity. Used in the DAS2 report"
+msgstr "L'activité principale de l'entreprise. Utilisée dans le rapport DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The debtor's identifier is missing."
+msgstr "L'identifiant du débiteur est manquant."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "The document %(document_name)s has been submitted to ASPOne."
+msgstr "Le document %(document_name)s a été transmis à ASPOne."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The document %(document_name)s was accepted by ASPOne."
+msgstr "Le document %(document_name)s a été accepté par ASPOne."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The document %(document_name)s was rejected by ASPOne."
+msgstr "Le document %(document_name)s a été rejeté par ASPOne."
+
+#. module: l10n_fr_reports
+#. odoo-javascript
+#: code:addons/l10n_fr_reports/static/src/components/tax_report/warnings.xml:0
+msgid "The following controls failed:"
+msgstr "Les contrôles suivants ont échoué:"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The model provided for the INSEE lookup is not valid."
+msgstr "Le modèle fourni pour la recherche INSEE n'est pas valide."
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,help:l10n_fr_reports.field_l10n_fr_send_das2_report__contact_person
+msgid "The person to contact regarding the DAS2 report"
+msgstr "La personne à contacter au sujet du rapport DAS2"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The report has been fully processed by the recipient"
+msgstr "Le rapport a été entièrement traité par le bénéficiaire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The report has been rejected"
+msgstr "Le rapport a été rejeté"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The root of your XML file is invalid."
+msgstr "La racine de votre fichier XML est invalide."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "The selected bank account should have an IBAN and a bic code."
+msgstr "Le compte bancaire sélectionné doit comporter un IBAN et un code BIC."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/fec_report.py:0
+msgid "The start date must be inferior to the end date."
+msgstr "La date de début doit être antérieure à la date de fin."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The syntax of your XML file is invalid."
+msgstr "La syntaxe de votre fichier XML est invalide."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "The tax report is empty."
+msgstr "Le rapport de taxes est vide."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "The test attribute is missing in your XML file."
+msgstr "L'attribut de test est manquant dans votre fichier XML."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid ""
+"The value (%(external_value)s) entered for line: %(line_code)s doesn't have "
+"the valid format"
+msgstr ""
+"La valeur (%(external_value)s) saisie pour la ligne %(line_code)s n'a pas le "
+"format valide"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_das2_report.py:0
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "The xml file generated contains an invalid character: '%s'"
+msgstr "Le fichier xml généré contient un caractère invalide: '%s'"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "There was an unexpected error during the validation of the XML file."
+msgstr ""
+"Une erreur inattendue s'est produite lors de la validation du fichier XML."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "This declaration is unknown from Odoo."
+msgstr "Cette déclaration est inconnue d'Odoo."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "This deposit is unknown from Odoo."
+msgstr "Ce dépôt est inconnu d'Odoo."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_form
+msgid "This export will be processed asynchronously"
+msgstr "Cet export sera traité de manière asynchrone"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid ""
+"This line should be a reference to an existing record, just put the id of "
+"that record"
+msgstr ""
+"Cette ligne doit faire référence à un enregistrement existant ; indiquez "
+"simplement l'identifiant de cet enregistrement"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Title"
+msgstr "Titre"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_document__state__to_send
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__account_report_async_export__state__to_send
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_search
+msgid "To send"
+msgstr "A envoyer"
+
+#. module: l10n_fr_reports
+#: model:account.report.column,name:l10n_fr_reports.das2_report_total
+msgid "Total"
+msgstr "Total"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields.selection,name:l10n_fr_reports.selection__l10n_fr_reports_send_fiscal_declaration__special_circ__css
+msgid "Transfer or termination"
+msgstr "Transfert ou cessation"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__special_circ
+msgid "Transfer/cessation of business or special circumstances"
+msgstr "Cession/cessation d'activité ou circonstances particulières"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_fiscal_declaration__tax_type
+msgid "Type of tax"
+msgstr "Type d'impôt"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid ""
+"Unexpected result: the interchange should contain at most one declarationId."
+msgstr ""
+"Résultat inattendu : l'échange devrait contenir au plus un declarationId."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Unexpected result: the response should contain an interchange."
+msgstr "Résultat inattendu : la réponse devrait contenir un échange."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "Update %(model)s"
+msgstr "Mettre à jour %(model)s"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Update account representative"
+msgstr "Mettre à jour le représentant comptable"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Update company information"
+msgstr "Mettre à jour les informations de l'entreprise"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Update contact person"
+msgstr "Mettre à jour la personne de contact"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "Update partners"
+msgstr "Mettre à jour les partenaires"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "Update vendors"
+msgstr "Mettre à jour les fournisseurs"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_import_fiscal_declaration_form
+msgid "Upload"
+msgstr "Importer"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__use_partial_amount
+msgid "Use Partial Amount"
+msgstr "Utiliser un montant partiel"
+
+#. module: l10n_fr_reports
+#: model:account.return.type,name:l10n_fr_reports.vat_return_type
+msgid "VAT"
+msgstr "TVA"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "VAT Credit"
+msgstr "Crédit de TVA"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "VAT Due"
+msgstr "TVA due"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_res_config_settings__l10n_fr_rof_type
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.res_config_settings_view_form
+msgid "VAT ROF"
+msgstr "ROF TVA"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_account_report_async_export_form
+msgid "VAT Report"
+msgstr "Rapport de TVA"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "VAT receivable"
+msgstr "TVA recevable"
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_reports_send_vat_report__vat_amount
+msgid "Vat Amount"
+msgstr "Montant de la TVA"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Warning, the report has not been fully processed by the recipient yet"
+msgstr ""
+"Attention, le rapport n'a pas encore été entièrement traité par le "
+"destinataire"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid "Write 1 if true, 0 otherwise"
+msgstr "Saisissez 1 si vrai, 0 sinon"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Write your express mention here..."
+msgstr "Saisissez votre mention expresse ici..."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "Write your reimbursement comment here..."
+msgstr "Saisissez votre commentaire de remboursement ici..."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Wrong procedure value provided."
+msgstr "Valeur de procédure fournie incorrecte."
+
+#. module: l10n_fr_reports
+#: model:ir.model.fields,field_description:l10n_fr_reports.field_l10n_fr_send_das2_report__year
+msgid "Year"
+msgstr "Année"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_send_vat_report.py:0
+msgid "You can't set an amount with a negative value or a value set to 0."
+msgstr ""
+"Vous ne pouvez pas définir un montant dont la valeur est négative ou égale à "
+"0."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/fec_report.py:0
+msgid "You could not set the start date or the end date in the future."
+msgstr "Vous ne pouvez pas utiliser une date de début ou de fin dans le futur."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "You do not have an Odoo enterprise subscription."
+msgstr "Vous n'avez pas d'abonnement Odoo enterprise."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/tax_report.py:0
+msgid ""
+"You need to complete the tax closing process for this period before "
+"submitting the report to the French administration."
+msgstr ""
+"Terminez le processus de clôture fiscale pour cette période afin de "
+"soumettre le rapport à l'administration française."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Your SIRET number is missing."
+msgstr "Votre numéro SIRET est manquant."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid ""
+"Your accounting firm is not located in France so it has no SIRET:\n"
+"                        the declaration will be sent with your company as "
+"writer (Rédacteur)."
+msgstr ""
+"Votre cabinet comptable n'est pas situé en France et ne possède donc pas de "
+"numéro SIRET :\n"
+"                        la déclaration sera envoyée avec votre société en "
+"tant que rédacteur."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Your database is not used for a production environment."
+msgstr ""
+"Votre base de données n'est pas utilisée dans un environnement de production."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Your database is not yet activated."
+msgstr "Votre base de données n'est pas encore activée."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/account_report_async_document.py:0
+msgid "Your database uuid does not exist"
+msgstr "L'identifiant de votre base de données n'existe pas."
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.aspone_sso_wizard_form
+msgid "Zip"
+msgstr "Code postal"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "a point of contact is not set"
+msgstr "aucune personne de contact n'est renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "account representative SIRET is not set"
+msgstr "le SIRET du représentant comptable n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "account representative city is not set"
+msgstr "la ville du représentant comptable n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "account representative country is not set"
+msgstr "le pays du représentant comptable n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "account representative street address is not set"
+msgstr "l'adresse du représentant comptable n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "account representative zip code is not set"
+msgstr "le code postal du représentant comptable n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "by"
+msgstr "par"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "city"
+msgstr "ville"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company APE code is not set"
+msgstr "le code APE de l'entreprise n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company DAS2 activity is not set"
+msgstr "l'activité DAS2 de l'entreprise n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "company ID"
+msgstr "identifiant de l'entreprise"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company SIRET is not set"
+msgstr "le SIRET de l'entreprise n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company city is not set"
+msgstr "la ville de l'entreprise n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company country is not set"
+msgstr "le pays de l'entreprise n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company street address is not set"
+msgstr "l'adresse de l'entreprise n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "company zip code is not set"
+msgstr "le code postal de l'entreprise n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "country"
+msgstr "pays"
+
+#. module: l10n_fr_reports
+#. odoo-javascript
+#: code:addons/l10n_fr_reports/static/src/components/fiscal_declaration/2033_D/line_name.xml:0
+msgid "f"
+msgstr "f"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "more money than the amount due"
+msgstr "plus d'argent que le montant dû"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid ""
+"no vendor reaches the DAS2 reporting threshold of %s€, there is nothing to "
+"declare"
+msgstr ""
+"aucun fournisseur n'atteint le seuil de déclaration DAS2 de %s €, il n'y a "
+"rien à déclarer"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' SIRET is not set"
+msgstr "le SIRET du partenaire '%s' n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' birth date is required for EU non-French residents"
+msgstr ""
+"la date de naissance du partenaire '%s' est obligatoire pour les résidents "
+"de l'UE qui ne résident pas en France"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' city is not set"
+msgstr "la ville du partenaire '%s' n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' country is not set"
+msgstr "le pays du partenaire '%s' n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' profession is not set"
+msgstr "la profession du partenaire '%s' n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' street address is not set"
+msgstr "l'adresse du partenaire '%s' n'est pas renseignée"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "partner '%s' zip code is not set"
+msgstr "le code postal du partenaire '%s' n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "point of contact email is not set"
+msgstr "l'e-mail de la personne de contact n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_das2_report_handler.py:0
+msgid "point of contact phone number is not set"
+msgstr "le numéro de téléphone de la personne de contact n'est pas renseigné"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "postal code"
+msgstr "code postal"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "profession"
+msgstr "profession"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "receive"
+msgstr "de recevoir"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "send"
+msgstr "d'envoyer"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/models/l10n_fr_reports_fiscal_declaration_handler.py:0
+msgid "street"
+msgstr "rue"
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/wizard/l10n_fr_import_fiscal_declaration.py:0
+msgid "template_fiscal_declaration.xlsx"
+msgstr "template_fiscal_declaration.xlsx"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "the administration."
+msgstr "l'administration."
+
+#. module: l10n_fr_reports
+#. odoo-python
+#: code:addons/l10n_fr_reports/utils/fiscal_reports_utils.py:0
+msgid "title"
+msgstr "civilité"
+
+#. module: l10n_fr_reports
+#: model_terms:ir.ui.view,arch_db:l10n_fr_reports.view_l10n_fr_reports_report_form
+msgid "to"
+msgstr "à"
+
+#~ msgid "%(report_common_name)s_reimbursement_%(index)s"
+#~ msgstr "%(report_common_name)s_remboursement_%(index)s"
+
+#~ msgid ""
+#~ "<span invisible=\"vat_amount\">\n"
+#~ "                            There is no amount in your Tax report, Odoo "
+#~ "will send an empty declaration (check box \"declaration of nil\" "
+#~ "checked)\n"
+#~ "                        </span>\n"
+#~ "                        <span invisible=\"not "
+#~ "has_wrongly_configured_account\">\n"
+#~ "                            Some accounts are wrongly configured. For the "
+#~ "VAT declaration we need an account number and\n"
+#~ "                            the BIC code.\n"
+#~ "                        </span>\n"
+#~ "                        <span invisible=\"bank_account_line_count &lt;= "
+#~ "3\">\n"
+#~ "                            You can't use more than 3 accounts.\n"
+#~ "                        </span>\n"
+#~ "                        <span invisible=\"is_vat_due or "
+#~ "computed_vat_amount &gt;= vat_amount\">\n"
+#~ "                            The VAT amount does not match to the amount "
+#~ "you want to receive.<br/>\n"
+#~ "                            If you proceed without matching the VAT "
+#~ "amount,\n"
+#~ "                            the difference will be carried over to the "
+#~ "next period.\n"
+#~ "                        </span>\n"
+#~ "                        <span invisible=\"not is_vat_due or "
+#~ "computed_vat_amount &gt;= vat_amount\">\n"
+#~ "                            The VAT amount does not match to the amount "
+#~ "you have to pay to the administration.\n"
+#~ "                        </span>"
+#~ msgstr ""
+#~ "<span invisible=\"vat_amount\">\n"
+#~ "    Il n’y a aucun montant dans votre déclaration fiscale. Odoo enverra "
+#~ "une déclaration vide (case \"déclaration néant\" cochée).\n"
+#~ "</span>\n"
+#~ "<span invisible=\"not has_wrongly_configured_account\">\n"
+#~ "    Certains comptes sont mal configurés. Pour la déclaration de TVA, un "
+#~ "numéro de compte et le code BIC sont requis.\n"
+#~ "</span>\n"
+#~ "<span invisible=\"bank_account_line_count &lt;= 3\">\n"
+#~ "    Vous ne pouvez pas utiliser plus de 3 comptes.\n"
+#~ "</span>\n"
+#~ "<span invisible=\"is_vat_due or computed_vat_amount &gt;= vat_amount\">\n"
+#~ "    Le montant de la TVA ne correspond pas au montant que vous souhaitez "
+#~ "recevoir.<br/>\n"
+#~ "    Si vous poursuivez sans faire correspondre le montant de la TVA,\n"
+#~ "    la différence sera reportée sur la période suivante.\n"
+#~ "</span>\n"
+#~ "<span invisible=\"not is_vat_due or computed_vat_amount &gt;= "
+#~ "vat_amount\">\n"
+#~ "    Le montant de la TVA ne correspond pas au montant que vous devez "
+#~ "payer à l’administration.\n"
+#~ "</span>"
+
+#~ msgid "Add express mention"
+#~ msgstr "Ajouter une mention expresse"
+
+#~ msgid "All the selected bank accounts should have an IBAN and a bic code."
+#~ msgstr ""
+#~ "Tous les comptes bancaires sélectionnés doivent avoir un IBAN et un code "
+#~ "BIC."
+
+#~ msgid "Amount to pay"
+#~ msgstr "Montant à payer"
+
+#~ msgid "Amount to receive"
+#~ msgstr "Montant à percevoir"
+
+#~ msgid "BIC"
+#~ msgstr "BIC"
+
+#~ msgid "BIC Code"
+#~ msgstr "Code BIC"
+
+#~ msgid "Bank Account Line"
+#~ msgstr "Ligne de compte bancaire"
+
+#~ msgid "Bank Account Line Count"
+#~ msgstr "Nombre de lignes du compte bancaire"
+
+#~ msgid "Bank Account Line for French Vat Report"
+#~ msgstr "Ligne de compte bancaire pour les déclarations TVA en France"
+
+#~ msgid "Company Partner"
+#~ msgstr "Société partenaire"
+
+#~ msgid "IBAN"
+#~ msgstr "IBAN"
+
+#~ msgid "Is Wrongly Configured"
+#~ msgstr "Est mal configuré"
+
+#~ msgid "L10N Fr Send Vat Report"
+#~ msgstr "Envoyer la déclaration TVA"
+
+#~ msgid "Report_%(date_from)s"
+#~ msgstr "Rapport_%(date_from)s"
+
+#~ msgid "Report_%(date_from)s-%(date_to)s"
+#~ msgstr "Rapport_%(date_from)s-%(date_to)s"
+
+#~ msgid "Send VAT Report"
+#~ msgstr "Envoyer le rapport de TVA"
+
+#~ msgid "VAT to pay"
+#~ msgstr "TVA à payer"
+
+#~ msgid "VAT to receive"
+#~ msgstr "TVA à recevoir"
+
+#~ msgid "You can use maximum 3 accounts."
+#~ msgstr "Vous pouvez utiliser un maximum de 3 comptes."

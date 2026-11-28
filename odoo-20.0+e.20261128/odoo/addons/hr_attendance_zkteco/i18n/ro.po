@@ -1,0 +1,1026 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * hr_attendance_zkteco
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.3+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:49+0000\n"
+"PO-Revision-Date: 2026-11-21 19:05+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"hr_attendance_zkteco/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "%(orphan_count)d non matched check-out transactions found."
+msgstr "S-au găsit %(orphan_count)d tranzacții de ieșire fără corespondent."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_needaction
+msgid "Action Needed"
+msgstr "Intervenție necesară"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_ids
+msgid "Activities"
+msgstr "Activități"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Activitate Excepție Decorare"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_plans_ids
+msgid "Activity Plans"
+msgstr "Planuri de activitate"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_state
+msgid "Activity State"
+msgstr "Stare activitate"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Pictograma tipului de activitate"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_attachment_count
+msgid "Attachment Count"
+msgstr "Număr atașamente"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__attendance_id
+msgid "Attendance"
+msgstr "Prezență"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__attendance_unlinked
+msgid "Attendance Unlinked"
+msgstr "Pontaj neasociat"
+
+#. module: hr_attendance_zkteco
+#: model:ir.module.module,shortdesc:base.module_hr_attendance_zkteco
+msgid "Attendances ZKTeco BioTime"
+msgstr "Pontaje ZKTeco BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco.selection__hr_attendance__in_mode__biotime
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco.selection__hr_attendance__out_mode__biotime
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.hr_work_location_view_form_inherit
+msgid "BioTime"
+msgstr "BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco.selection__res_config_settings__zkteco_biotime_mode__cloud
+msgid "BioTime Cloud"
+msgstr "BioTime Cloud"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_biotime_mode
+msgid "BioTime Deployment"
+msgstr "Modalitate de găzduire BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_work_location__zkteco_biotime_id
+msgid "BioTime ID"
+msgstr "ID BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco.selection__res_config_settings__zkteco_biotime_mode__on_premise
+msgid "BioTime On-Premise"
+msgstr "BioTime instalat local"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.hr_attendance_view_form
+msgid "Check In"
+msgstr "Intrare"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.hr_attendance_view_form
+msgid "Check Out"
+msgstr "Ieșire"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco.selection__zkteco_transactions__punch_type__check_in
+msgid "Check-In"
+msgstr "Check-in"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields.selection,name:hr_attendance_zkteco.selection__zkteco_transactions__punch_type__check_out
+msgid "Check-Out"
+msgstr "Check-out"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Check-in"
+msgstr "Intrare"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Check-out"
+msgstr "Ieșire"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Check-out Lookback"
+msgstr "Perioadă retroactivă pentru check-out"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_res_company
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__company_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__company_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Company"
+msgstr "Companie"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Company Name"
+msgstr "Numele companiei"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_res_config_settings
+msgid "Config Settings"
+msgstr "Setări de configurare"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_config_settings.py:0
+msgid "Connected successfully to the ZKTeco BioTime server."
+msgstr "Conectare reușită la serverul ZKTeco BioTime."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Connection"
+msgstr "Conexiune"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_config_settings.py:0
+msgid ""
+"Could not connect to the BioTime server. Please verify your configuration "
+"fields are set up correctly."
+msgstr ""
+"Conectarea la serverul BioTime a eșuat. Verifică dacă ai configurat corect "
+"câmpurile de configurare."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_terminal.py:0
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Could not connect to the ZKTeco BioTime server: %s"
+msgstr "Conectarea la serverul ZKTeco BioTime a eșuat: %s"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__create_uid
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__create_date
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__create_date
+msgid "Created on"
+msgstr "Creat în"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Date"
+msgstr "Dată"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Deployment"
+msgstr "Modalitate de găzduire"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_work_location__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_ir_ui_menu__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__display_name
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Email"
+msgstr "E-mail"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Email used to authenticate with the BioTime server"
+msgstr "Adresa de e-mail utilizată pentru autentificarea pe serverul BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_hr_employee
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__employee_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Employee"
+msgstr "Angajat"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"Employee %(employee_name)s has a check-out at %(check_out)s without a check-"
+"in."
+msgstr ""
+"Angajatul %(employee_name)s are o ieșire la %(check_out)s fără o intrare "
+"corespunzătoare."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"Employee is not linked, make sure to set the ZKTeco Employee ID on the "
+"related employees."
+msgstr ""
+"Angajatul nu este asociat. Setează ID-ul de angajat ZKTeco în fișa "
+"angajatului respectiv."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_terminal.py:0
+msgid "Failed to fetch terminals from BioTime server: %s"
+msgstr "Preluarea terminalelor de pe serverul BioTime a eșuat: %s"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Failed to fetch transactions from BioTime server: %s"
+msgstr "Preluarea tranzacțiilor de pe serverul BioTime a eșuat: %s"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+msgid "Fetch"
+msgstr "Preia"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Fetch Complete"
+msgstr "Preluare finalizată"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_terminal_view_list
+msgid "Fetch Terminals"
+msgstr "Preia terminalele"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_follower_ids
+msgid "Followers"
+msgstr "Persoane interesate"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Urmăritori (Parteneri)"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Full URL of the ZKTeco bioTime server"
+msgstr "Adresa URL completă a serverului ZKTeco BioTime"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_terminal.py:0
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Go to Settings"
+msgstr "Accesează setările"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Has Issues"
+msgstr "Are probleme"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__has_message
+msgid "Has Message"
+msgstr "Are mesaj"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_employee__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_work_location__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_ir_ui_menu__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_exception_icon
+msgid "Icon"
+msgstr "Pictogramă"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Pictograma pentru a indica o activitate de excepție."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Dacă este selectat, mesajele noi necesită atenția dumneavoastră."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__message_has_error
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Dacă este bifată, unele mesaje au o eroare de livrare."
+
+#. module: hr_attendance_zkteco
+#: model:ir.module.module,summary:base.module_hr_attendance_zkteco
+msgid "Integrate ZKTeco BioPro with attendances app via BioTime 8.5 & 9.0 API"
+msgstr ""
+"Integrează ZKTeco BioPro cu aplicația Prezențe prin API-ul BioTime 8.5 și 9.0"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_is_follower
+msgid "Is Follower"
+msgstr "Este urmăritor"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__is_processed
+msgid "Is Processed"
+msgstr "Este procesat"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__write_uid
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__write_uid
+msgid "Last Updated by"
+msgstr "Ultima actualizare făcută de"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__write_date
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualizare pe"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__location_id
+msgid "Location"
+msgstr "Locație"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__manual_punch_type
+msgid "Manual Punch Type"
+msgstr "Tipul marcajului manual"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "Pictogramă Material Symbols, de ex., listă de verificare"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_ir_ui_menu
+msgid "Menu"
+msgstr "Meniu"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_has_error
+msgid "Message Delivery error"
+msgstr "Eroare livrare mesaj"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_ids
+msgid "Messages"
+msgstr "Mesaje"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Missing Check-In Record"
+msgstr "Înregistrare de check-in lipsă"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__in_mode
+msgid "Mode"
+msgstr "Mod"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "My Activities"
+msgstr "Activitățile mele"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Data limită a activității mele"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__name
+msgid "Name"
+msgstr "Nume"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Următoarea activitate din calendar"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data limită pentru următoarea activitate"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_summary
+msgid "Next Activity Summary"
+msgstr "Sumarul următoarei activități"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tip de activitate urmatoare"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "No matching Check-in transaction was found."
+msgstr "Nu a fost găsită nicio tranzacție de check-in corespunzătoare."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.actions.act_window,help:hr_attendance_zkteco.zkteco_transactions_action
+msgid "No transactions found"
+msgstr "Nu s-au găsit tranzacții"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Număr de acțiuni"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid ""
+"Number of days of punch data to fetch from the BioTime server on each sync."
+msgstr ""
+"Numărul de zile pentru care se preiau datele de pontaj de pe serverul "
+"BioTime la fiecare sincronizare."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid ""
+"Number of days to look back when matching a check-out to an existing open "
+"attendance."
+msgstr ""
+"Numărul de zile în urmă în care se caută un pontaj deschis asociat unui "
+"check-out."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_has_error_counter
+msgid "Number of errors"
+msgstr "Numărul de erori"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Număr de mesaje care necesită acțiune"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Numărul de mesaje cu eroare de livrare"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_config_settings.py:0
+msgid "Only administrators can test the ZKTeco BioTime connection."
+msgstr "Doar administratorii pot testa conexiunea ZKTeco BioTime."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_terminal.py:0
+msgid ""
+"Only attendance managers can fetch terminals from the ZKTeco BioTime server."
+msgstr ""
+"Doar managerii de pontaj pot prelua terminale de pe serverul ZKTeco BioTime."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"Only attendance managers can fetch transactions from the ZKTeco BioTime "
+"server."
+msgstr ""
+"Doar managerii de pontaj pot prelua tranzacții de pe serverul ZKTeco BioTime."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"Only attendance managers can re-fetch transactions from the ZKTeco BioTime "
+"server."
+msgstr ""
+"Doar managerii de pontaj pot prelua din nou tranzacții de pe serverul ZKTeco "
+"BioTime."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__out_mode
+msgid "Out Mode"
+msgstr "Mod Ieșire"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Password"
+msgstr "Parola"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Password used to authenticate with the BioTime server"
+msgstr "Parola utilizată pentru autentificarea pe serverul BioTime"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+msgid "Process"
+msgstr "Proces"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Processed"
+msgstr "Procesat"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Processed %(processed_count)d transactions."
+msgstr "Au fost procesate %(processed_count)d tranzacții."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Processing Complete"
+msgstr "Procesare finalizată"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__processing_note
+msgid "Processing Note"
+msgstr "Notă de procesare"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+msgid "Punch Details"
+msgstr "Detalii marcaj pontaj"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__punch_datetime
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+msgid "Punch Time"
+msgstr "Ora pontării"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__rating_ids
+msgid "Ratings"
+msgstr "Evaluări"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+msgid "Re-Fetch"
+msgstr "Preia din nou"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Re-fetched"
+msgstr "Preluat din nou"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"Re-fetched %(refetched)d transaction(s). %(failed)d could not be re-fetched "
+"from the BioTime server."
+msgstr ""
+"Au fost preluate din nou %(refetched)d tranzacții. %(failed)d nu au putut fi "
+"preluate de pe serverul BioTime."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"Re-fetched %(refetched)d transaction(s). %(failed)d could not be re-fetched; "
+"the BioTime server could not be reached for: %(companies)s."
+msgstr ""
+"Tranzacții preluate din nou: %(refetched)d. Nu s-au putut prelua din nou %"
+"(failed)d; serverul BioTime nu a putut fi accesat pentru: %(companies)s."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Re-fetched %d transaction(s) from the BioTime server."
+msgstr "Au fost preluate din nou %d tranzacții de pe serverul BioTime."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizator responsabil"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Eroare livrare SMS"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Server URL"
+msgstr "URL server"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Stare bazată pe activități\n"
+"Întârziată: data scadentă este deja trecută\n"
+"Astăzi: activității pentru astăzi\n"
+"Planificate: activități viitoare."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_config_settings.py:0
+msgid "Success"
+msgstr "Succes"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__terminal_id
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__terminal_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_terminal_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Terminal"
+msgstr "Terminal"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_terminal__terminal_sn
+msgid "Terminal ID"
+msgstr "ID terminal"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.constraint,message:hr_attendance_zkteco.constraint_zkteco_terminal_unique_terminal_sn_company
+msgid "Terminal ID must be unique per company."
+msgstr "ID-ul terminalului trebuie să fie unic pentru fiecare companie."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_terminal_view_list
+msgid "Terminals"
+msgstr "Terminale"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_terminal.py:0
+msgid "Terminals have been fetched from the BioTime server."
+msgstr "Terminalele au fost preluate de pe serverul BioTime."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Test Connection"
+msgstr "Test conexiune"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_hr_attendance__terminal_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.hr_attendance_view_form
+msgid "The BioTime terminal in which the record is created from"
+msgstr "Terminalul BioTime din care este creată înregistrarea"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_hr_work_location__zkteco_biotime_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.hr_work_location_view_form_inherit
+msgid "The ID of the Location that is defined in the BioTime server"
+msgstr "Identificatorul locației definit pe serverul BioTime"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_terminal__terminal_sn
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_terminal_view_form
+msgid "The ID of the terminal that is defined in the BioTime server"
+msgstr "ID-ul terminalului definit pe serverul BioTime"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "This transaction uses an unsupported type. Please select a valid one."
+msgstr ""
+"Această tranzacție folosește un tip neacceptat. Selectați un tip valid."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"This transaction was previously linked to an attendance record that no "
+"longer exists."
+msgstr ""
+"Această tranzacție a fost asociată anterior unei înregistrări de pontaj care "
+"nu mai există."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Transaction Fetch Window"
+msgstr "Interval de preluare a tranzacțiilor"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+msgid "Transaction ID"
+msgstr "ID tranzacție"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.actions.act_window,help:hr_attendance_zkteco.zkteco_transactions_action
+msgid ""
+"Transactions are automatically fetched from the BioTime server via a "
+"scheduled action."
+msgstr ""
+"Tranzacțiile sunt preluate automat de pe serverul BioTime printr-o acțiune "
+"programată."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "Transactions have been fetched from the BioTime server."
+msgstr "Tranzacțiile au fost preluate de pe serverul BioTime."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__punch_type
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+msgid "Type"
+msgstr "Tip"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,help:hr_attendance_zkteco.field_zkteco_transactions__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipul activității de excepție din înregistrare."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__unmatched_checkout
+msgid "Unmatched Checkout"
+msgstr "Check-out neasociat"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "Unprocessed"
+msgstr "Neprocesat"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Username"
+msgstr "Nume utilizator"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Username used to authenticate with the BioTime server"
+msgstr "Numele de utilizator folosit pentru autentificarea la serverul BioTime"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "Verify the connection to the ZKTeco BioTime server."
+msgstr "Verificați conexiunea la serverul ZKTeco BioTime."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid ""
+"Whether you connect to BioTime Cloud or to an on-premise BioTime server. "
+"This setting is shared by all companies."
+msgstr ""
+"Dacă vă conectați la BioTime Cloud sau la un server BioTime instalat local. "
+"Această setare este comună tuturor companiilor."
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_hr_work_location
+msgid "Work Location"
+msgstr "Loc muncă"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"You cannot delete a processed transaction that is linked to an attendance "
+"record. Delete the attendance record first."
+msgstr ""
+"Nu poți șterge o tranzacție procesată care este asociată unei înregistrări "
+"de prezență. Șterge mai întâi înregistrarea de prezență."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"You cannot re-fetch a transaction that is linked to an attendance record. "
+"Delete the attendance record first."
+msgstr ""
+"Nu poți prelua din nou o tranzacție asociată unei înregistrări de prezență. "
+"Șterge mai întâi înregistrarea de prezență."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.hr_attendance_view_form
+msgid "ZKTeco"
+msgstr "ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "ZKTeco BioTime"
+msgstr "ZKTeco BioTime"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+msgid "ZKTeco BioTime authentication failed: no token in server response."
+msgstr ""
+"Autentificarea ZKTeco BioTime a eșuat: răspunsul serverului nu conține un "
+"token."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "ZKTeco BioTime company"
+msgstr "Companie ZKTeco BioTime"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/res_company.py:0
+msgid ""
+"ZKTeco BioTime company settings are incomplete. Please configure the "
+"following fields:\n"
+msgstr ""
+"Setările companiei ZKTeco BioTime sunt incomplete. Configurați următoarele "
+"câmpuri:\n"
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid "ZKTeco BioTime is not configured for %s."
+msgstr "ZKTeco BioTime nu este configurat pentru %s."
+
+#. module: hr_attendance_zkteco
+#. odoo-python
+#: code:addons/hr_attendance_zkteco/models/zkteco_terminal.py:0
+#: code:addons/hr_attendance_zkteco/models/zkteco_transactions.py:0
+msgid ""
+"ZKTeco BioTime is not set up for %s yet. Configure the BioTime credentials "
+"in Settings to start syncing."
+msgstr ""
+"ZKTeco BioTime nu este încă configurat pentru %s. Configurați datele de "
+"autentificare BioTime din Setări pentru a începe sincronizarea."
+
+#. module: hr_attendance_zkteco
+#: model:ir.actions.server,name:hr_attendance_zkteco.ir_cron_sync_attendance_ir_actions_server
+msgid "ZKTeco BioTime: Fetch Transactions"
+msgstr "ZKTeco BioTime: preluare tranzacții"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__zkteco_checkin_id
+msgid "ZKTeco Check-in ID"
+msgstr "ID check-in ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__zkteco_checkout_id
+msgid "ZKTeco Check-out ID"
+msgstr "ID check-out ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.view_employee_form
+msgid "ZKTeco Employee ID"
+msgstr "ID angajat ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.constraint,message:hr_attendance_zkteco.constraint_hr_employee_unique_zk_emp_id_company
+msgid "ZKTeco Employee ID must be unique per company."
+msgstr "ID-ul angajatului ZKTeco trebuie să fie unic pentru fiecare companie."
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+msgid "ZKTeco IDs"
+msgstr "ID-uri ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model,name:hr_attendance_zkteco.model_zkteco_terminal
+msgid "ZKTeco Terminal"
+msgstr "Terminal ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.actions.act_window,name:hr_attendance_zkteco.zkteco_terminal_action
+#: model:ir.ui.menu,name:hr_attendance_zkteco.zkteco_terminal_menu
+msgid "ZKTeco Terminals"
+msgstr "Terminale ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_form
+msgid "ZKTeco Transaction"
+msgstr "Tranzacție ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.actions.act_window,name:hr_attendance_zkteco.zkteco_transactions_action
+#: model:ir.model,name:hr_attendance_zkteco.model_zkteco_transactions
+#: model:ir.ui.menu,name:hr_attendance_zkteco.zkteco_transactions_menu
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_list
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.zkteco_transactions_view_search
+msgid "ZKTeco Transactions"
+msgstr "Tranzacții ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__zkteco_checkin_transaction_id
+msgid "Zkteco Checkin Transaction"
+msgstr "Tranzacție check-in ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_checkout_lookback_days
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_checkout_lookback_days
+msgid "Zkteco Checkout Lookback Days"
+msgstr "Zile de căutare retroactivă pentru check-out ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_attendance__zkteco_checkout_transaction_id
+msgid "Zkteco Checkout Transaction"
+msgstr "Tranzacție check-out ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_company
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_company
+msgid "Zkteco Company"
+msgstr "Companie ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_email
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_email
+msgid "Zkteco Email"
+msgstr "E-mail ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_hr_employee__zkteco_emp_id
+msgid "Zkteco Emp"
+msgstr "Angajat ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_initial_sync_done
+msgid "Zkteco Initial Sync Done"
+msgstr "Sincronizare inițială ZKTeco efectuată"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_password
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_password
+msgid "Zkteco Password"
+msgstr "Parolă ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_server_url
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_server_url
+msgid "Zkteco Server Url"
+msgstr "URL server ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_zkteco_transactions__zkteco_transaction_id
+msgid "Zkteco Transaction"
+msgstr "Tranzacție ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_company__zkteco_transaction_fetch_days
+#: model:ir.model.fields,field_description:hr_attendance_zkteco.field_res_config_settings__zkteco_transaction_fetch_days
+msgid "Zkteco Transaction Fetch Days"
+msgstr "Zile pentru preluarea tranzacțiilor ZKTeco"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "admin"
+msgstr "admin"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "admin@example.com"
+msgstr "admin@example.com"
+
+#. module: hr_attendance_zkteco
+#: model_terms:ir.ui.view,arch_db:hr_attendance_zkteco.res_config_settings_view_form
+msgid "https://biotime.example.com"
+msgstr "https://biotime.example.com"

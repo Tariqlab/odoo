@@ -1,0 +1,67 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_sale_commission
+#
+# Cristina Paniagua Ramiro <crpan@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 17:58+0000\n"
+"PO-Revision-Date: 2026-11-12 15:31+0000\n"
+"Last-Translator: Cristina Paniagua Ramiro <crpan@odoo.com>\n"
+"Language-Team: Portuguese <https://translate.odoo.com/projects/odoo-20/"
+"pos_sale_commission/pt/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Language: pt\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: pos_sale_commission
+#: model:ir.model.fields.selection,name:pos_sale_commission.selection__sale_commission_plan_achievement__type__amount_sold_pos
+msgid "Amount Sold (PoS)"
+msgstr "Valor vendido (POS)"
+
+#. module: pos_sale_commission
+#: model:ir.model,name:pos_sale_commission.model_sale_commission_plan_achievement
+msgid "Commission Plan Achievement"
+msgstr "Atingimento do plano de comissões"
+
+#. module: pos_sale_commission
+#: model:ir.model.fields,field_description:pos_sale_commission.field_sale_commission_achievement_report__display_name
+#: model:ir.model.fields,field_description:pos_sale_commission.field_sale_commission_plan_achievement__display_name
+msgid "Display Name"
+msgstr "Nome a apresentar"
+
+#. module: pos_sale_commission
+#: model:ir.model.fields,field_description:pos_sale_commission.field_sale_commission_achievement_report__id
+#: model:ir.model.fields,field_description:pos_sale_commission.field_sale_commission_plan_achievement__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_sale_commission
+#: model:ir.module.module,summary:base.module_pos_sale_commission
+msgid "Manage your salespersons' commissions"
+msgstr "Gira as comissões dos seus vendedores"
+
+#. module: pos_sale_commission
+#: model:ir.model.fields.selection,name:pos_sale_commission.selection__sale_commission_plan_achievement__type__qty_sold_pos
+msgid "Quantity Sold (PoS)"
+msgstr "Quantidade vendida (POS)"
+
+#. module: pos_sale_commission
+#: model:ir.module.module,shortdesc:base.module_pos_sale_commission
+msgid "Sale Commission: Point of Sale"
+msgstr "Comissões de vendas: ponto de venda"
+
+#. module: pos_sale_commission
+#: model:ir.model,name:pos_sale_commission.model_sale_commission_achievement_report
+msgid "Sales Achievement Report"
+msgstr "Relatório de desempenho de vendas"
+
+#. module: pos_sale_commission
+#: model:ir.model.fields,field_description:pos_sale_commission.field_sale_commission_plan_achievement__type
+msgid "Type"
+msgstr "Tipo"

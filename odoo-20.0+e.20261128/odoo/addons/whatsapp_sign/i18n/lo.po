@@ -1,0 +1,260 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * whatsapp_sign
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 17:57+0000\n"
+"PO-Revision-Date: 2026-11-11 11:40+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"whatsapp_sign/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.sign_request_logs_user_whatsapp
+msgid ""
+"<small>Phone verification: The signatory has confirmed control of their "
+"phone number by clicking on a unique link</small>"
+msgstr ""
+"<small>ການຢືນຢັນເບີໂທ: ຜູ້ລົງລາຍເຊັນໄດ້ຢືນຢັນການຄວບຄຸມເບີໂທລະສັບຂອງຕົນເອງໂດຍການກົດໃສ່ລິ້ງສະເພາ"
+"ະ</small>"
+
+#. module: whatsapp_sign
+#. odoo-python
+#: code:addons/whatsapp_sign/models/sign_request.py:0
+msgid ""
+"All Whatsapp templates must be configured before creating the sign request."
+msgstr "ແມ່ແບບ Whatsapp ທັງໝົດຕ້ອງໄດ້ຮັບການຕັ້ງຄ່າກ່ອນທີ່ຈະສ້າງຄຳຂໍລົງລາຍເຊັນ."
+
+#. module: whatsapp_sign
+#. odoo-python
+#: code:addons/whatsapp_sign/wizard/sign_send_request.py:0
+msgid "All signers must have a phone number to send messages via WhatsApp."
+msgstr "ຜູ້ລົງລາຍເຊັນທຸກຄົນຕ້ອງມີເບີໂທລະສັບເພື່ອສົ່ງຂໍ້ຄວາມຜ່ານ WhatsApp."
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.res_config_settings_view_form
+msgid "Allow users to send documents for signing via WhatsApp"
+msgstr "ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ສົ່ງເອກະສານເພື່ອລົງລາຍເຊັນຜ່ານ WhatsApp"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,help:whatsapp_sign.field_res_config_settings__request_completion_wa_template_id
+msgid "Approved WhatsApp template sent when a signature request is completed."
+msgstr ""
+"ແມ່ແບບ WhatsApp ທີ່ໄດ້ຮັບການອະນຸມັດ ຖືກສົ່ງເມື່ອຄຳຂໍລົງລາຍເຊັນສຳເລັດແລ້ວ."
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,help:whatsapp_sign.field_res_config_settings__request_refusal_wa_template_id
+msgid "Approved WhatsApp template sent when a signature request is refused."
+msgstr ""
+"ແມ່ແບບ WhatsApp ທີ່ໄດ້ຮັບການອະນຸມັດ ຖືກສົ່ງເມື່ອຄຳຂໍລົງລາຍເຊັນຖືກປະຕິເສດ."
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,help:whatsapp_sign.field_res_config_settings__sign_send_request_wa_template_id
+msgid "Approved WhatsApp template used to send signature requests."
+msgstr "ແມ່ແບບ WhatsApp ທີ່ໄດ້ຮັບການອະນຸມັດ ທີ່ໃຊ້ສຳລັບການສົ່ງຄຳຂໍລົງລາຍເຊັນ."
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request_item__attachments_download_link
+msgid "Attachments Download Link"
+msgstr "ລິ້ງດາວໂຫຼດໄຟລ໌ຄັດຕິດ"
+
+#. module: whatsapp_sign
+#. odoo-python
+#: code:addons/whatsapp_sign/controllers/main.py:0
+msgid "Attachments of Request %s"
+msgstr "ໄຟລ໌ຄັດຕິດຂອງຄຳຂໍ %s"
+
+#. module: whatsapp_sign
+#: model:ir.model,name:whatsapp_sign.model_res_company
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.res_config_settings_view_form
+msgid "Completion Template"
+msgstr "ແມ່ແບບການສຳເລັດ"
+
+#. module: whatsapp_sign
+#: model:ir.model,name:whatsapp_sign.model_res_config_settings
+msgid "Config Settings"
+msgstr "ການຕັ້ງຄ່າລະບົບ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__send_channel
+msgid "Delivery Method"
+msgstr "ວິທີການຈັດສົ່ງ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_company__display_name
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__display_name
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request_item__display_name
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_send_request__display_name
+#: model:ir.model.fields,field_description:whatsapp_sign.field_whatsapp_template_variable__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request_item__document_link
+msgid "Document Link"
+msgstr "ລິ້ງເອກະສານ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_company__sign_whatsapp_enabled
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_config_settings__sign_whatsapp_enabled
+msgid "Enable WhatsApp For Signature Requests"
+msgstr "ເປີດໃຊ້ WhatsApp ສຳລັບຄຳຂໍລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_company__id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_config_settings__id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request_item__id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_send_request__id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_whatsapp_template_variable__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: whatsapp_sign
+#. odoo-python
+#: code:addons/whatsapp_sign/models/sign_request_item.py:0
+msgid ""
+"In sign request '%(ref)s', signer '%(signer)s' does not have a phone number, "
+"which is required to send messages via WhatsApp."
+msgstr ""
+"ໃນຄຳຂໍລົງລາຍເຊັນ '%(ref)s', ຜູ້ລົງລາຍເຊັນ '%(signer)s' ບໍ່ມີເບີໂທລະສັບ, ເຊິ່ງຈຳເປັນຕ້ອງມີເພື່ອສົ່ງ"
+"ຂໍ້ຄວາມຜ່ານ WhatsApp."
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_send_request__is_whatsapp_feature_enabled
+msgid "Is Whatsapp Feature Enabled"
+msgstr "ເປີດໃຊ້ຄຸນສົມບັດ Whatsapp ຫຼື ບໍ່"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.res_config_settings_view_form
+msgid "Manage Your Templates"
+msgstr "ຈັດການແມ່ແບບຂອງທ່ານ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__raw_optional_message
+msgid "Optional Message"
+msgstr "ຂໍ້ຄວາມເພີ່ມເຕີມ"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.sign_request_logs_user_whatsapp
+msgid "Phone Verification"
+msgstr "ການຢືນຢັນເບີໂທລະສັບ"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.res_config_settings_view_form
+msgid "Refusal Template"
+msgstr "ແມ່ແບບການປະຕິເສດ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__refusal_reason
+msgid "Refusal reason"
+msgstr "ເຫດຜົນການປະຕິເສດ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__refuser_partner
+msgid "Refuser Partner"
+msgstr "ຄູ່ຄ້າທີ່ປະຕິເສດ"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.res_config_settings_view_form
+msgid "Request Template"
+msgstr "ແມ່ແບບຄຳຂໍ"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.res_config_settings_view_form
+msgid "Send Requests through WhatsApp"
+msgstr "ສົ່ງຄຳຂໍຜ່ານ WhatsApp"
+
+#. module: whatsapp_sign
+#: model_terms:ir.ui.view,arch_db:whatsapp_sign.sign_send_request_view_form_inherit_whatsapp
+msgid "Send via WhatsApp"
+msgstr "ສົ່ງຜ່ານ WhatsApp"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request_item__sign_link
+msgid "Sign Link"
+msgstr "ລິ້ງລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model,name:whatsapp_sign.model_sign_send_request
+msgid "Sign send request"
+msgstr "ສົ່ງຄຳຂໍລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model,name:whatsapp_sign.model_sign_request
+msgid "Signature Request"
+msgstr "ຄຳຂໍລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model,name:whatsapp_sign.model_sign_request_item
+msgid "Signature Request Item"
+msgstr "ລາຍການຄຳຂໍລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_company__request_completion_wa_template_id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_config_settings__request_completion_wa_template_id
+msgid "Signature completion template"
+msgstr "ແມ່ແບບການສຳເລັດການລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_company__request_refusal_wa_template_id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_config_settings__request_refusal_wa_template_id
+msgid "Signature refusal template"
+msgstr "ແມ່ແບບການປະຕິເສດການລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_company__sign_send_request_wa_template_id
+#: model:ir.model.fields,field_description:whatsapp_sign.field_res_config_settings__sign_send_request_wa_template_id
+msgid "Signature request template"
+msgstr "ແມ່ແບບຄຳຂໍລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields,field_description:whatsapp_sign.field_sign_request__signers_name
+msgid "Signers name"
+msgstr "ຊື່ຜູ້ລົງລາຍເຊັນ"
+
+#. module: whatsapp_sign
+#: model:ir.module.module,description:base.module_whatsapp_sign
+msgid ""
+"This module allows users to send signature requests via WhatsApp using Odoo "
+"Sign"
+msgstr ""
+"ໂມດູນນີ້ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ສົ່ງຄຳຂໍລົງລາຍເຊັນຜ່ານ WhatsApp ໂດຍນຳໃຊ້ Odoo Sign"
+
+#. module: whatsapp_sign
+#: model:ir.module.module,summary:base.module_whatsapp_sign
+msgid ""
+"This module enables users to send signature requests via WhatsApp in Odoo "
+"Sign"
+msgstr ""
+"ໂມດູນນີ້ຊ່ວຍໃຫ້ຜູ້ໃຊ້ສາມາດສົ່ງຄຳຂໍລົງລາຍເຊັນຜ່ານ WhatsApp ໃນ Odoo Sign ໄດ້"
+
+#. module: whatsapp_sign
+#: model:ir.model.fields.selection,name:whatsapp_sign.selection__sign_request__send_channel__whatsapp
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: whatsapp_sign
+#: model:ir.model,name:whatsapp_sign.model_whatsapp_template_variable
+msgid "WhatsApp Template Variable"
+msgstr "ຕົວປ່ຽນແມ່ແບບ WhatsApp"
+
+#. module: whatsapp_sign
+#: model:ir.module.module,shortdesc:base.module_whatsapp_sign
+msgid "WhatsApp-Sign"
+msgstr "WhatsApp-Sign"

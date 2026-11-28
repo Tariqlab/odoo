@@ -1,0 +1,174 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * mail_enterprise
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025, 2026.
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~12.5+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:54+0000\n"
+"PO-Revision-Date: 2026-11-21 09:23+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"mail_enterprise/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: mail_enterprise
+#: model:ir.module.module,description:base.module_mail_enterprise
+msgid ""
+"\n"
+"Bridge module for mail and enterprise\n"
+"=====================================\n"
+"\n"
+"Display a preview of the last chatter attachment in the form view for large\n"
+"screen devices.\n"
+msgstr ""
+"\n"
+"Modul de integrare pentru Mesagerie și Enterprise\n"
+"=================================================\n"
+"\n"
+"Afișează o previzualizare a ultimului atașament din conversație în "
+"vizualizarea formular pentru ecrane mari\n"
+"și dispozitivele cu ecran mare.\n"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__avatar_1920
+msgid "Avatar"
+msgstr "Imagine de profil"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__avatar_1024
+msgid "Avatar 1024"
+msgstr "Avatar 1024"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__avatar_128
+msgid "Avatar 128"
+msgstr "Avatar 128"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__avatar_256
+msgid "Avatar 256"
+msgstr "Avatar 256"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__avatar_512
+msgid "Avatar 512"
+msgstr "Avatar 512"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__create_date
+msgid "Created on"
+msgstr "Creat în"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_publisher_warranty_contract__display_name
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: mail_enterprise
+#: model:ir.actions.act_window,name:mail_enterprise.res_group_functional_action
+msgid "Group"
+msgstr "Grup"
+
+#. module: mail_enterprise
+#: model:ir.model,name:mail_enterprise.model_res_group_functional
+#: model_terms:ir.ui.view,arch_db:mail_enterprise.res_group_functional_view_form
+#: model_terms:ir.ui.view,arch_db:mail_enterprise.res_group_functional_view_list
+msgid "Group Functional"
+msgstr "Grup funcțional"
+
+#. module: mail_enterprise
+#: model_terms:ir.ui.view,arch_db:mail_enterprise.res_group_functional_view_form
+msgid "Group Name"
+msgstr "Nume grup"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__responsible_ids
+msgid "Group Responsibles"
+msgstr "Grup responsabili"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_publisher_warranty_contract__id
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__image_1920
+msgid "Image"
+msgstr "Imagine"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__image_1024
+msgid "Image 1024"
+msgstr "Imagine 1024"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__image_128
+msgid "Image 128"
+msgstr "Imagine 128"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__image_256
+msgid "Image 256"
+msgstr "Imagine 256"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__image_512
+msgid "Image 512"
+msgstr "Imagine 512"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__write_uid
+msgid "Last Updated by"
+msgstr "Ultima actualizare făcută de"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualizare pe"
+
+#. module: mail_enterprise
+#: model:ir.module.module,shortdesc:base.module_mail_enterprise
+msgid "Mail Enterprise"
+msgstr "Mesagerie Enterprise"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__name
+msgid "Name"
+msgstr "Nume"
+
+#. module: mail_enterprise
+#: model:ir.model,name:mail_enterprise.model_publisher_warranty_contract
+msgid "Publisher Warranty Contract For IoT Box"
+msgstr "Contract de garanție a editorului pentru caseta IoT"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,help:mail_enterprise.field_res_group_functional__responsible_ids
+msgid "Responsibles can update and delete the group."
+msgstr "Responsabilii pot actualiza și șterge grupul."
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_res_group_functional__user_ids
+msgid "Users"
+msgstr "Utilizatori"
+
+#. module: mail_enterprise
+#: model_terms:ir.ui.view,arch_db:mail_enterprise.res_group_functional_view_form
+msgid "e.g. HR Group"
+msgstr "de ex. Grupul HR"

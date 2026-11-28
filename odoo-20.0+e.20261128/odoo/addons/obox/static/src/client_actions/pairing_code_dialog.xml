@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="obox.PairingCodeDialog">
+        <Dialog title.translate="Pairing Code" size="'md'">
+            <div class="d-flex flex-column gap-3">
+                <div>Enter the code shown on the Obox screen.</div>
+                <div t-if="this.errorMessage" class="text-danger" t-out="this.errorMessage"/>
+                <div class="d-flex gap-3 w-50">
+                    <label class="form-label">Code</label>
+                    <div class="o_field_widget o_field_char w-100">
+                        <input t-model.proxy="this.state.code" class="o_input" type="text" inputmode="numeric" autocomplete="off"/>
+                    </div>
+                </div>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary" t-on-click="this.onSubmit" t-att-disabled="!this.state.code.trim()">Connect</button>
+                <button class="btn btn-secondary" t-on-click="this.props.close">Discard</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>

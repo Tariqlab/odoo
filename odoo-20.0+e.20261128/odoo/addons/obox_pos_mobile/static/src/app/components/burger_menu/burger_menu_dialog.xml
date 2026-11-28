@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="obox_pos_mobile.BurgerMenuDialog" t-inherit="point_of_sale.BurgerMenuDialog" t-inherit-mode="extension">
+        <xpath expr="//t[@t-name='backend']" position="attributes">
+            <attribute name="onClick">() =&gt; this.goToBackend()</attribute>
+        </xpath>
+        <xpath expr="//t[@t-name='backend']" position="after">
+            <t t-set="stationAdminLabel">
+                Admin menu
+                <t t-if="this.stationUpdate()">
+                    <span class="badge rounded-pill text-bg-info position-absolute top-0 end-0 m-1 d-none d-md-inline">New version</span>
+                    <span class="position-absolute top-0 end-0 m-2 p-1 bg-info rounded-circle d-md-none"><span class="visually-hidden">New version</span></span>
+                </t>
+            </t>
+            <t t-call="point_of_sale.BurgerDialogMenuButton"
+               t-if="this.stationAdminAvailable"
+               t-name="station_admin"
+               dataIcon="'settings'"
+               onClick="() => this.openStationAdmin()"
+               btnClasses="'btn-secondary position-relative'"
+               btnLabel="stationAdminLabel"
+            />
+        </xpath>
+    </t>
+</templates>

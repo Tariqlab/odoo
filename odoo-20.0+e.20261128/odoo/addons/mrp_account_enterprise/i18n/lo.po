@@ -1,0 +1,268 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * mrp_account_enterprise
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.3a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:50+0000\n"
+"PO-Revision-Date: 2026-11-05 05:37+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"mrp_account_enterprise/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: mrp_account_enterprise
+#: model:ir.module.module,description:base.module_mrp_account_enterprise
+msgid ""
+"\n"
+"Analytic Accounting in MRP\n"
+"==========================\n"
+"\n"
+"* Cost structure report\n"
+msgstr ""
+"\n"
+"ການບັນຊີວິເຄາະໃນ MRP\n"
+"==========================\n"
+"\n"
+"* ບົດລາຍງານໂຄງສ້າງຕົ້ນທຶນ\n"
+
+#. module: mrp_account_enterprise
+#: model:ir.module.module,shortdesc:base.module_mrp_account_enterprise
+msgid "Accounting - MRP"
+msgstr "ການບັນຊີ - MRP"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__extra_cost
+msgid "Additional cost per manufactured unit (e.g. labour, energy, packaging)"
+msgstr ""
+"ຕົ້ນທຶນເພີ່ມເຕີມຕໍ່ຫົວໜ່ວຍທີ່ຜະລິດ (ຕົວຢ່າງ: ແຮງງານ, ພະລັງງານ, ການຫຸ້ມຫໍ່)"
+
+#. module: mrp_account_enterprise
+#: model:ir.module.module,summary:base.module_mrp_account_enterprise
+msgid "Analytic accounting in Manufacturing"
+msgstr "ການບັນຊີວິເຄາະໃນການຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__byproduct_cost
+msgid "By-Products Total Cost"
+msgstr "ຕົ້ນທຶນລວມຂອງຜະລິດຕະພັນພອຍໄດ້"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__company_id
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_component_cost
+msgid ""
+"Component cost per unit produced (in product UoM) of manufacturing order"
+msgstr ""
+"ຕົ້ນທຶນສ່ວນປະກອບຕໍ່ຫົວໜ່ວຍທີ່ຜະລິດ (ຕາມຫົວໜ່ວຍວັດແທກສິນຄ້າ) ຂອງໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_cost
+msgid "Cost per unit produced (in product UoM) of manufacturing order"
+msgstr "ຕົ້ນທຶນຕໍ່ຫົວໜ່ວຍທີ່ຜະລິດ (ຕາມຫົວໜ່ວຍວັດແທກສິນຄ້າ) ຂອງໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:account.analytic.account,name:mrp_account_enterprise.account_assembly_cycle
+msgid "Costing Account For Cycle of Assembly."
+msgstr "ບັນຊີຕົ້ນທຶນສຳລັບຮອບວຽນການປະກອບ."
+
+#. module: mrp_account_enterprise
+#: model:account.analytic.account,name:mrp_account_enterprise.account_assembly_hours
+msgid "Costing Account For Hours of Assembly."
+msgstr "ບັນຊີຕົ້ນທຶນສຳລັບຊົ່ວໂມງການປະກອບ."
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__currency_id
+msgid "Currency"
+msgstr "ສະກຸນເງິນ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_duration
+msgid "Duration of Operations / Unit"
+msgstr "ໄລຍະເວລາການດຳເນີນງານ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__date_finished
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_search_view
+msgid "End Date"
+msgstr "ວັນທີສິ້ນສຸດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_component_cost_unit
+msgid "Expected Component Cost / Unit"
+msgstr "ຕົ້ນທຶນສ່ວນປະກອບທີ່ຄາດຫວັງ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_employee_cost_unit
+msgid "Expected Employee Cost / Unit"
+msgstr "ຕົ້ນທຶນພະນັກງານທີ່ຄາດຫວັງ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_total_cost_unit
+msgid "Expected Total Cost / Unit"
+msgstr "ຕົ້ນທຶນລວມທີ່ຄາດຫວັງ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_workcenter_cost_unit
+msgid "Expected Work Center Cost / Unit"
+msgstr "ຕົ້ນທຶນສູນປະຕິບັດງານທີ່ຄາດຫວັງ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__extra_cost
+msgid "Extra Cost"
+msgstr "ຕົ້ນທຶນເພີ່ມເຕີມ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__id
+msgid "Id"
+msgstr "ລະຫັດປະຈຳຕົວ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__production_id
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_search_view
+msgid "Manufacturing Order"
+msgstr "ໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model,name:mrp_account_enterprise.model_mrp_report
+msgid "Manufacturing Report"
+msgstr "ບົດລາຍງານການຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.actions.act_window,help:mrp_account_enterprise.mrp_report_dashboard_action
+msgid "No data yet!"
+msgstr "ຍັງບໍ່ມີຂໍ້ມູນເທື່ອ!"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_duration
+msgid "Operation duration per unit produced of manufacturing order"
+msgstr "ໄລຍະເວລາການດຳເນີນງານຕໍ່ຫົວໜ່ວຍທີ່ຜະລິດຂອງໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Order Overview"
+msgstr "ພາບລວມຄຳສັ່ງ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__product_id
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_search_view
+msgid "Product"
+msgstr "ສິນຄ້າ"
+
+#. module: mrp_account_enterprise
+#: model:ir.actions.act_window,name:mrp_account_enterprise.mrp_report_dashboard_action
+#: model:ir.ui.menu,name:mrp_account_enterprise.mrp_dashboard_menuitem
+msgid "Production Analysis"
+msgstr "ການວິເຄາະການຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__qty_demanded
+msgid "Quantity Demanded"
+msgstr "ຈຳນວນທີ່ຕ້ອງການ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__qty_produced
+msgid "Quantity Produced"
+msgstr "ຈຳນວນທີ່ຜະລິດໄດ້"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__yield_rate
+msgid "Ratio of quantity produced over quantity demanded"
+msgstr "ອັດຕາສ່ວນຂອງຈຳນວນທີ່ຜະລິດໄດ້ ທຽບກັບ ຈຳນວນທີ່ຕ້ອງການ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__component_cost
+msgid "Total Component Cost"
+msgstr "ຕົ້ນທຶນສ່ວນປະກອບລວມ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_component_cost
+msgid "Total Component Cost / Unit"
+msgstr "ຕົ້ນທຶນສ່ວນປະກອບລວມ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__total_cost
+msgid "Total Cost"
+msgstr "ຕົ້ນທຶນລວມ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_cost
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Total Cost / Unit"
+msgstr "ຕົ້ນທຶນລວມ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__duration
+msgid "Total Duration of Operations"
+msgstr "ໄລຍະເວລາການດຳເນີນງານລວມ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__workcenter_cost
+msgid "Total Work Center Cost"
+msgstr "ຕົ້ນທຶນສູນປະຕິບັດງານລວມ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_workcenter_cost
+msgid "Total Work Center Cost / Unit"
+msgstr "ຕົ້ນທຶນສູນປະຕິບັດງານລວມ / ຫົວໜ່ວຍ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__component_cost
+msgid "Total cost of components for manufacturing order"
+msgstr "ຕົ້ນທຶນລວມຂອງສ່ວນປະກອບສຳລັບໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__total_cost
+msgid ""
+"Total cost of manufacturing order (component + operation costs + "
+"subcontracting cost)"
+msgstr ""
+"ຕົ້ນທຶນລວມຂອງໃບສັ່ງຜະລິດ (ສ່ວນປະກອບ + ຕົ້ນທຶນການດຳເນີນງານ + ຕົ້ນທຶນການຈ້າງຜະລິດພາຍນອກ)"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__duration
+msgid "Total duration of operations for manufacturing order"
+msgstr "ໄລຍະເວລາການດຳເນີນງານລວມສຳລັບໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__qty_demanded
+msgid "Total quantity demanded in product's UoM"
+msgstr "ຈຳນວນທີ່ຕ້ອງການລວມຕາມຫົວໜ່ວຍວັດແທກຂອງສິນຄ້າ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__qty_produced
+msgid "Total quantity produced in product's UoM"
+msgstr "ຈຳນວນທີ່ຜະລິດໄດ້ລວມຕາມຫົວໜ່ວຍວັດແທກຂອງສິນຄ້າ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__workcenter_cost
+msgid "Total work center cost for manufacturing order"
+msgstr "ຕົ້ນທຶນສູນປະຕິບັດງານລວມສຳລັບໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_workcenter_cost
+msgid ""
+"Work center cost per unit produced (in product UoM) of manufacturing order"
+msgstr ""
+"ຕົ້ນທຶນສູນປະຕິບັດງານຕໍ່ຫົວໜ່ວຍທີ່ຜະລິດ (ຕາມຫົວໜ່ວຍວັດແທກສິນຄ້າ) ຂອງໃບສັ່ງຜະລິດ"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__yield_rate
+msgid "Yield Percentage(%)"
+msgstr "ເປີເຊັນຜົນຜະລິດ(%)"

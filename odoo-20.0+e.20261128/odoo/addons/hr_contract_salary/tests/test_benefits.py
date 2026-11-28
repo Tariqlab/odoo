@@ -1,0 +1,130 @@
+# Part of Odoo. See LICENSE file for full copyright and licensing details.
+
+from datetime import date, datetime
+
+import json
+from unittest.mock import patch
+
+from odoo.tests.common import HttpCase, TransactionCase, tagged
+from odoo.tools import mute_logger
+from odoo.addons.hr_payroll.models.hr_version import HrVersion
+
+
+@tagged('benefits', 'salary')
+@tagged('at_install', '-post_install')  # LEGACY at_install
+class TestBenefits(TransactionCase):
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.structure_type = cls.env['hr.payroll.structure.type'].create({'name': 'struct'})
+        cls.employee = cls.env['hr.employee'].create({
+            'name': "John",
+            'wage': 6500,
+            'structure_type_id': cls.structure_type.id,
+        })
+        cls.version = cls.employee.version_id
+
+    def test_yearly_cost_new_benefit(self):
+        fieldname = 'x_test_field'
+        model = self.env.ref('hr.model_hr_version')
+        field = self.env['ir.model.fields'].create({
+            'name': fieldname,
+            'model': model.model,
+            'ttype': 'float',
+            'model_id': model.id,
+        })
+        self.version.write({fieldname: 50})
+        self.assertEqual(self.version.final_yearly_costs, 12 * self.version.wage)
+        benefit_costs = HrVersion._get_benefits_costs
+        with patch.object(HrVersion, '_get_benefits_costs', lambda self: benefit_costs(self) + self[fieldname]):
+            atype = self.env['hr.contract.salary.benefit.type'].create({})
+            self.env['hr.contract.salary.benefit'].create({
+                'name': "Test benefit",
+                'benefit_type_id': atype.id,
+                'res_field_id': field.id,
+                'cost_res_field_id': field.id,
+                'structure_type_id': self.structure_type.id,
+            })
+        self.assertEqual(self.version.final_yearly_costs, 12 * (self.version.wage + 50), "The new benefit should have updated the yearly cost")
+
+    def test_holidays_yearly_cost(self):
+        # yearly cost should change if the number of extra time off changes, but wage should not change.
+        self.version.contract_date_start = date(2025, 1, 1)
+        self.env['resource.calendar.leaves'].create({
+            'name': 'Public Holiday',
+            'calendar_id': self.version.company_id.resource_calendar_id.id,
+            'date_from': datetime(2025, 1, 1),
+            'date_to': datetime(2025, 1, 2),
+        })
+        with patch.object(HrVersion, '_get_benefits_costs', lambda self: 250):
+            self.version._compute_final_yearly_costs()
+            base_wage = self.version.wage
+            self.assertEqual(self.version.final_yearly_costs, 78250)
+            self.version.holidays = 15
+            # this is triggered when configuring/signing a version
+            # and recomputes the final_yearly_costs field
+            self.assertAlmostEqual(base_wage, self.version.wage, 2,
+                'Wage should stay the same')
+            self.assertEqual(self.version.final_yearly_costs, 83025.51)
+
+
+@tagged('-at_install', 'post_install')
+class TestInformationUpdate(HttpCase):
+
+    @mute_logger('odoo.http')
+    def test_prevent_update_employee_information(self):
+        # Create an offer for an employee
+        job = self.env['hr.job'].create({'name': 'Test job'})
+        employee = self.env['hr.employee'].create({
+            'email': 'test_employee@test.example.com',
+            'name': 'Test Employee',
+            'work_email': 'test_employee@test.example.com',
+            'job_id': job.id,
+            'wage': 1000,
+        })
+        internal_user = self.env['res.users'].create({'name': 'Cool User', 'login': 'cool_user'})
+        employee.user_id = internal_user
+
+        contract_employee = employee.version_id
+        contract_template = self.env['hr.version'].create({
+            'job_id': job.id,
+            'name': "Test Template job",
+            'wage': 1000,
+        })
+        salary_offer = self.env['hr.contract.salary.offer'].create([
+            {
+                'contract_template_id': contract_template.id,
+                'employee_version_id': contract_employee.id,
+                'employee_id': contract_employee.employee_id.id,
+            }
+        ])
+
+        data = {
+            "params": {
+                "version_id": None,
+                "offer_id": salary_offer.id,
+                "benefits": {
+                    'version': {
+                        'wage': 1000,
+                        'final_yearly_costs': 1000,
+                    },
+                    'version_personal': {},
+                    'employee': {
+                        'name': 'Edited Test Employee',
+                        'private_email': 'edited_test_employee@test.example.com',
+                        'employee_job_id': None,
+                        'department_id': None,
+                        'job_title': None,
+                    },
+                    'address': {},
+                    'bank_account': {},
+                },
+            },
+        }
+
+        # Public user cannot update information via an offer linked to an existing employee with user
+        res = self.url_open("/salary_package/submit", json=data)
+        content = json.loads(res.content)
+        self.assertIn('error', content)
+        self.assertIn('AccessError', content['error']['data']['name'])

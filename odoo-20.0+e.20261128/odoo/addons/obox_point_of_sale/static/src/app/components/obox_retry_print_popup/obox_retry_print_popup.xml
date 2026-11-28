@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="obox_point_of_sale.OboxRetryPrintPopup" t-inherit="point_of_sale.RetryPrintPopup" t-inherit-mode="primary">
+        <xpath expr="//p[@t-if='this.props.message']" position="after">
+            <p t-if="this.canFix"><a href="#" class="o_obox_fix text-primary text-decoration-underline" t-on-click.prevent="this.onClickFix" t-out="this.oboxProps.fix.text"/></p>
+            <p t-else="" class="o_obox_fix" t-out="this.oboxProps.fix.text"/>
+        </xpath>
+    </t>
+</templates>

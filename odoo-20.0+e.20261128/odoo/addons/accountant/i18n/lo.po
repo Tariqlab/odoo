@@ -1,0 +1,165 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * accountant
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:49+0000\n"
+"PO-Revision-Date: 2026-11-02 03:19+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/accountant/"
+"lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: accountant
+#: model:ir.module.module,description:base.module_accountant
+msgid ""
+"\n"
+"Accounting Access Rights\n"
+"========================\n"
+"It gives the Administrator user access to all accounting features such as "
+"journal items and the chart of accounts.\n"
+"\n"
+"It assigns manager and user access rights to the Administrator for the "
+"accounting application and only user rights to the Demo user.\n"
+msgstr ""
+"\n"
+"ສິດທິການເຂົ້າເຖິງການບັນຊີ\n"
+"========================\n"
+"ມັນໃຫ້ສິດຜູ້ດູແລລະບົບເຂົ້າເຖິງຄຸນສົມບັດການບັນຊີທັງໝົດ ເຊັ່ນ: ລາຍການບັນຊີປະຈຳວັນ ແລະ ຜັງບັນຊີ.\n"
+"\n"
+"ມັນກຳນົດສິດການເຂົ້າເຖິງລະດັບຜູ້ຈັດການ ແລະ ຜູ້ໃຊ້ທົ່ວໄປໃຫ້ແກ່ຜູ້ດູແລລະບົບ ສຳລັບໂປຣແກຣມບັນຊີ ແລະ ໃຫ້ພຽງແ"
+"ຕ່ສິດຜູ້ໃຊ້ທົ່ວໄປແກ່ຜູ້ໃຊ້ Demo.\n"
+
+#. module: accountant
+#: model:ir.model,name:accountant.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "ແມ່ແບບຜັງບັນຊີ"
+
+#. module: accountant
+#: model:ir.module.module,shortdesc:base.module_accountant
+#: model:ir.ui.menu,name:accountant.menu_accounting
+#: model_terms:ir.ui.view,arch_db:accountant.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:accountant.res_partner_view_form
+msgid "Accounting"
+msgstr "ການບັນຊີ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.account_assets_liabilities_menu
+msgid "Assets & Liabilities"
+msgstr "ຊັບສິນ ແລະ ໜີ້ສິນ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_balance_sheet
+msgid "Balance Sheet"
+msgstr "ໃບສະຫຼຸບຊັບສົມບັດ"
+
+#. module: accountant
+#: model:res.groups,name:accountant.group_account_user
+msgid "Bookkeeper"
+msgstr "ຜູ້ລົງບັນຊີ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_cash_flow
+msgid "Cash Flow Statement"
+msgstr "ໃບລາຍງານກະແສເງິນສົດ"
+
+#. module: accountant
+#: model:ir.model,name:accountant.model_res_company
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: accountant
+#: model:ir.model.fields,field_description:accountant.field_account_chart_template__display_name
+#: model:ir.model.fields,field_description:accountant.field_account_move__display_name
+#: model:ir.model.fields,field_description:accountant.field_res_company__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_exec_summary
+msgid "Executive Summary"
+msgstr "ບົດສະຫຼຸບສຳລັບຜູ້ບໍລິຫານ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_general_ledger
+msgid "General Ledger"
+msgstr "ບັນຊີແຍກປະເພດທົ່ວໄປ"
+
+#. module: accountant
+#: model:ir.model.fields,field_description:accountant.field_account_chart_template__id
+#: model:ir.model.fields,field_description:accountant.field_account_move__id
+#: model:ir.model.fields,field_description:accountant.field_res_company__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: accountant
+#: model:ir.model.fields,field_description:accountant.field_res_company__account_tax_return_journal_id
+msgid "Journal"
+msgstr "ປຶ້ມບັນຊີປະຈຳວັນ"
+
+#. module: accountant
+#: model:ir.model,name:accountant.model_account_move
+msgid "Journal Entry"
+msgstr "ລາຍການບັນຊີປະຈຳວັນ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.account_reports_audit_menu
+msgid "Ledgers"
+msgstr "ປຶ້ມບັນຊີແຍກປະເພດ"
+
+#. module: accountant
+#. odoo-javascript
+#: code:addons/accountant/static/src/js/tours/accountant.js:0
+msgid "Let’s automate your bills, bank transactions and accounting processes."
+msgstr ""
+"ມາເລີ່ມເຮັດໃຫ້ໃບບິນ, ທຸລະກຳທະນາຄານ ແລະ ຂັ້ນຕອນການບັນຊີຂອງທ່ານເປັນລະບົບອັດຕະໂນມັດກັນເຖາະ."
+
+#. module: accountant
+#: model:ir.module.module,summary:base.module_accountant
+msgid "Manage financial and analytic accounting"
+msgstr "ຈັດການບັນຊີການເງິນ ແລະ ບັນຊີວິເຄາະ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_profit_and_loss
+msgid "Profit and Loss"
+msgstr "ກຳໄລ ແລະ ຂາດທຶນ"
+
+#. module: accountant
+#: model:res.groups,name:accountant.group_account_readonly
+msgid "Read-only"
+msgstr "ອ່ານຢ່າງດຽວ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_gt
+msgid "Tax Report"
+msgstr "ລາຍງານອາກອນ"
+
+#. module: accountant
+#: model:ir.ui.menu,name:accountant.menu_action_account_report_coa
+msgid "Trial Balance"
+msgstr "ໃບດຸ່ນດ່ຽງ"
+
+#. module: accountant
+#: model:res.groups,comment:accountant.group_account_user
+msgid ""
+"access to all Accounting features, including reporting, asset management, "
+"analytic accounting, without configuration rights."
+msgstr ""
+"ເຂົ້າເຖິງທຸກຄຸນສົມບັດຂອງການບັນຊີ, ລວມທັງການລາຍງານ, ການຈັດການຊັບສິນ, ການບັນຊີວິເຄາະ, ໂດຍບໍ່ມີສິດໃນ"
+"ການຕັ້ງຄ່າ."
+
+#. module: accountant
+#: model:res.groups,comment:accountant.group_account_readonly
+msgid ""
+"access to all the accounting data but in readonly mode, no actions allowed."
+msgstr ""
+"ເຂົ້າເຖິງຂໍ້ມູນການບັນຊີທັງໝົດ ແຕ່ຢູ່ໃນໂໝດອ່ານຢ່າງດຽວ, ບໍ່ອະນຸຍາດໃຫ້ດຳເນີນການໃດໆ."

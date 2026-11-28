@@ -1,0 +1,187 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sale_renting_crm
+#
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+# Cristina Paniagua Ramiro <crpan@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~18.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-04 18:09+0000\n"
+"PO-Revision-Date: 2026-11-20 11:04+0000\n"
+"Last-Translator: Cristina Paniagua Ramiro <crpan@odoo.com>\n"
+"Language-Team: Portuguese <https://translate.odoo.com/projects/odoo-20/"
+"sale_renting_crm/pt/>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: sale_renting_crm
+#: model:ir.module.module,description:base.module_sale_renting_crm
+msgid ""
+"\n"
+"This module adds a shortcut on one or several opportunity cases in the CRM.\n"
+"===========================================================================\n"
+"\n"
+"This shortcut allows you to generate a rental order based on the selected "
+"case.\n"
+msgstr ""
+"\n"
+"Este módulo adiciona um atalho a um ou vários casos de oportunidade no CRM.\n"
+"===========================================================================\n"
+"\n"
+"Este atalho permite gerar uma ordem de aluguer com base no caso "
+"selecionado.\n"
+
+#. module: sale_renting_crm
+#: model_terms:ir.ui.view,arch_db:sale_renting_crm.crm_case_form_view_oppor
+msgid "<span class=\"o_stat_text\"> Rental Orders</span>"
+msgstr "<span class=\"o_stat_text\"> Pedidos de aluguer</span>"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__lead_id
+msgid "Associated Lead"
+msgstr "Lead associado"
+
+#. module: sale_renting_crm
+#: model_terms:ir.ui.view,arch_db:sale_renting_crm.crm_lead_rental_view_form
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: sale_renting_crm
+#: model:ir.model,name:sale_renting_crm.model_crm_lead_rental
+msgid "Convert Lead to Rental Order"
+msgstr "Converter lead em pedido de aluguer"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields.selection,name:sale_renting_crm.selection__crm_lead_rental__action__create
+msgid "Create a new customer"
+msgstr "Criar um novo cliente"
+
+#. module: sale_renting_crm
+#: model:ir.model,website_form_label:sale_renting_crm.model_crm_lead
+msgid "Create an Opportunity"
+msgstr "Criar uma oportunidade"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__partner_id
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__display_name
+#: model:ir.model.fields,field_description:sale_renting_crm.field_sale_order__display_name
+msgid "Display Name"
+msgstr "Nome a apresentar"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields.selection,name:sale_renting_crm.selection__crm_lead_rental__action__nothing
+msgid "Do not link to a customer"
+msgstr "Não vincular a um cliente"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead__id
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__id
+#: model:ir.model.fields,field_description:sale_renting_crm.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__write_uid
+msgid "Last Updated by"
+msgstr "Última atualização por"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__write_date
+msgid "Last Updated on"
+msgstr "Última atualização em"
+
+#. module: sale_renting_crm
+#: model:ir.model,name:sale_renting_crm.model_crm_lead
+msgid "Lead"
+msgstr "Lead"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields.selection,name:sale_renting_crm.selection__crm_lead_rental__action__exist
+msgid "Link to an existing customer"
+msgstr "Associar a um cliente existente"
+
+#. module: sale_renting_crm
+#: model:ir.actions.act_window,name:sale_renting_crm.crm_lead_to_rental_action
+#: model_terms:ir.ui.view,arch_db:sale_renting_crm.crm_case_form_view_oppor
+#: model_terms:ir.ui.view,arch_db:sale_renting_crm.crm_lead_rental_view_form
+msgid "New Rental"
+msgstr "Novo aluguer"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead__rental_order_count
+msgid "Number of Rental Orders"
+msgstr "Número de pedidos de aluguer"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead__rental_quotation_count
+msgid "Number of Rental Quotations"
+msgstr "Número de orçamentos por aluguer"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_sale_order__opportunity_id
+msgid "Opportunity"
+msgstr "Oportunidade"
+
+#. module: sale_renting_crm
+#: model:ir.module.module,shortdesc:base.module_sale_renting_crm
+msgid "Opportunity to Rental"
+msgstr "Oportunidade para aluguer"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead_rental__action
+msgid "Rental Customer"
+msgstr "Cliente de aluguer"
+
+#. module: sale_renting_crm
+#. odoo-python
+#: code:addons/sale_renting_crm/models/crm_lead.py:0
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead__rental_order_ids
+msgid "Rental Orders"
+msgstr "Pedidos de aluguer"
+
+#. module: sale_renting_crm
+#: model_terms:ir.ui.view,arch_db:sale_renting_crm.crm_case_form_view_oppor
+msgid "Rentals"
+msgstr "Alugueres"
+
+#. module: sale_renting_crm
+#: model:ir.model,name:sale_renting_crm.model_sale_order
+msgid "Sales Order"
+msgstr "Ordem de venda"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,field_description:sale_renting_crm.field_crm_lead__rental_amount_total
+msgid "Sum of Rental Orders"
+msgstr "Resumo dos pedidos de aluguer"
+
+#. module: sale_renting_crm
+#: model:ir.model.fields,help:sale_renting_crm.field_crm_lead__rental_amount_total
+msgid "Total of Confirmed Orders"
+msgstr "Total de pedidos confirmados"
+
+#. module: sale_renting_crm
+#. odoo-python
+#: code:addons/sale_renting_crm/wizard/crm_lead_rental.py:0
+msgid "You can only apply this action from a lead."
+msgstr "Só pode aplicar esta ação a partir de um lead."

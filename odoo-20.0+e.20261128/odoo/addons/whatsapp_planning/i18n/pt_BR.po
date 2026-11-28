@@ -1,0 +1,332 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * whatsapp_planning
+#
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026.
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:55+0000\n"
+"PO-Revision-Date: 2026-11-09 18:33+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/"
+"odoo-20/whatsapp_planning/pt_BR/>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/models/planning_slot.py:0
+msgid "%(start)s → %(end)s"
+msgstr "%(start)s → %(end)s"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.template_configure_list_wizard
+msgid "Account"
+msgstr "Conta"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_assigned_shift_account
+msgid "Assigned Shift Account"
+msgstr "Conta do turno atribuído"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_assigned_shift_status
+msgid "Assigned Shift Status"
+msgstr "Status do turno atribuído"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__wa_template_assigned_shift
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__wa_template_assigned_shift
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_assigned_shift
+msgid "Assigned Shift Template"
+msgstr "Modelo de turno atribuído"
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/models/planning_planning.py:0
+#: code:addons/whatsapp_planning/models/planning_slot.py:0
+msgid ""
+"Can't send whatsapp message as the needed template has not been approved"
+msgstr ""
+"Não é possível enviar mensagem de WhatsApp, pois o modelo necessário não foi "
+"aprovado"
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/models/planning_planning.py:0
+#: code:addons/whatsapp_planning/models/planning_slot.py:0
+msgid "Can't send whatsapp message as the needed template is not present"
+msgstr ""
+"Não é possível enviar mensagem de WhatsApp, pois o modelo necessário não "
+"está presente"
+
+#. module: whatsapp_planning
+#: model:ir.model,name:whatsapp_planning.model_res_company
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: whatsapp_planning
+#: model:ir.model,name:whatsapp_planning.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configurações"
+
+#. module: whatsapp_planning
+#: model:ir.model,website_form_label:whatsapp_planning.model_planning_slot
+msgid "Create a Shift"
+msgstr "Criar um turno"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_planning__display_name
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_send__display_name
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__display_name
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__display_name
+msgid "Display Name"
+msgstr "Nome exibido"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields.selection,name:whatsapp_planning.selection__res_company__planning_medium__mail
+msgid "Email"
+msgstr "E-mail"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.res_config_settings_view_form
+msgid "Go to the Whatsapp Planning wizard"
+msgstr "Ir para o assistente de planejamento de WhatsApp"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_planning__id
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_send__id
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_slot__id
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__id
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__id
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__id
+msgid "ID"
+msgstr "ID"
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/models/planning_planning.py:0
+#: code:addons/whatsapp_planning/models/planning_slot.py:0
+msgid ""
+"If you are unable to work an assigned shift please unassign yourself at "
+"least %s day(s) before the shift starts."
+msgstr ""
+"Se você não puder trabalhar em um turno atribuído, por favor, cancele sua "
+"atribuição pelo menos %s dia(s) antes do início do turno."
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/models/planning_planning.py:0
+#: code:addons/whatsapp_planning/models/planning_slot.py:0
+msgid ""
+"If you need to change a shift, please contact your colleagues to request a "
+"shift exchange."
+msgstr ""
+"Se você precisar alterar um turno, por favor, entre em contato com seus "
+"colegas para solicitar uma troca de turno."
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__is_wa_template_planning_approved
+msgid "Is Wa Template Planning Approved"
+msgstr "O modelo de planejamento de WhatsApp está aprovado"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.res_config_settings_view_form
+msgid ""
+"It seems that one or more of your whatsapp templates are not configured."
+msgstr ""
+"Parece que um ou mais de seus modelos de WhatsApp não estão configurados."
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__write_uid
+msgid "Last Updated by"
+msgstr "Última atualização por"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__write_date
+msgid "Last Updated on"
+msgstr "Última atualização em"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_open_shift_available_account
+msgid "Open Shift Account"
+msgstr "Conta do turno aberto"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_open_shift_available_status
+msgid "Open Shift Status"
+msgstr "Status do turno aberto"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__wa_template_open_shift_available
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__wa_template_open_shift_available
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_open_shift_available
+msgid "Open Shift Template"
+msgstr "Modelos de cronogramas"
+
+#. module: whatsapp_planning
+#: model:ir.model,name:whatsapp_planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "Turno de planejamento"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.employee_no_phone_list_wizard
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.hr_employee_view_form_phone
+msgid ""
+"Please add a work phone number for the following employee(s) so that they "
+"can receive their planning:"
+msgstr ""
+"Por favor, adicione um número de telefone comercial para o(s) seguinte(s) "
+"Funcionário(s) para que eles possam receber seu Planejamento:"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_schedule_published_account
+msgid "Publish Schedule Account"
+msgstr "Conta da publicação da escala"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_schedule_published_status
+msgid "Publish Schedule Status"
+msgstr "Status da publicação da escala"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_shift_reassigned_account
+msgid "Reassigned Shift Account"
+msgstr "Conta do turno reatribuído"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_shift_reassigned_status
+msgid "Reassigned Shift Status"
+msgstr "Status do turno reatribuído"
+
+#. module: whatsapp_planning
+#: model:ir.model,name:whatsapp_planning.model_planning_planning
+msgid "Schedule"
+msgstr "Agendar"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__wa_template_schedule_published
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__wa_template_schedule_published
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_schedule_published
+msgid "Schedule Publishing Template"
+msgstr "Modelo de publicação da escala"
+
+#. module: whatsapp_planning
+#: model:ir.model,name:whatsapp_planning.model_planning_send
+#: model:ir.model.fields,field_description:whatsapp_planning.field_planning_send__sending_medium
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__planning_medium
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__planning_medium
+msgid "Send Planning"
+msgstr "Enviar planejamento"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.res_config_settings_view_form
+msgid "Send employees their schedule via:"
+msgstr "Enviar a escala aos Funcionários via:"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_company__wa_template_shift_reassigned
+#: model:ir.model.fields,field_description:whatsapp_planning.field_res_config_settings__wa_template_shift_reassigned
+#: model:ir.model.fields,field_description:whatsapp_planning.field_whatsapp_planning_template_configure__wa_template_shift_reassigned
+msgid "Shift Reassigned Template"
+msgstr "Modelo de turno reatribuído"
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/models/planning_slot.py:0
+msgid "Shift published but not sent: its employees have no work phone number."
+msgstr ""
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/wizard/planning_send.py:0
+msgid "Shifts published: employees without a work phone number were skipped"
+msgstr ""
+"Turnos publicados: funcionários sem um número de telefone comercial foram "
+"ignorados"
+
+#. module: whatsapp_planning
+#. odoo-python
+#: code:addons/whatsapp_planning/wizard/planning_send.py:0
+msgid "Some employees are missing a work phone number"
+msgstr "Alguns funcionários estão sem um número de Telefone comercial"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.template_configure_list_wizard
+msgid "Status"
+msgstr "Status"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.template_configure_list_wizard
+msgid "Submit for Approval"
+msgstr "Enviar para aprovação"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.template_configure_list_wizard
+msgid "Template"
+msgstr "Modelo"
+
+#. module: whatsapp_planning
+#: model:ir.actions.act_window,name:whatsapp_planning.action_template_configure_list_wizard
+msgid "Test"
+msgstr "Teste"
+
+#. module: whatsapp_planning
+#: model:ir.module.module,description:base.module_whatsapp_planning
+msgid "This module Integrates Planning with WhatsApp"
+msgstr "Este módulo integra o Planejamento com o WhatsApp"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.template_configure_list_wizard
+msgid "Type"
+msgstr "Tipo"
+
+#. module: whatsapp_planning
+#: model:ir.model.fields.selection,name:whatsapp_planning.selection__res_company__planning_medium__whatsapp
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: whatsapp_planning
+#: model:ir.module.module,shortdesc:base.module_whatsapp_planning
+msgid "WhatsApp Planning"
+msgstr "Planejamento do WhatsApp"
+
+#. module: whatsapp_planning
+#: model_terms:ir.ui.view,arch_db:whatsapp_planning.template_configure_list_wizard
+msgid ""
+"WhatsApp templates must be approved by Meta before you can use them. This "
+"process usually takes 1–2 working days.\n"
+"                    <br/>\n"
+"                    Select the WhatsApp account that will be used to send "
+"your employees their schedules:"
+msgstr ""
+"Os modelos do WhatsApp devem ser aprovados pela Meta antes que você possa "
+"usá-los. Esse processo geralmente leva de 1 a 2 dias úteis.\n"
+"                    <br/>\n"
+"                    Selecione a conta do WhatsApp que será usada para enviar "
+"os horários aos seus funcionários:"
+
+#. module: whatsapp_planning
+#: model:ir.model,name:whatsapp_planning.model_whatsapp_planning_template_configure
+msgid "Whatsapp Planning Wizard"
+msgstr "Assistente de Planejamento do WhatsApp"

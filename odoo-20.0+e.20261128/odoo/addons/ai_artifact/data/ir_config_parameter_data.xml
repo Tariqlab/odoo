@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="ir_config_parameter_ai_tool_result_storage_threshold_bytes" model="ir.config_parameter">
+        <field name="key">ai.tool_result_storage_threshold_bytes</field>
+        <field name="value">131072</field> <!-- 128 KiB; zero disables tool result storage. -->
+    </record>
+</odoo>

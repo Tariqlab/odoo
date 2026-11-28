@@ -1,0 +1,92 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_portal
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-02 17:48+0000\n"
+"PO-Revision-Date: 2026-11-21 11:24+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"ai_portal/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_portal
+#: model:ir.module.module,description:base.module_ai_portal
+msgid ""
+"\n"
+"This module integrates AI functionality with the portal user experience.\n"
+"\n"
+"It provides the foundation for AI-related access management through the portal,\n"
+"including the generation and handling of MCP keys for authenticated portal users.\n"
+msgstr ""
+"\n"
+"Acest modul integrează funcționalități AI în experiența utilizatorilor "
+"portalului.\n"
+"\n"
+"Oferă baza pentru gestionarea accesului la funcțiile AI prin portal,\n"
+"inclusiv generarea și administrarea cheilor MCP pentru utilizatorii "
+"autentificați ai portalului.\n"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "/mcp"
+msgstr "/mcp"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "<Pick a name>"
+msgstr "<Alegeți un nume>"
+
+#. module: ai_portal
+#: model:ir.module.module,shortdesc:base.module_ai_portal
+msgid "AI Portal"
+msgstr "Portal AI"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Authorization: Bearer"
+msgstr "Autorizare: Bearer"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Header:"
+msgstr "Antet:"
+
+#. module: ai_portal
+#: model:ir.module.module,summary:base.module_ai_portal
+msgid "Portal integration for AI services"
+msgstr "Integrare a portalului cu serviciile AI"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Server Name:"
+msgstr "Numele serverului:"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "Server URL:"
+msgstr "Adresa URL a serverului:"
+
+#. module: ai_portal
+#. odoo-javascript
+#: code:addons/ai_portal/static/src/xml/portal_security.xml:0
+msgid "To connect via MCP, add these details to your AI Assistant's settings:"
+msgstr ""
+"Pentru a vă conecta prin MCP, adăugați aceste detalii în setările "
+"asistentului AI:"

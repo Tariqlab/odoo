@@ -1,0 +1,274 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * website_appointment_sale
+#
+# Ciocoiu Beatrice-Flavia <ciocoiuflavia008@gmail.com>, 2025.
+# Alin Ilie <alin.ilie@logit-solutions.com>, 2025.
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~18.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:53+0000\n"
+"PO-Revision-Date: 2026-11-21 05:06+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"website_appointment_sale/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_sale_confirmation_cards
+msgid "<i class=\"oi me-1\" data-icon=\"check\" role=\"img\"/>Booked"
+msgstr "<i class=\"oi me-1\" data-icon=\"check\" role=\"img\"/>Rezervat"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_sale_confirmation_cards
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"schedule\" role=\"img\"/>Awaiting Payment"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"schedule\" role=\"img\"/>În așteptarea "
+"plății"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_sale_confirmation_cards
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"warning\" role=\"img\"/>\n"
+"                            Please Contact Us"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"warning\" role=\"img\"/>\n"
+"                            Contactați-ne"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_sale_confirmation_cards
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"thumb_up\"/>Reserved"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"thumb_up\"/>Rezervat"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_appointment_type
+msgid "Appointment Type"
+msgstr "Tip întâlnire"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__calendar_event_id
+msgid "Booking"
+msgstr "Rezervare"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order_line__calendar_booking_ids
+msgid "Bookings"
+msgstr "Rezervări"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_calendar_event
+msgid "Calendar Event"
+msgstr "Eveniment calendar"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.calendar_event_sale_order_create_view_form
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.calendar_event_view_form
+msgid "Create Order"
+msgstr "Creează comanda"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_calendar_event_sale_order_create
+msgid "Create SO from Meeting"
+msgstr "Creează comanda de vânzare din întâlnire"
+
+#. module: website_appointment_sale
+#. odoo-python
+#: code:addons/website_appointment_sale/models/calendar_event.py:0
+msgid "Create a Sale Order for %s"
+msgstr "Creează o comandă de vânzare pentru %s"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__create_date
+msgid "Created on"
+msgstr "Creat în"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_appointment_type__display_name
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_booking__display_name
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event__display_name
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__display_name
+#: model:ir.model.fields,field_description:website_appointment_sale.field_product_product__display_name
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order__display_name
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: website_appointment_sale
+#: model:ir.module.module,description:base.module_website_appointment_sale
+msgid ""
+"Enable a payment step to your bookings, using the e-commerce features of the "
+"website."
+msgstr ""
+"Adaugă o etapă de plată rezervărilor folosind funcționalitățile de comerț "
+"electronic ale site-ului."
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_appointment_type__id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_booking__id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event__id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_product_product__id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order__id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_product_product__is_booking_fee
+msgid "Is Booking Fee"
+msgstr "Este taxă de rezervare"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__write_uid
+msgid "Last Updated by"
+msgstr "Ultima actualizare făcută de"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualizare pe"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order_line__calendar_event_id
+msgid "Meeting"
+msgstr "Întâlnire"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_calendar_booking
+msgid "Meeting Booking"
+msgstr "Rezervare întâlnire"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_sale_order__calendar_event_count
+msgid "Meetings"
+msgstr "Întâlniri"
+
+#. module: website_appointment_sale
+#. odoo-python
+#: code:addons/website_appointment_sale/models/sale_order.py:0
+msgid ""
+"Oops! The following timeslots have been booked in the meantime and were "
+"removed from your cart:\n"
+"\n"
+"%(bookings)s"
+msgstr ""
+"Ups! Următoarele intervale au fost rezervate între timp și au fost eliminate "
+"din coș:\n"
+"\n"
+"%(bookings)s"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.website_sale_confirmation_appointment
+msgid "Oops, it looks like the following Meeting(s) were not booked smoothly:"
+msgstr "Se pare că următoarele întâlniri nu au fost rezervate cu succes:"
+
+#. module: website_appointment_sale
+#: model:ir.module.module,shortdesc:base.module_website_appointment_sale
+msgid "Pay to Book with eCommerce"
+msgstr "Plătește pentru rezervare prin comerț electronic"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_form
+msgid "Proceed to Checkout"
+msgstr "Continuă la finalizarea comenzii"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_form
+msgid "Proceed to Payment"
+msgstr "Continuă la plată"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_product_product
+msgid "Product Variant"
+msgstr "Varianta de produs"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,help:website_appointment_sale.field_calendar_event__appointment_type_has_payment_step
+msgid "Require visitors to pay to confirm their booking"
+msgstr "Solicită vizitatorilor să plătească pentru a-și confirma rezervarea"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_booking__order_line_id
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event__sale_order_line_ids
+msgid "Sale Order Line"
+msgstr "Linie comandă de vânzare"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Comanda de vânzare"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event__sale_order_count
+msgid "Sales Order Count"
+msgstr "Număr comenzi de vânzare"
+
+#. module: website_appointment_sale
+#: model:ir.model,name:website_appointment_sale.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Linie comandă de vânzare"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event__show_create_so_btn
+msgid "Show Create So Btn"
+msgstr "Afișează butonul de creare a comenzii de vânzare"
+
+#. module: website_appointment_sale
+#. odoo-python
+#: code:addons/website_appointment_sale/models/calendar_booking.py:0
+msgid ""
+"The following bookings were not confirmed due to insufficient availability "
+"or configuration changes: %s"
+msgstr ""
+"Următoarele rezervări nu au fost confirmate din cauza disponibilității "
+"insuficiente sau a modificărilor de configurare: %s"
+
+#. module: website_appointment_sale
+#. odoo-javascript
+#: code:addons/website_appointment_sale/static/src/views/popover/popover.xml:0
+msgid "This appointment is not linked to any sale order."
+msgstr "Această programare nu este asociată niciunei comenzi de vânzare."
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_sale_confirmation_cards
+msgid "Timezone:"
+msgstr "Fus orar:"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event_sale_order_create__total_capacity_reserved
+msgid "Total Reserved"
+msgstr "Totalul rezervat"
+
+#. module: website_appointment_sale
+#: model:ir.model.fields,field_description:website_appointment_sale.field_calendar_event__appointment_type_has_payment_step
+msgid "Up-front Payment"
+msgstr "Plată în avans"
+
+#. module: website_appointment_sale
+#: model_terms:ir.ui.view,arch_db:website_appointment_sale.appointment_sale_confirmation_cards
+msgid "View Details"
+msgstr "Vizualizați detalii"
+
+#. module: website_appointment_sale
+#: model:ir.module.module,summary:base.module_website_appointment_sale
+msgid "eCommerce on appointments"
+msgstr "Comerț electronic pentru programări"

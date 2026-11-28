@@ -1,0 +1,309 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sale_account_accountant
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.3a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:52+0000\n"
+"PO-Revision-Date: 2026-11-08 05:33+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"sale_account_accountant/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: sale_account_accountant
+#: model:ir.module.module,description:base.module_sale_account_accountant
+msgid ""
+"\n"
+"Notify that a matching sale order exists in the reconciliation widget.\n"
+msgstr ""
+"\n"
+"ແຈ້ງເຕືອນວ່າມີໃບສັ່ງຂາຍທີ່ກົງກັນຢູ່ໃນເຄື່ອງມືການກວດສອບຍອດ.\n"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid ""
+"Accounts used by the inventory valuation report to accrue the value of goods "
+"delivered but not invoiced yet, or invoiced but not delivered yet."
+msgstr ""
+"ບັນຊີທີ່ໃຊ້ໂດຍລາຍງານການຕີມູນຄ່າສາງ ເພື່ອບັນທຶກມູນຄ່າຂອງສິນຄ້າທີ່ຈັດສົ່ງແລ້ວແຕ່ຍັງບໍ່ທັນໄດ້ອອກໃບແຈ້ງໜີ້, ຫຼື "
+"ອອກໃບແຈ້ງໜີ້ແລ້ວແຕ່ຍັງບໍ່ທັນໄດ້ຈັດສົ່ງ."
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order.py:0
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order__accrual_move_ids
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_view_form
+msgid "Accrual Entries"
+msgstr "ລາຍການຄ້າງຮັບ-ຄ້າງຈ່າຍ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order__accrual_move_count
+msgid "Accrual Move Count"
+msgstr "ຈຳນວນລາຍການເຄື່ອນໄຫວຄ້າງຮັບ-ຄ້າງຈ່າຍ"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Accrued Revenue Entry"
+msgstr "ລາຍການລາຍຮັບຄ້າງຮັບ"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Active Accrual Entries"
+msgstr ""
+
+#. module: sale_account_accountant
+#: model:ir.module.module,summary:base.module_sale_account_accountant
+msgid "Bridge between Sale and Accounting"
+msgstr "ການເຊື່ອມຕໍ່ລະຫວ່າງການຂາຍ ແລະ ການບັນຊີ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_res_config_settings
+msgid "Config Settings"
+msgstr "ການຕັ້ງຄ່າລະບົບ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order_line__unit_cost
+msgid "Cost by Unit"
+msgstr "ຕົ້ນທຶນຕໍ່ຫົວໜ່ວຍ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_list
+msgid "Create Accrual Entries"
+msgstr "ສ້າງລາຍການຄ້າງຮັບ-ຄ້າງຈ່າຍ"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Create Invoiced Not Delivered Entry"
+msgstr "ສ້າງລາຍການອອກໃບແຈ້ງໜີ້ແລ້ວຍັງບໍ່ໄດ້ຈັດສົ່ງ"
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order_line.py:0
+msgid "Create Invoices to be Issued Entry"
+msgstr "ສ້າງລາຍການໃບແຈ້ງໜີ້ທີ່ຕ້ອງອອກ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Customer"
+msgstr "ລູກຄ້າ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_list
+msgid "Description"
+msgstr ""
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_advance_payment_inv__display_name
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only lines for product invoiced on delivered quantities"
+msgstr "ສະແດງສະເພາະລາຍການສິນຄ້າທີ່ອອກໃບແຈ້ງໜີ້ຕາມຈຳນວນທີ່ຈັດສົ່ງ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only lines for product invoiced on ordered quantities"
+msgstr "ສະແດງສະເພາະລາຍການສິນຄ້າທີ່ອອກໃບແຈ້ງໜີ້ຕາມຈຳນວນທີ່ສັ່ງຊື້"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only non-storable goods lines"
+msgstr "ສະແດງສະເພາະລາຍການສິນຄ້າທີ່ບໍ່ແມ່ນສິນຄ້າໃນສາງ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only service lines"
+msgstr "ສະແດງສະເພາະລາຍການບໍລິການ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Display only storable goods lines"
+msgstr "ສະແດງສະເພາະລາຍການສິນຄ້າທີ່ເກັບໃນສາງໄດ້"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "For the Last 365 Days"
+msgstr "ສຳລັບ 365 ມື້ຜ່ານມາ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_advance_payment_inv__id
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Invoice on Delivered"
+msgstr "ອອກໃບແຈ້ງໜີ້ຕາມການຈັດສົ່ງ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Invoice on Ordered"
+msgstr "ອອກໃບແຈ້ງໜີ້ຕາມການສັ່ງຊື້"
+
+#. module: sale_account_accountant
+#: model:ir.actions.act_window,name:sale_account_accountant.sale_order_line_accrual_deferred_revenues_action
+#: model:ir.ui.menu,name:sale_account_accountant.menu_sale_order_line_accrual_deferred_revenues_action
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid "Invoiced Not Delivered"
+msgstr "ອອກໃບແຈ້ງໜີ້ແລ້ວຍັງບໍ່ໄດ້ຈັດສົ່ງ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoiced_not_delivered_id
+msgid "Invoiced Not Delivered Account"
+msgstr "ບັນຊີອອກໃບແຈ້ງໜີ້ແລ້ວຍັງບໍ່ໄດ້ຈັດສົ່ງ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoiced_not_delivered_active
+msgid "Invoiced Not Delivered Account Active"
+msgstr "ເປີດໃຊ້ງານບັນຊີອອກໃບແຈ້ງໜີ້ແລ້ວຍັງບໍ່ໄດ້ຈັດສົ່ງ"
+
+#. module: sale_account_accountant
+#: model:ir.actions.act_window,name:sale_account_accountant.sale_order_line_accrual_to_bill_action
+#: model:ir.ui.menu,name:sale_account_accountant.menu_sale_order_line_accrual_to_bill_action
+msgid "Invoices To Be Issued"
+msgstr "ໃບແຈ້ງໜີ້ທີ່ຕ້ອງອອກ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid "Invoices to be Issued"
+msgstr "ໃບແຈ້ງໜີ້ທີ່ຕ້ອງອອກ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoices_to_issue_id
+msgid "Invoices to be Issued Account"
+msgstr "ບັນຊີໃບແຈ້ງໜີ້ທີ່ຕ້ອງອອກ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_res_config_settings__account_invoices_to_issue_active
+msgid "Invoices to be Issued Account Active"
+msgstr "ເປີດໃຊ້ງານບັນຊີໃບແຈ້ງໜີ້ທີ່ຕ້ອງອອກ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Only storable goods valued in perpetual (at invoicing)"
+msgstr ""
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Order Reference"
+msgstr "ໝາຍເລກອ້າງອີງໃບສັ່ງຂາຍ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Perpetual Valuation"
+msgstr ""
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Product Category"
+msgstr "ໝວດໝູ່ສິນຄ້າ"
+
+#. module: sale_account_accountant
+#: model:ir.module.module,shortdesc:base.module_sale_account_accountant
+msgid "Sale Accounting"
+msgstr "ການບັນຊີການຂາຍ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.res_config_settings_view_form
+msgid "Sale Accruals:"
+msgstr "ລາຍການຄ້າງຮັບ-ຄ້າງຈ່າຍຈາກການຂາຍ:"
+
+#. module: sale_account_accountant
+#. odoo-javascript
+#: code:addons/sale_account_accountant/static/src/components/bank_reconciliation/button_list/button_list.js:0
+#: model:ir.ui.menu,name:sale_account_accountant.sale_accountant_accrual_menu
+msgid "Sales"
+msgstr "ການຂາຍ"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_sale_advance_payment_inv
+msgid "Sales Advance Payment Invoice"
+msgstr "ໃບແຈ້ງໜີ້ເງິນຈ່າຍລ່ວງໜ້າຈາກການຂາຍ"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_sale_order
+msgid "Sales Order"
+msgstr "ໃບສັ່ງຂາຍ"
+
+#. module: sale_account_accountant
+#: model:ir.model,name:sale_account_accountant.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "ລາຍການໃບສັ່ງຂາຍ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_list
+msgid "Sales Order Lines"
+msgstr "ລາຍການໃບສັ່ງຂາຍ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Sales Order Lines processed during last 365 days"
+msgstr "ລາຍການໃບສັ່ງຂາຍທີ່ດຳເນີນການໃນລະຫວ່າງ 365 ມື້ຜ່ານມາ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Service"
+msgstr "ບໍລິການ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,field_description:sale_account_accountant.field_sale_order_line__total_cost
+msgid "Total Cost"
+msgstr "ຕົ້ນທຶນລວມ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Tracked Goods"
+msgstr "ສິນຄ້າທີ່ມີການຕິດຕາມ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_list
+msgid "Unit Cost"
+msgstr "ຕົ້ນທຶນຕໍ່ຫົວໜ່ວຍ"
+
+#. module: sale_account_accountant
+#: model_terms:ir.ui.view,arch_db:sale_account_accountant.sale_order_line_view_search
+msgid "Untracked Goods"
+msgstr "ສິນຄ້າທີ່ບໍ່ມີການຕິດຕາມ"
+
+#. module: sale_account_accountant
+#: model:ir.model.fields,help:sale_account_accountant.field_sale_order_line__unit_cost
+msgid ""
+"Value of the product (automatically computed in AVCO).\n"
+"        Used to value the product when the purchase cost is not known (e.g. "
+"inventory adjustment).\n"
+"        Used to compute margins on sale orders."
+msgstr ""
+"ມູນຄ່າຂອງສິນຄ້າ (ຄິດໄລ່ອັດຕະໂນມັດໃນ AVCO).\n"
+"        ໃຊ້ເພື່ອຕີມູນຄ່າສິນຄ້າເມື່ອບໍ່ຮູ້ຕົ້ນທຶນຊື້ (ຕົວຢ່າງ: ການປັບປຸງຍອດສິນຄ້າໃນສາງ).\n"
+"        ໃຊ້ເພື່ອຄິດໄລ່ກຳໄລສ່ວນຕ່າງໃນໃບສັ່ງຂາຍ."
+
+#. module: sale_account_accountant
+#. odoo-python
+#: code:addons/sale_account_accountant/models/sale_order.py:0
+msgid "id"
+msgstr "id"

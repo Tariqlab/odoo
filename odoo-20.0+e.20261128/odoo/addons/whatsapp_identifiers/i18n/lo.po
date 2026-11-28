@@ -1,0 +1,169 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * whatsapp_identifiers
+#
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:59+0000\n"
+"PO-Revision-Date: 2026-11-01 11:33+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"whatsapp_identifiers/lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.constraint,message:whatsapp_identifiers.constraint_whatsapp_partner_bsuid_uniq_account_bsuid
+msgid ""
+"A Business-Scoped User ID must be unique per WhatsApp account per partner."
+msgstr ""
+"ລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ ຕ້ອງບໍ່ຊ້ຳກັນຕໍ່ໜຶ່ງບັນຊີ WhatsApp ແລະ ຕໍ່ໜຶ່ງຄູ່ຄ້າ."
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__bsuid
+msgid "Business-Scoped User ID"
+msgstr "ລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_res_partner
+msgid "Contact"
+msgstr "ຜູ້ຕິດຕໍ່"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,website_form_label:whatsapp_identifiers.model_res_partner
+msgid "Create a Customer"
+msgstr "ສ້າງລູກຄ້າ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__create_uid
+msgid "Created by"
+msgstr "ສ້າງໂດຍ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__create_date
+msgid "Created on"
+msgstr "ສ້າງເມື່ອ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "ຊ່ອງສົນທະນາ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_account__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_discuss_channel__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_account__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__id
+msgid "ID"
+msgstr "ID"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__write_uid
+msgid "Last Updated by"
+msgstr "ປັບປຸງຫຼ້າສຸດໂດຍ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__write_date
+msgid "Last Updated on"
+msgstr "ປັບປຸງຫຼ້າສຸດເມື່ອ"
+
+#. module: whatsapp_identifiers
+#: model:ir.module.module,summary:base.module_whatsapp_identifiers
+msgid "Mandatory Support for WhatsApp Business-Scoped User IDs (BSUID)"
+msgstr "ການຮອງຮັບທີ່ຈຳເປັນສຳລັບລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ WhatsApp (BSUID)"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__partner_id
+msgid "Partner"
+msgstr "ຄູ່ຄ້າ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,help:whatsapp_identifiers.field_res_partner__wa_id
+#: model:ir.model.fields,help:whatsapp_identifiers.field_res_users__wa_id
+msgid "Phone number as stored by WhatsApp"
+msgstr "ເບີໂທລະສັບຕາມທີ່ບັນທຶກໄວ້ໂດຍ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__recipient_wa_bsuid
+msgid "Recipient Business-Scoped User ID"
+msgstr "ລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດຂອງຜູ້ຮັບ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__recipient_wa_id
+msgid "Recipient WhatsApp ID"
+msgstr "WhatsApp ID ຂອງຜູ້ຮັບ"
+
+#. module: whatsapp_identifiers
+#: model:ir.module.module,description:base.module_whatsapp_identifiers
+msgid ""
+"Retroactively add support for Business-Scoped User IDs added to Whatsapp in "
+"June 2026 as part of the username update. These allow users to contact your "
+"business without sharing their phone number.\n"
+"\n"
+"This module MUST be installed to be able to reply to incoming messages."
+msgstr ""
+"ເພີ່ມການຮອງຮັບຍ້ອນຫຼັງສຳລັບລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ ທີ່ເພີ່ມເຂົ້າໃນ Whatsapp ໃນເດືອນມິຖຸນາ 2026 ເຊິ່ງ"
+"ເປັນສ່ວນໜຶ່ງຂອງການອັບເດດຊື່ຜູ້ໃຊ້. ສິ່ງນີ້ຊ່ວຍໃຫ້ຜູ້ໃຊ້ສາມາດຕິດຕໍ່ກັບທຸລະກິດຂອງທ່ານໄດ້ໂດຍບໍ່ຕ້ອງແຈ້ງເບີໂທລະສັບ"
+"ຂອງພວກເຂົາ.\n"
+"\n"
+"ໂມດູນນີ້ຕ້ອງໄດ້ຮັບການຕິດຕັ້ງ ເພື່ອໃຫ້ສາມາດຕອບກັບຂໍ້ຄວາມທີ່ສົ່ງເຂົ້າມາໄດ້."
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__wa_account_id
+msgid "WhatsApp Account"
+msgstr "ບັນຊີ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_whatsapp_account
+msgid "WhatsApp Business Account"
+msgstr "ບັນຊີທຸລະກິດ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_whatsapp_partner_bsuid
+msgid "WhatsApp Business-Scoped User ID"
+msgstr "ລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__wa_bsuid_ids
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_users__wa_bsuid_ids
+msgid "WhatsApp Business-Scoped User IDs"
+msgstr "ລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.module.module,shortdesc:base.module_whatsapp_identifiers
+msgid "WhatsApp Identifiers"
+msgstr "ຕົວລະບຸ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_whatsapp_message
+msgid "WhatsApp Message"
+msgstr "ຂໍ້ຄວາມ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__wa_id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_users__wa_id
+msgid "WhatsApp number identifier"
+msgstr "ຕົວລະບຸເບີ WhatsApp"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__wa_bsuid
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_users__wa_bsuid
+msgid "Whatsapp Business-Scoped User ID"
+msgstr "ລະຫັດຜູ້ໃຊ້ສະເພາະທຸລະກິດ Whatsapp"

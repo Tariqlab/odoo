@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="hr_payroll.ExplanationTooltip">
+        <!-- on a card: the explanation shows when hovering the card, there is no icon -->
+        <span t-if="this.props.onCard and this.textContent" class="position-absolute top-0 bottom-0 start-0 end-0"
+              t-att-data-tooltip="this.textContent"/>
+        <div t-elif="!this.props.onCard" class="d-flex align-items-center justify-content-center">
+            <i t-if="this.textContent" 
+               class="oi oi-lg oi-filled text-info cursor-pointer" data-icon="info"
+               t-att-data-tooltip="this.textContent"/>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,123 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * hr_attendance_mantra
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:54+0000\n"
+"PO-Revision-Date: 2026-11-21 09:54+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"hr_attendance_mantra/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: hr_attendance_mantra
+#: model:ir.model,name:hr_attendance_mantra.model_hr_attendance_biometric_event
+msgid "Biometric Attendance Event"
+msgstr "Eveniment de pontare biometrică"
+
+#. module: hr_attendance_mantra
+#: model:ir.module.module,shortdesc:base.module_hr_attendance_mantra
+msgid "Biometric Attendances - Mantra"
+msgstr "Pontări biometrice - Mantra"
+
+#. module: hr_attendance_mantra
+#: model:ir.model,name:hr_attendance_mantra.model_res_company
+msgid "Company"
+msgstr "Companie"
+
+#. module: hr_attendance_mantra
+#: model:ir.model,name:hr_attendance_mantra.model_res_config_settings
+msgid "Config Settings"
+msgstr "Setări de configurare"
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_hr_attendance_biometric_event__display_name
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_company__display_name
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: hr_attendance_mantra
+#: model_terms:ir.ui.view,arch_db:hr_attendance_mantra.res_config_settings_view_form_inherit_mantra
+msgid "Generate New Token"
+msgstr "Generează un token nou"
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_hr_attendance_biometric_event__id
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_company__id
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields.selection,name:hr_attendance_mantra.selection__hr_attendance_biometric_event__provider__mantra
+#: model_terms:ir.ui.view,arch_db:hr_attendance_mantra.view_hr_attendance_biometric_event_search_mantra
+msgid "Mantra"
+msgstr "Mantra"
+
+#. module: hr_attendance_mantra
+#: model_terms:ir.ui.view,arch_db:hr_attendance_mantra.res_config_settings_view_form_inherit_mantra
+msgid "Mantra Webhook"
+msgstr "Webhook Mantra"
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_company__mantra_webhook_token
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_config_settings__mantra_webhook_token
+msgid "Mantra Webhook Token"
+msgstr "Token webhook Mantra"
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_company__mantra_webhook_url
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_res_config_settings__mantra_webhook_url
+msgid "Mantra Webhook Url"
+msgstr "Adresă URL webhook Mantra"
+
+#. module: hr_attendance_mantra
+#: model:ir.module.module,summary:base.module_hr_attendance_mantra
+msgid "Mantra biometric attendances"
+msgstr "Pontări biometrice Mantra"
+
+#. module: hr_attendance_mantra
+#. odoo-python
+#: code:addons/hr_attendance_mantra/models/res_config_settings.py:0
+msgid "Mantra webhook token generated successfully."
+msgstr "Tokenul webhook Mantra a fost generat cu succes."
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_hr_attendance_biometric_event__provider
+msgid "Provider"
+msgstr "Furnizor"
+
+#. module: hr_attendance_mantra
+#. odoo-python
+#: code:addons/hr_attendance_mantra/models/res_config_settings.py:0
+msgid "Success"
+msgstr "Succes"
+
+#. module: hr_attendance_mantra
+#: model:ir.model.fields,field_description:hr_attendance_mantra.field_hr_attendance_biometric_event__transaction_id
+msgid "Transaction ID"
+msgstr "ID tranzacție"
+
+#. module: hr_attendance_mantra
+#: model_terms:ir.ui.view,arch_db:hr_attendance_mantra.res_config_settings_view_form_inherit_mantra
+msgid ""
+"Use this URL in the Mantra device or middleware to post biometric punches."
+msgstr ""
+"Folosește această adresă URL în dispozitivul Mantra sau în middleware pentru "
+"a trimite pontările biometrice."
+
+#. module: hr_attendance_mantra
+#: model_terms:ir.ui.view,arch_db:hr_attendance_mantra.res_config_settings_view_form_inherit_mantra
+msgid "Webhook URL"
+msgstr "URL-ul webhook-ului"

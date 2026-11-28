@@ -1,0 +1,101 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_self_order_mobile
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:51+0000\n"
+"PO-Revision-Date: 2026-11-21 09:26+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"pos_self_order_mobile/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_self_order_mobile
+#: model:ir.module.module,description:base.module_pos_self_order_mobile
+msgid ""
+"\n"
+"This module provides the POS Self Order function of the Odoo Mobile App.\n"
+msgstr ""
+"\n"
+"Acest modul oferă funcția de comandă proprie POS din aplicația mobilă Odoo.\n"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/open_kiosk.js:0
+msgid "Could not open the kiosk on this device"
+msgstr "Kiosk-ul nu a putut fi deschis pe acest dispozitiv"
+
+#. module: pos_self_order_mobile
+#: model:ir.model.fields,field_description:pos_self_order_mobile.field_pos_config__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/open_kiosk.js:0
+msgid "Enter Kiosk Mode"
+msgstr "Intră în modul kiosk"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/open_kiosk.js:0
+msgid "Enter kiosk mode?"
+msgstr "Dorești să intri în modul kiosk?"
+
+#. module: pos_self_order_mobile
+#: model:ir.model.fields,field_description:pos_self_order_mobile.field_pos_config__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_self_order_mobile
+#: model:ir.module.module,summary:base.module_pos_self_order_mobile
+msgid "Odoo Mobile POS Self Order module"
+msgstr "Modulul de comandă proprie POS pentru Odoo Mobile"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/self_open_kiosk_button/self_open_kiosk_button.js:0
+msgid "Open Kiosk"
+msgstr "Deschide Chioșc"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/open_kiosk.js:0
+msgid "Open Normally"
+msgstr "Deschide normal"
+
+#. module: pos_self_order_mobile
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_mobile
+msgid "POS Self Order Mobile"
+msgstr "Comandă proprie POS pe mobil"
+
+#. module: pos_self_order_mobile
+#: model:ir.model,name:pos_self_order_mobile.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configurarea Punctului de Vânzare"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/self_open_kiosk_button/self_open_kiosk_button.js:0
+msgid "Start Kiosk"
+msgstr "Pornește chioșcul"
+
+#. module: pos_self_order_mobile
+#. odoo-javascript
+#: code:addons/pos_self_order_mobile/static/src/backend/open_kiosk.js:0
+msgid ""
+"This device will open in fullscreen kiosk mode.\n"
+"Choose “Open Normally” to continue without kiosk restrictions."
+msgstr ""
+"Dispozitivul se va deschide în modul kiosk pe tot ecranul.\n"
+"Alege „Deschide normal” pentru a continua fără restricțiile modului kiosk."

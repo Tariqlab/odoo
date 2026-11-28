@@ -1,0 +1,62 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_ro_saft_import
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 18:22+0000\n"
+"PO-Revision-Date: 2026-11-21 05:07+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"l10n_ro_saft_import/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_ro_saft_import
+#: model:ir.module.module,description:base.module_l10n_ro_saft_import
+msgid ""
+"\n"
+"Module for the import of SAF-T files for Romania, useful for importing "
+"accounting history.\n"
+"Adds specificities for the Romanian SAF-T\n"
+"\n"
+msgstr ""
+"\n"
+"Modul pentru importul fișierelor SAF-T din România, util pentru importarea "
+"istoricului contabil.\n"
+"Adaugă particularități specifice pentru SAF-T din România\n"
+"\n"
+
+#. module: l10n_ro_saft_import
+#: model:ir.model,name:l10n_ro_saft_import.model_account_saft_import_wizard
+msgid "Account SAF-T import wizard"
+msgstr "Asistent import SAF-T cont"
+
+#. module: l10n_ro_saft_import
+#: model:ir.model.fields,field_description:l10n_ro_saft_import.field_account_saft_import_wizard__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: l10n_ro_saft_import
+#: model:ir.model.fields,field_description:l10n_ro_saft_import.field_account_saft_import_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_ro_saft_import
+#: model:ir.module.module,summary:base.module_l10n_ro_saft_import
+msgid "Import Accounting Data from SAF-T files"
+msgstr "Importă date contabile din fișiere SAF-T"
+
+#. module: l10n_ro_saft_import
+#: model:ir.module.module,shortdesc:base.module_l10n_ro_saft_import
+msgid "Romania - SAF-T Import"
+msgstr "România - Import SAF-T"

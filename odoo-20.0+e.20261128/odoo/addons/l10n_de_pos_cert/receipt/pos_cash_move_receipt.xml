@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <template id="l10n_de_pos_cert.pos_cash_move_receipt" inherit_id="point_of_sale.pos_cash_move_receipt">
+            <xpath expr="//table" position="after">
+                <div class="mt-1 text-small" t-if="extra_data['txnUuid']">
+                    <div>Transaction: <t t-out="extra_data['txnUuid']"/></div>
+                    <div>Client: <t t-out="extra_data.get('de_client')"/></div>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

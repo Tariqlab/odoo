@@ -1,0 +1,729 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * delivery_shipstation
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-07 17:46+0000\n"
+"PO-Revision-Date: 2026-11-21 09:25+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"delivery_shipstation/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__4x6
+msgid "4x6"
+msgstr "4x6"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> In <b>Test Environment</b>, your shippings are automatically <b>archived</b> after the label creation. <br/>\n"
+"                        Please note that charges can still occur for label creations and some shipping carriers may automatically validate the shipment when printing labels."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> În <b>Mediul de Test</b>, "
+"expedierile dvs. sunt <b>arhivate</b> automat după crearea etichetei. <br/>\n"
+"                        Vă rugăm să rețineți că pot apărea costuri pentru "
+"crearea etichetelor și unii transportatori pot valida automat expedierea la "
+"imprimarea etichetelor."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__adult_signature
+msgid "Adult Signature"
+msgstr "Semnătură adult"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__age_verification_16_plus
+msgid "Age Verification 16+"
+msgstr "Verificarea vârstei 16+"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Automatically cancelling ShipStation shipment as the carrier is not in "
+"Production Mode."
+msgstr ""
+"Anulează automat expedierea ShipStation deoarece transportatorul nu este în "
+"modul de producție."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "Available layouts (sizes) in which shipping labels can be downloaded."
+msgstr ""
+"Formate (dimensiuni) disponibile pentru descărcarea etichetelor de expediere."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__package_carrier_type
+msgid "Carrier"
+msgstr "Transportator"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__carrier
+msgid "Carrier-Provided Insurance"
+msgstr "Asigurare oferită de transportator"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Carriers"
+msgstr "Transportatori"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Copy the Production Key"
+msgstr "Copiază cheia de producție"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Cost: %(price).2f %(currency)s"
+msgstr "Cost: %(price).2f %(currency)s"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Create a ShipStation Account"
+msgstr "Creează un cont ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Create one delivery method for each carrier and service you want to enable "
+"for ShipStation."
+msgstr ""
+"Creează câte o metodă de livrare pentru fiecare transportator și serviciu pe "
+"care vrei să le activezi pentru ShipStation."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "DOM"
+msgstr "DOM"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "Default package type for ShipStation"
+msgstr "Tipul de colet implicit pentru ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Define a default package."
+msgstr "Definește un colet implicit."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__delivery
+msgid "Delivery"
+msgstr "Livrare"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_delivery_carrier
+msgid "Delivery Method"
+msgstr "Metodă de livrare"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Discard"
+msgstr "Renunță"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enable Carriers in ShipStation"
+msgstr "Activează transportatorii în ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enabling Carriers in ShipStation"
+msgstr "Activarea transportatorilor în ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__third_party
+msgid "External Insurance"
+msgstr "Asigurare externă"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to create the return label!"
+msgstr "Crearea etichetei de retur a eșuat!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to fetch ShipStation Carriers, Please try again later."
+msgstr ""
+"Nu s-au putut prelua transportatorii ShipStation. Încearcă din nou mai "
+"târziu."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Failed to save."
+msgstr "Salvarea a eșuat."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Generate a V2 API Key"
+msgstr "Generează o cheie API V2"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Go to"
+msgstr "Mergi la"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__id
+msgid "ID"
+msgstr "ID"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "INTL"
+msgstr "INTL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"In your ShipStation account, go to <b>Settings &gt; Account &gt; Shipping "
+"&gt; Carriers</b> and use the On/Off toggle on the carrier list to enable "
+"the ones you need.<br/>"
+msgstr ""
+"În contul ShipStation, accesează <b>Setări &gt; Cont &gt; Expediere &gt; "
+"Transportatori</b> și folosește comutatorul Pornit/Oprit din lista "
+"transportatorilor pentru a-i activa pe cei necesari.<br/>"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "Indicates a preferred insurance provider for your shipment."
+msgstr "Indică furnizorul de asigurare preferat pentru expedierea ta."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid ""
+"Indicates the type of delivery confirmation you want for your shipment. The "
+"available options depend on the carrier and service you choose."
+msgstr ""
+"Indică tipul de confirmare a livrării dorit pentru expediere. Opțiunile "
+"disponibile depind de transportatorul și serviciul alese."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Length, Width, and Height is necessary for a ShipStation Package."
+msgstr ""
+"Lungimea, lățimea și înălțimea sunt necesare pentru un colet ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__letter
+msgid "Letter"
+msgstr "Scrisoare"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Multi-Package"
+msgstr "Mai multe colete"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"No carrier is set on \"%(delivery_method)s\". To use ShipStation, you'll "
+"need to sync your carriers with your account."
+msgstr ""
+"Nu este setat niciun transportator pentru „%(delivery_method)s”. Pentru a "
+"folosi ShipStation, sincronizează transportatorii cu contul tău."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "No label reference found on the picking. Unable to cancel shipment."
+msgstr ""
+"Nu s-a găsit nicio referință de etichetă în transfer. Expedierea nu poate fi "
+"anulată."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"No label reference found on the picking. Unable to create return shipment."
+msgstr ""
+"Nu s-a găsit nicio referință de etichetă în transfer. Nu se poate crea "
+"expedierea de retur."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once generated, copy the <b>Production Key</b>, as it is required on the "
+"delivery method configuration in Odoo.<br/>"
+msgstr ""
+"După generare, copiază <b>Cheia de producție</b>, necesară pentru "
+"configurarea metodei de livrare în Odoo.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once your account is created, go to <b>Settings &gt; Account &gt; API "
+"Settings</b>, select the <b>V2 API</b> and click <b>Generate API "
+"Key</b>.<br/>"
+msgstr ""
+"După crearea contului, accesează <b>Setări &gt; Cont &gt; Setări API</b>, "
+"selectează <b>API V2</b> și apasă <b>Generează cheia API</b>.<br/>"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Only system administrators can sync ShipStation carriers."
+msgstr ""
+"Numai administratorii de sistem pot sincroniza transportatorii ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__parcelguard
+msgid "ParcelGuard"
+msgstr "ParcelGuard"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Partner information is required to get rate."
+msgstr "Sunt necesare informațiile partenerului pentru a obține tariful."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Paste the Production Key copied from your ShipStation account, making sure "
+"you are using the V2 API."
+msgstr ""
+"Lipește cheia de producție copiată din contul ShipStation și asigură-te că "
+"folosești API-ul V2."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Please select a service"
+msgstr "Selectează un serviciu"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid ""
+"Possible file formats in which shipping labels can be downloaded. We "
+"recommend PDF format because it is supported by all carriers."
+msgstr ""
+"Formate de fișier posibile pentru descărcarea etichetelor de expediere. "
+"Recomandăm formatul PDF, deoarece este acceptat de toți transportatorii."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__delivery_type
+msgid "Provider"
+msgstr "Furnizor"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_additional_handling
+msgid "Requires Additional Handling"
+msgstr "Necesită manipulare suplimentară"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Return label generation is only supported for domestic shipments. Skipping."
+msgstr ""
+"Generarea etichetelor de retur este acceptată numai pentru expedierile "
+"interne. Se omite."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Return shipment(s) created into ShipStation:"
+msgstr "Expedierile de retur au fost create în ShipStation:"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Returns"
+msgstr "Retururi"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Sale Order is required to get rate."
+msgstr "Comanda de vânzare este necesară pentru a obține tariful."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Save"
+msgstr "Salvează"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Saved"
+msgstr "Salvat"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Carrier"
+msgstr "Selectează transportatorul"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Service"
+msgstr "Selectează serviciul"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Select a Carrier and Service"
+msgstr "Selectează un transportator și un serviciu"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Select a carrier to view services"
+msgstr "Selectează un transportator pentru a vedea serviciile"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Select the carrier and service using the sync button <i class=\"oi\" data-"
+"icon=\"refresh\"/>.<br/>"
+msgstr ""
+"Selectează transportatorul și serviciul folosind butonul de sincronizare <i "
+"class=\"oi\" data-icon=\"refresh\"/>.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Set up in Odoo"
+msgstr "Configurează în Odoo"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Set up your additional ShipStation preferences: label format and layout, "
+"confirmation type, and insurance provider. When selecting an insurance "
+"provider, make sure an <b>Insurance Percentage</b> is set."
+msgstr ""
+"Configurează preferințele suplimentare ShipStation: formatul și aspectul "
+"etichetei, tipul de confirmare și furnizorul de asigurare. La selectarea "
+"unui furnizor de asigurare, asigură-te că este setat un <b>Procent de "
+"asigurare</b>."
+
+#. module: delivery_shipstation
+#: model:delivery.carrier,name:delivery_shipstation.delivery_carrier_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__delivery_type__shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__stock_package_type__package_carrier_type__shipstation
+#: model:product.template,name:delivery_shipstation.product_product_delivery_shipstation_product_template
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation"
+msgstr "ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation API Key"
+msgstr "Cheie API ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__shipstation_carrier_code
+msgid "ShipStation Carrier Code"
+msgstr "Cod transportator ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "ShipStation Carrier Selector"
+msgstr "Selector de transportator ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Configuration"
+msgstr "Configurare ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid "ShipStation Confirmation"
+msgstr "Confirmare ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "ShipStation Default Package"
+msgstr "Colet implicit ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Error: %(message)s"
+msgstr "Eroare ShipStation: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation Error: The following products don't have weights set: "
+"%(product_names)s"
+msgstr ""
+"Eroare ShipStation: următoarele produse nu au greutatea setată: %"
+"(product_names)s"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "ShipStation Insurance Provider"
+msgstr "Furnizor de asigurare ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid "ShipStation Label Format"
+msgstr "Formatul etichetei ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "ShipStation Label Layout"
+msgstr "Aspectul etichetei ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__shipstation_label_ref
+msgid "ShipStation Label Reference"
+msgstr "Referință etichetă ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+msgid "ShipStation Service Code"
+msgstr "Cod serviciu ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid "ShipStation Service Name"
+msgstr "Numele serviciului ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Set Up"
+msgstr "Configurare ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid "ShipStation V2 API Production Token"
+msgstr "Token de producție ShipStation pentru API V2"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Warning: %(message)s"
+msgstr "Avertisment ShipStation: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "ShipStation order(s) not found to cancel shipment!"
+msgstr "Nu s-au găsit comenzi ShipStation pentru anularea expedierii!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation refused the API key. Make sure it is an active V2 production "
+"key: V1 keys are not supported."
+msgstr ""
+"ShipStation a respins cheia API. Asigură-te că este o cheie activă de "
+"producție V2; cheile V1 nu sunt acceptate."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unexpected error (HTTP %(status_code)s)."
+msgstr "ShipStation a returnat o eroare neașteptată (HTTP %(status_code)s)."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unreadable response."
+msgstr "ShipStation a returnat un răspuns care nu poate fi citit."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned no rates for this shipment."
+msgstr "ShipStation nu a returnat tarife pentru această expediere."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Shipment created into ShipStation:"
+msgstr "Expedierea a fost creată în ShipStation:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__signature
+msgid "Signature"
+msgstr "Semnătură"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_package_type
+msgid "Stock package type"
+msgstr "Tip pachet stoc"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_multipackage
+msgid "Support Multi-Package"
+msgstr "Acceptă mai multe colete"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_returns
+msgid "Support Returns"
+msgstr "Acceptă retururi"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Sync Carriers/Services from ShipStation"
+msgstr "Sincronizează transportatorii/serviciile din ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"The 'Letter' layout is only compatible with the PDF format. Please choose a "
+"different combination."
+msgstr ""
+"Aspectul „Letter” este compatibil numai cu formatul PDF. Alege o altă "
+"combinație."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"The carrier does not support multi-package shipments. The packages were "
+"split into %(count)s separate shipments."
+msgstr ""
+"Transportatorul nu acceptă expedieri cu mai multe colete. Coletele au fost "
+"împărțite în %(count)s expedieri separate."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+msgid ""
+"The carrier on ShipStation used by this carrier. The service code belongs to"
+" it."
+msgstr ""
+"Transportatorul folosit în ShipStation pentru acest transportator. Codul "
+"serviciului îi aparține."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid ""
+"The service that will be used for this carrier. This is set when you select "
+"a carrier from the wizard."
+msgstr ""
+"Serviciul care va fi folosit pentru acest transportator. Acesta este setat "
+"când selectați un transportator din asistent."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"There was an error in your ShipStation request. (Reference ID: "
+"%(request_id)s)"
+msgstr ""
+"A apărut o eroare la solicitarea către ShipStation. (ID de referință: %"
+"(request_id)s)"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "This action requires a ShipStation carrier."
+msgstr "Această acțiune necesită un transportator ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid ""
+"To integrate, generate a Production V2 API Key within your ShipStation "
+"dashboard. Note: V1 keys are not supported for this implementation."
+msgstr ""
+"Pentru integrare, generează o cheie API V2 de producție în tabloul de bord "
+"ShipStation. Notă: cheile V1 nu sunt acceptate pentru această implementare."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Top up your ShipStation account in your ShipStation portal to continue "
+"creating labels."
+msgstr ""
+"Reîncarcă soldul contului ShipStation în portalul ShipStation pentru a "
+"continua să creezi etichete."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Tracking Numbers:"
+msgstr "Numere de urmărire:"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_picking
+msgid "Transfer"
+msgstr "Transferă"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Unable to cancel for an unknown reason. Please try again or investigate in "
+"your ShipStation portal."
+msgstr ""
+"Anularea nu a reușit dintr-un motiv necunoscut. Încearcă din nou sau "
+"verifică portalul ShipStation."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Unable to cancel the following tracking number(s) %(tracking_numbers)s due "
+"to warnings below:"
+msgstr ""
+"Nu s-au putut anula următoarele numere de urmărire %(tracking_numbers)s din "
+"cauza avertismentelor de mai jos:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__verbal_confirmation
+msgid "Verbal Confirmation"
+msgstr "Confirmare verbală"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__zpl
+msgid "ZPL"
+msgstr "ZPL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "to create an account.<br/>"
+msgstr "pentru a crea un cont.<br/>"

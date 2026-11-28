@@ -1,0 +1,720 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * delivery_shipstation
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+# OpenAI <noreply-mt-openai@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-07 17:46+0000\n"
+"PO-Revision-Date: 2026-11-09 14:38+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"Language-Team: Turkish <https://translate.odoo.com/projects/odoo-20/"
+"delivery_shipstation/tr/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: tr\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__4x6
+msgid "4x6"
+msgstr "4x6"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> In <b>Test Environment</b>, your shippings are automatically <b>archived</b> after the label creation. <br/>\n"
+"                        Please note that charges can still occur for label creations and some shipping carriers may automatically validate the shipment when printing labels."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> <b> Test Ortamında</b>, "
+"gönderileriniz etiket oluşturulduktan sonra otomatik olarak <b>arşivlenir</b>"
+". <br/>\n"
+"                        Etiket oluşturma işlemleri için yine de ücret "
+"oluşabileceğini ve bazı kargo sağlayıcılarının etiket yazdırıldığında "
+"gönderiyi otomatik olarak doğrulayabileceğini lütfen unutmayın."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__adult_signature
+msgid "Adult Signature"
+msgstr "Yetişkin İmzası"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__age_verification_16_plus
+msgid "Age Verification 16+"
+msgstr "Yaş Doğrulaması 16+"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Automatically cancelling ShipStation shipment as the carrier is not in "
+"Production Mode."
+msgstr ""
+"Kargo firması Üretim Modunda olmadığından ShipStation gönderisi otomatik "
+"olarak iptal ediliyor."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "Available layouts (sizes) in which shipping labels can be downloaded."
+msgstr "Kargo etiketlerinin indirilebileceği mevcut düzenler (boyutlar)."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__package_carrier_type
+msgid "Carrier"
+msgstr "Nakliyeci"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__carrier
+msgid "Carrier-Provided Insurance"
+msgstr "Kargo Firması Tarafından Sağlanan Sigorta"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Carriers"
+msgstr "Kargo Firmaları"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Copy the Production Key"
+msgstr "Üretim Anahtarını Kopyala"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Cost: %(price).2f %(currency)s"
+msgstr "Maliyet: %(price).2f %(currency)s"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Create a ShipStation Account"
+msgstr "Bir ShipStation Hesabı Oluştur"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Create one delivery method for each carrier and service you want to enable "
+"for ShipStation."
+msgstr ""
+"ShipStation için etkinleştirmek istediğiniz her kargo firması ve hizmet için "
+"bir teslimat yöntemi oluşturun."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "DOM"
+msgstr "DOM"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "Default package type for ShipStation"
+msgstr "ShipStation için varsayılan paket türü"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Define a default package."
+msgstr "Varsayılan bir paket tanımlayın."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__delivery
+msgid "Delivery"
+msgstr "Teslimat"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_delivery_carrier
+msgid "Delivery Method"
+msgstr "Teslim Yöntemi"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Discard"
+msgstr "İptal"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enable Carriers in ShipStation"
+msgstr "ShipStation'da Taşıyıcıları Etkinleştir"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enabling Carriers in ShipStation"
+msgstr "ShipStation'da Taşıyıcılar Etkinleştiriliyor"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__third_party
+msgid "External Insurance"
+msgstr "Harici Sigorta"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to create the return label!"
+msgstr "İade etiketi oluşturulamadı!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to fetch ShipStation Carriers, Please try again later."
+msgstr "ShipStation Taşıyıcıları alınamadı, lütfen daha sonra tekrar deneyin."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Failed to save."
+msgstr "Kaydedilemedi."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Generate a V2 API Key"
+msgstr "V2 API Anahtarı Oluştur"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Go to"
+msgstr "Gidin"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__id
+msgid "ID"
+msgstr "ID"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "INTL"
+msgstr "INTL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"In your ShipStation account, go to <b>Settings &gt; Account &gt; Shipping "
+"&gt; Carriers</b> and use the On/Off toggle on the carrier list to enable "
+"the ones you need.<br/>"
+msgstr ""
+"ShipStation hesabınızda <b>Ayarlar &gt; Hesap &gt; Gönderim &gt; "
+"Taşıyıcılar</b> bölümüne gidin ve ihtiyacınız olanları etkinleştirmek için "
+"taşıyıcı listesindeki Aç/Kapat düğmesini kullanın.<br/>"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "Indicates a preferred insurance provider for your shipment."
+msgstr "Gönderiniz için tercih edilen bir sigorta sağlayıcısını belirtir."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid ""
+"Indicates the type of delivery confirmation you want for your shipment. The "
+"available options depend on the carrier and service you choose."
+msgstr ""
+"Gönderiniz için istediğiniz teslimat onayı türünü belirtir. Kullanılabilir "
+"seçenekler, seçtiğiniz taşıyıcıya ve hizmete bağlıdır."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Length, Width, and Height is necessary for a ShipStation Package."
+msgstr "ShipStation Paketi için Uzunluk, Genişlik ve Yükseklik gereklidir."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__letter
+msgid "Letter"
+msgstr "Mektup"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Multi-Package"
+msgstr "Çoklu Paket"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"No carrier is set on \"%(delivery_method)s\". To use ShipStation, you'll "
+"need to sync your carriers with your account."
+msgstr ""
+"\"%(delivery_method)s\" üzerinde hiçbir taşıyıcı ayarlanmamış. ShipStation "
+"kullanmak için taşıyıcılarınızı hesabınızla eşitlemeniz gerekir."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "No label reference found on the picking. Unable to cancel shipment."
+msgstr "Toplamada etiket referansı bulunamadı. Gönderi iptal edilemiyor."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"No label reference found on the picking. Unable to create return shipment."
+msgstr "Toplamada etiket referansı bulunamadı. İade gönderisi oluşturulamıyor."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once generated, copy the <b>Production Key</b>, as it is required on the "
+"delivery method configuration in Odoo.<br/>"
+msgstr ""
+"Oluşturulduktan sonra, Odoo'daki teslimat yöntemi yapılandırmasında gerekli "
+"olduğundan <b>Üretim Anahtarını</b> kopyalayın.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once your account is created, go to <b>Settings &gt; Account &gt; API "
+"Settings</b>, select the <b>V2 API</b> and click <b>Generate API "
+"Key</b>.<br/>"
+msgstr ""
+"Hesabınız oluşturulduktan sonra <b>Ayarlar &gt; Hesap &gt; API Ayarları</b> "
+"yolunu izleyin, <b>V2 API</b> seçeneğini seçin ve <b>API Anahtarı Oluştur</"
+"b> butonuna tıklayın.<br/>"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Only system administrators can sync ShipStation carriers."
+msgstr "ShipStation taşıyıcılarını yalnızca sistem yöneticileri eşitleyebilir."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__parcelguard
+msgid "ParcelGuard"
+msgstr "ParcelGuard"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Partner information is required to get rate."
+msgstr "Ücret bilgisi almak için iş ortağı bilgileri gereklidir."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Paste the Production Key copied from your ShipStation account, making sure "
+"you are using the V2 API."
+msgstr ""
+"V2 API kullandığınızdan emin olarak, ShipStation hesabınızdan kopyaladığınız "
+"Üretim Anahtarını yapıştırın."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Please select a service"
+msgstr "Lütfen bir hizmet seçin"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid ""
+"Possible file formats in which shipping labels can be downloaded. We "
+"recommend PDF format because it is supported by all carriers."
+msgstr ""
+"Gönderim etiketlerinin indirilebileceği olası dosya formatları. Tüm "
+"taşıyıcılar tarafından desteklendiği için PDF formatını öneririz."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__delivery_type
+msgid "Provider"
+msgstr "Sağlayıcı"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_additional_handling
+msgid "Requires Additional Handling"
+msgstr "Ek İşlem Gerektirir"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Return label generation is only supported for domestic shipments. Skipping."
+msgstr ""
+"İade etiketi oluşturma yalnızca yurt içi gönderiler için desteklenir. "
+"Atlanıyor."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Return shipment(s) created into ShipStation:"
+msgstr "ShipStation'da oluşturulan iade gönderisi/gönderileri:"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Returns"
+msgstr "İadeler"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Sale Order is required to get rate."
+msgstr "Fiyat almak için Satış Siparişi gereklidir."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Save"
+msgstr "Kaydet"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Saved"
+msgstr "Kaydedildi"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Carrier"
+msgstr "Taşıyıcı Seçin"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Service"
+msgstr "Hizmet Seçin"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Select a Carrier and Service"
+msgstr "Bir Taşıyıcı ve Hizmet Seçin"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Select a carrier to view services"
+msgstr "Hizmetleri görüntülemek için bir taşıyıcı seçin"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Select the carrier and service using the sync button <i class=\"oi\" data-"
+"icon=\"refresh\"/>.<br/>"
+msgstr ""
+"Eşitleme düğmesini <i class=\"oi\" data-icon=\"refresh\"/> kullanarak "
+"taşıyıcıyı ve hizmeti seçin<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Set up in Odoo"
+msgstr "Odoo'da kurulum yapın"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Set up your additional ShipStation preferences: label format and layout, "
+"confirmation type, and insurance provider. When selecting an insurance "
+"provider, make sure an <b>Insurance Percentage</b> is set."
+msgstr ""
+"Ek ShipStation tercihlerinizi ayarlayın: etiket biçimi ve düzeni, onay türü "
+"ve sigorta sağlayıcısı. Bir sigorta sağlayıcısı seçerken, bir <b>Sigorta "
+"Yüzdesi</b> ayarlandığından emin olun."
+
+#. module: delivery_shipstation
+#: model:delivery.carrier,name:delivery_shipstation.delivery_carrier_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__delivery_type__shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__stock_package_type__package_carrier_type__shipstation
+#: model:product.template,name:delivery_shipstation.product_product_delivery_shipstation_product_template
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation"
+msgstr "ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation API Key"
+msgstr "ShipStation API Anahtarı"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__shipstation_carrier_code
+msgid "ShipStation Carrier Code"
+msgstr "ShipStation Taşıyıcı Kodu"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "ShipStation Carrier Selector"
+msgstr "ShipStation Taşıyıcı Seçici"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Configuration"
+msgstr "ShipStation Yapılandırması"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid "ShipStation Confirmation"
+msgstr "ShipStation Onayı"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "ShipStation Default Package"
+msgstr "ShipStation Varsayılan Paket"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Error: %(message)s"
+msgstr "ShipStation Hatası: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation Error: The following products don't have weights set: "
+"%(product_names)s"
+msgstr ""
+"ShipStation Hatası: Aşağıdaki ürünlerin ağırlıkları ayarlanmamış: %"
+"(product_names)s"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "ShipStation Insurance Provider"
+msgstr "ShipStation Sigorta Sağlayıcısı"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid "ShipStation Label Format"
+msgstr "ShipStation Etiket Biçimi"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "ShipStation Label Layout"
+msgstr "ShipStation Etiket Düzeni"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__shipstation_label_ref
+msgid "ShipStation Label Reference"
+msgstr "ShipStation Etiket Referansı"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+msgid "ShipStation Service Code"
+msgstr "ShipStation Hizmet Kodu"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid "ShipStation Service Name"
+msgstr "ShipStation Hizmet Adı"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Set Up"
+msgstr "ShipStation Kurulumu"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid "ShipStation V2 API Production Token"
+msgstr "ShipStation V2 API Üretim Anahtarı"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Warning: %(message)s"
+msgstr "ShipStation Uyarısı: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "ShipStation order(s) not found to cancel shipment!"
+msgstr "Sevkiyatı iptal etmek için ShipStation siparişi bulunamadı!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation refused the API key. Make sure it is an active V2 production "
+"key: V1 keys are not supported."
+msgstr ""
+"ShipStation API anahtarını reddetti. Lütfen aktif bir V2 üretim anahtarı "
+"olduğundan emin olun: V1 anahtarları desteklenmemektedir."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unexpected error (HTTP %(status_code)s)."
+msgstr "ShipStation beklenmedik bir hata döndürdü (HTTP %(status_code)s)."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unreadable response."
+msgstr "ShipStation okunamayan bir yanıt döndürdü."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned no rates for this shipment."
+msgstr "ShipStation bu sevkiyat için herhangi bir ücret döndürmedi."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Shipment created into ShipStation:"
+msgstr "ShipStation içinde sevkiyat oluşturuldu:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__signature
+msgid "Signature"
+msgstr "İmza"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_package_type
+msgid "Stock package type"
+msgstr "Stok Paket Türü"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_multipackage
+msgid "Support Multi-Package"
+msgstr "Çoklu Paketi Destekle"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_returns
+msgid "Support Returns"
+msgstr "İadeleri Destekle"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Sync Carriers/Services from ShipStation"
+msgstr "Taşıyıcıları/Hizmetleri ShipStation'dan Senkronize Et"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"The 'Letter' layout is only compatible with the PDF format. Please choose a "
+"different combination."
+msgstr ""
+"'Mektup' düzeni yalnızca PDF formatıyla uyumludur. Lütfen farklı bir "
+"kombinasyon seçin."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"The carrier does not support multi-package shipments. The packages were "
+"split into %(count)s separate shipments."
+msgstr ""
+"Taşıyıcı, çoklu paket sevkiyatlarını desteklemiyor. Paketler %(count)s ayrı "
+"sevkiyata bölündü."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+msgid ""
+"The carrier on ShipStation used by this carrier. The service code belongs to"
+" it."
+msgstr ""
+"Bu taşıyıcı tarafından kullanılan ShipStation'daki taşıyıcı. Hizmet kodu ona "
+"aittir."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid ""
+"The service that will be used for this carrier. This is set when you select "
+"a carrier from the wizard."
+msgstr ""
+"Bu taşıyıcı için kullanılacak hizmet. Bu, sihirbazdan bir taşıyıcı "
+"seçtiğinizde ayarlanır."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"There was an error in your ShipStation request. (Reference ID: "
+"%(request_id)s)"
+msgstr ""
+"ShipStation isteğinizde bir hata oluştu. (Referans Kimliği: %(request_id)s)"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "This action requires a ShipStation carrier."
+msgstr "Bu işlem bir ShipStation taşıyıcısı gerektirir."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid ""
+"To integrate, generate a Production V2 API Key within your ShipStation "
+"dashboard. Note: V1 keys are not supported for this implementation."
+msgstr ""
+"Entegrasyon için, ShipStation gösterge panelinizden bir Üretim V2 API "
+"Anahtarı oluşturun. Not: V1 anahtarları bu uygulama için desteklenmemektedir."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Top up your ShipStation account in your ShipStation portal to continue "
+"creating labels."
+msgstr ""
+"Etiket oluşturmaya devam etmek için ShipStation portalınızdan ShipStation "
+"hesabınıza bakiye yükleyin."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Tracking Numbers:"
+msgstr "Takip Numaraları:"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_picking
+msgid "Transfer"
+msgstr "Aktarım"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Unable to cancel for an unknown reason. Please try again or investigate in "
+"your ShipStation portal."
+msgstr ""
+"Bilinmeyen bir nedenle iptal edilemiyor. Lütfen tekrar deneyin veya "
+"ShipStation portalınızdan inceleyin."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Unable to cancel the following tracking number(s) %(tracking_numbers)s due "
+"to warnings below:"
+msgstr ""
+"Aşağıdaki takip numaraları %(tracking_numbers)s aşağıda belirtilen uyarılar "
+"nedeniyle iptal edilemiyor:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__verbal_confirmation
+msgid "Verbal Confirmation"
+msgstr "Sözlü Onay"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__zpl
+msgid "ZPL"
+msgstr "ZPL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "to create an account.<br/>"
+msgstr "hesap oluşturmak için.<br/>"

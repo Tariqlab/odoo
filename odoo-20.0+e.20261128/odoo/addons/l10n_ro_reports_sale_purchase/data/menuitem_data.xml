@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="account_reports_ro_tax_menu" name="Romania" parent="account.menu_finance_reports" sequence="5" groups="account.group_account_readonly"/>
+
+    <record id="action_account_report_l10n_ro_tax_purchase" model="ir.actions.client">
+        <field name="name">Purchases Journal Report</field>
+        <field name="tag">account_report</field>
+        <field name="context" eval="{'report_id': ref('l10n_ro_reports_sale_purchase.l10n_ro_purchase_tax_report')}"/>
+    </record>
+    <record id="action_account_report_l10n_ro_tax_sale" model="ir.actions.client">
+        <field name="name">Sales Journal Report</field>
+        <field name="tag">account_report</field>
+        <field name="context" eval="{'report_id': ref('l10n_ro_reports_sale_purchase.l10n_ro_sale_tax_report')}"/>
+    </record>
+
+    <menuitem
+            id="menu_action_account_report_l10n_ro_tax_purchase"
+            name="Purchases Journal"
+            action="action_account_report_l10n_ro_tax_purchase"
+            parent="l10n_ro_reports_sale_purchase.account_reports_ro_tax_menu"/>
+
+    <menuitem
+            id="menu_action_account_report_l10n_ro_tax_sale"
+            name="Sales Journal"
+            action="action_account_report_l10n_ro_tax_sale"
+            parent="l10n_ro_reports_sale_purchase.account_reports_ro_tax_menu"/>
+</odoo>

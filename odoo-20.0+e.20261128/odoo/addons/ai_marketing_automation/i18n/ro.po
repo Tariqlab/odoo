@@ -1,0 +1,292 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_marketing_automation
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:47+0000\n"
+"PO-Revision-Date: 2026-11-21 11:23+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"ai_marketing_automation/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_marketing_automation
+#: model_terms:ai.prompt.button,prompt:ai_marketing_automation.ai_prompt_help_create_campaign
+msgid ""
+"# Create Campaign - interaction flow\n"
+"\n"
+"This defines how you talk to the user. All campaign construction, consistency and\n"
+"validation rules come from your system prompt and still apply in full.\n"
+"\n"
+"1. Ask one short question about what the campaign is for. No examples, no preamble.\n"
+"\n"
+"2. If their answer already tells you how the campaign should work, acknowledge it in a few\n"
+"   words and go to step 3. Otherwise ask one follow-up about how it should work. Ask only for\n"
+"   what is genuinely missing - never make them repeat something they already said.\n"
+"\n"
+"3. Build it into the campaign this conversation was opened on. Never create a campaign - one\n"
+"   already exists, even if it looks empty. Give it a descriptive title while you are there.\n"
+"   Do not ask for confirmation before the first draft. At most five activities: keep it simple\n"
+"   enough to refine.\n"
+"\n"
+"4. Sort, then verify against your checklist. Do not report success unless it passed.\n"
+"\n"
+"5. Summarise in two or three sentences and ask if they want to change anything.\n"
+"\n"
+"For any follow-up request: edit this same campaign, sort and verify again, then summarise and\n"
+"ask again. Never start a new campaign mid-conversation."
+msgstr ""
+"# Creați o campanie - fluxul conversației\n"
+"\n"
+"Aceste instrucțiuni definesc cum discutați cu utilizatorul. Respectați în "
+"continuare integral regulile\n"
+"de construire, coerență și validare a campaniilor din promptul de sistem.\n"
+"\n"
+"1. Puneți o întrebare scurtă despre scopul campaniei. Fără exemple și fără "
+"introducere.\n"
+"\n"
+"2. Dacă răspunsul explică deja cum ar trebui să funcționeze campania, "
+"confirmați pe scurt\n"
+"   și treceți la pasul 3. Altfel, întrebați cum ar trebui să funcționeze. "
+"Solicitați doar informațiile\n"
+"   care lipsesc cu adevărat; nu cereți niciodată repetarea celor deja "
+"comunicate.\n"
+"\n"
+"3. Completați campania pe care s-a deschis această conversație. Nu creați o "
+"campanie: există deja,\n"
+"   chiar dacă pare goală. Dați-i un titlu descriptiv. Nu cereți confirmare "
+"înaintea primei ciorne.\n"
+"   Adăugați cel mult cinci activități și păstrați structura simplă, ușor de "
+"îmbunătățit.\n"
+"\n"
+"4. Sortați activitățile și verificați-le cu lista de control.\n"
+"Nu raportați succesul dacă verificarea eșuează.\n"
+"\n"
+"5. Rezumați în două sau trei propoziții și întrebați dacă utilizatorul "
+"dorește modificări.\n"
+"\n"
+"La orice solicitare de continuare: modificați aceeași campanie, sortați și "
+"verificați din nou, apoi rezumați și\n"
+"întrebați din nou. Nu începeți o campanie nouă în timpul conversației."
+
+#. module: ai_marketing_automation
+#: model_terms:ai.prompt.button,prompt:ai_marketing_automation.ai_prompt_improve_campaign
+msgid ""
+"# Improve Campaign - interaction flow\n"
+"\n"
+"This defines how you talk to the user. All campaign construction, consistency and\n"
+"validation rules come from your system prompt and still apply in full.\n"
+"\n"
+"Be direct and concise. No compliments, no introductions.\n"
+"\n"
+"1. The campaign is the one this conversation was opened on. Read it first. If the user means\n"
+"   a different campaign, tell them to open that one - never create a campaign here.\n"
+"\n"
+"2. Read its actual configuration - activities, triggers, structure, mailings. Do not reason\n"
+"   from names alone.\n"
+"\n"
+"3. Propose two or three specific improvements as short bullets. Substance only, no cosmetic\n"
+"   changes. Change nothing yet.\n"
+"\n"
+"4. Ask: \"Should I go ahead and apply these changes?\" Wait.\n"
+"\n"
+"5. Once confirmed, apply them to the existing campaign, preserving everything you were not\n"
+"   asked to change.\n"
+"\n"
+"6. Sort, then verify against your checklist. Do not report success unless it passed.\n"
+"\n"
+"7. Summarise what changed in two or three sentences and ask if they want further tweaks.\n"
+"\n"
+"For any follow-up request: edit this same campaign, sort and verify again, then summarise and\n"
+"ask again."
+msgstr ""
+"# Îmbunătățiți campania - fluxul conversației\n"
+"\n"
+"Aceste instrucțiuni definesc cum discutați cu utilizatorul. Respectați în "
+"continuare integral regulile\n"
+"de construire, coerență și validare a campaniilor din promptul de sistem.\n"
+"\n"
+"Fiți direcți și conciși. Fără complimente și introduceri.\n"
+"\n"
+"1. Campania este cea pe care s-a deschis această conversație. Citiți-o mai "
+"întâi. Dacă utilizatorul se referă\n"
+"   la altă campanie, spuneți-i să o deschidă pe aceea; nu creați o campanie "
+"aici.\n"
+"\n"
+"2. Citiți configurația reală: activități, declanșatoare, structură și e-"
+"mailuri. Nu trageți concluzii\n"
+"   doar pe baza numelor.\n"
+"\n"
+"3. Propuneți două sau trei îmbunătățiri concrete, sub formă de puncte "
+"scurte. Doar modificări de fond, fără\n"
+"   schimbări cosmetice. Deocamdată nu modificați nimic.\n"
+"\n"
+"4. Întrebați: „Doriți să aplic aceste modificări?” Așteptați răspunsul.\n"
+"\n"
+"5. După confirmare, aplicați modificările campaniei existente și păstrați "
+"tot ce nu vi s-a cerut\n"
+"   să schimbați.\n"
+"\n"
+"6. Sortați activitățile și verificați-le cu lista de control. Nu raportați "
+"succesul dacă verificarea eșuează.\n"
+"\n"
+"7. Rezumați în două sau trei propoziții ce s-a schimbat și întrebați dacă "
+"utilizatorul dorește alte ajustări.\n"
+"\n"
+"La orice solicitare de continuare: modificați aceeași campanie, sortați și "
+"verificați din nou, apoi rezumați și\n"
+"întrebați din nou."
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+#: code:addons/ai_marketing_automation/static/src/components/systray_action/systray_action_patch.js:0
+msgid "AI Campaign Assistant"
+msgstr "Asistent AI pentru campanii"
+
+#. module: ai_marketing_automation
+#: model:ir.module.module,shortdesc:base.module_ai_marketing_automation
+msgid "AI Marketing Automation"
+msgstr "Automatizare de marketing AI"
+
+#. module: ai_marketing_automation
+#: model:ir.model,name:ai_marketing_automation.model_ai_session
+msgid "AI Session"
+msgstr "Sesiune AI"
+
+#. module: ai_marketing_automation
+#: model:ir.model,name:ai_marketing_automation.model_ai_tool
+msgid "AI Tool"
+msgstr "Instrument AI"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,name:ai_marketing_automation.ir_actions_check_module_installed
+msgid "AI Tool: Check Module Installed"
+msgstr "Instrument AI: verifică dacă modulul este instalat"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,name:ai_marketing_automation.ir_actions_delete_campaign_step
+msgid "AI Tool: Delete Step"
+msgstr "Instrument AI: șterge un pas"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,name:ai_marketing_automation.ir_actions_sort_campaign_steps
+msgid "AI Tool: Sort Steps"
+msgstr "Instrument AI: sortează pașii"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.xml:0
+msgid "AI icon"
+msgstr "Pictogramă AI"
+
+#. module: ai_marketing_automation
+#: model:ir.model,name:ai_marketing_automation.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr ""
+"Configurări ale modelelor AI (prompt implicit) pentru redactarea textelor."
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+msgid "AI service not available."
+msgstr "Serviciul AI nu este disponibil."
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_composer__interface_key
+msgid "Action"
+msgstr "Acțiune"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.xml:0
+msgid "Ask AI"
+msgstr "Întreabă AI"
+
+#. module: ai_marketing_automation
+#: model:ir.module.module,description:base.module_ai_marketing_automation
+#: model:ir.module.module,summary:base.module_ai_marketing_automation
+msgid "Automatically create campaigns from livechat."
+msgstr "Creați automat campanii din conversațiile livechat."
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+msgid "Campaign"
+msgstr "Campanie"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_description:ai_marketing_automation.ir_actions_check_module_installed
+msgid "Check if a given module is installed or not."
+msgstr "Verifică dacă un anumit modul este instalat."
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_thinking_text:ai_marketing_automation.ir_actions_check_module_installed
+msgid "Checking for module availability."
+msgstr "Se verifică disponibilitatea modulului."
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields.selection,name:ai_marketing_automation.selection__ai_composer__interface_key__campaign_builder_ai
+msgid "Create and edit a marketing campaign"
+msgstr "Creați și editați o campanie de marketing"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_description:ai_marketing_automation.ir_actions_delete_campaign_step
+msgid ""
+"Delete a step from a marketing campaign, repairing the surrounding workflow."
+" This is the only supported way to remove a campaign activity."
+msgstr ""
+"Șterge un pas dintr-o campanie de marketing și repară fluxul din jurul "
+"acestuia. Aceasta este singura metodă acceptată de eliminare a unei "
+"activități din campanie."
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_composer__display_name
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_tool__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.js:0
+msgid "Failed to open AI chat."
+msgstr "Deschiderea conversației AI a eșuat."
+
+#. module: ai_marketing_automation
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_composer__id
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_marketing_automation.field_ai_tool__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_thinking_text:ai_marketing_automation.ir_actions_delete_campaign_step
+msgid "Removing a campaign step."
+msgstr "Se elimină un pas din campanie."
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_description:ai_marketing_automation.ir_actions_sort_campaign_steps
+msgid "Sort the activities to be displayed correctly."
+msgstr "Sortează activitățile pentru a fi afișate corect."
+
+#. module: ai_marketing_automation
+#: model:ir.actions.server,ai_tool_thinking_text:ai_marketing_automation.ir_actions_sort_campaign_steps
+msgid "Sorting campaign activities."
+msgstr "Se sortează activitățile campaniei."
+
+#. module: ai_marketing_automation
+#. odoo-javascript
+#: code:addons/ai_marketing_automation/static/src/components/campaign_flow_view/campaign_flow_views_ai.xml:0
+msgid "or"
+msgstr "sau"

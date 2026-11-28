@@ -1,0 +1,29 @@
+{
+    "payslip_1": {
+        "GROSS_REF": 14835.69,
+        "DOUBLE_BASIC": 1008.83,
+        "PAY_DOUBLE": 1008.83,
+        "PAY_DOUBLE_COMPLEMENTARY": 129.07,
+        "PAY_SIMPLE": 1137.9,
+        "HOLIDAY_BASIC": 2275.8,
+        "HOLIDAY_TERM_SALARY": 2146.73,
+        "ONSS_HOLIDAY_TERM_SIMPLE": -148.72,
+        "ONSS_HOLIDAY_TERM_DOUBLE": -131.85,
+        "ONSSTOTAL": 280.57,
+        "HOLIDAY_TERM_GROSS": 1995.23,
+        "TAXABLE_SALARY_TOTAL": 1995.23,
+        "HOLIDAY_TERM_PP": -845.78,
+        "PPTOTAL": 845.78,
+        "M.ONSS": -12.52,
+        "NET": 1136.93,
+        "ONSSEMPLOYERBASIC": 284.48,
+        "ONSSEMPLOYER_255": 0.23,
+        "ONSSEMPLOYER_256": 0.11,
+        "ONSSEMPLOYER_809": 4.44,
+        "ONSSEMPLOYER_810": 1.14,
+        "ONSSEMPLOYER_831": 2.62,
+        "ONSSEMPLOYER_855": 19.23,
+        "ONSSEMPLOYER_859": 1.14,
+        "ONSSEMPLOYER": 313.39
+    }
+}

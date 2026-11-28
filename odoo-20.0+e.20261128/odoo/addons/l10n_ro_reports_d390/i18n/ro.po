@@ -1,0 +1,296 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_ro_reports_d390
+#
+# Dorin Hongu <dhongu@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 18:22+0000\n"
+"PO-Revision-Date: 2026-11-21 09:25+0000\n"
+"Last-Translator: Dorin Hongu <dhongu@gmail.com>\n"
+"Language-Team: Romanian <https://translate.odoo.com/projects/odoo-20/"
+"l10n_ro_reports_d390/ro/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"Language: ro\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.module.module,description:base.module_l10n_ro_reports_d390
+msgid ""
+"\n"
+"This module supports the generation of Declarația 390 Report for Romanian EC Sales List.\n"
+msgstr ""
+"\n"
+"Acest modul permite generarea raportului Declarația 390 pentru lista "
+"recapitulativă a livrărilor intracomunitare din România.\n"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid "<span>Download your EC Sales List (Form 390 VIES) data.</span><br/>"
+msgstr ""
+"<span>Descărcați datele din declarația recapitulativă (Formularul 390 VIES)"
+".</span><br/>"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid "ANAF website"
+msgstr "site-ul ANAF"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model,name:l10n_ro_reports_d390.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Plan de Conturi"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model,name:l10n_ro_reports_d390.model_account_return
+msgid "Accounting Return"
+msgstr "Returnare contabilă"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,help:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_fiscal_address
+msgid ""
+"Adresă domiciliu fiscal: Fiscal address of the organization (if not "
+"specified, the address set on company will be used)."
+msgstr ""
+"Adresă domiciliu fiscal: Adresa fiscală a organizației (dacă nu este "
+"specificată, se va utiliza adresa setată pe companie)."
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_account_return__l10n_ro_d390_corrective_declaration
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_d390_corrective_declaration
+msgid "Corrective declaration"
+msgstr "Declarație rectificativă"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__create_uid
+msgid "Created by"
+msgstr "Creat de"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__create_date
+msgid "Created on"
+msgstr "Creat în"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_return.py:0
+msgid "Declaration information"
+msgstr "Informații declarație"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.generate_ec_sales_report_wizard_form
+msgid "Discard"
+msgstr "Renunță"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_account_chart_template__display_name
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_account_return__display_name
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_ec_sales_report_handler__display_name
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.generate_ec_sales_report_wizard_form
+msgid "Download XML (D390)"
+msgstr "Descarcă XML (D390)"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid ""
+"Download the latest official PDF software for 'Declarația 390' from the"
+msgstr ""
+"Descărcați cea mai recentă aplicație PDF oficială pentru „Declarația 390” de "
+"pe"
+
+#. module: l10n_ro_reports_d390
+#: model:account.return.type,name:l10n_ro_reports_d390.ro_ec_sales_list_return_type
+msgid "EC Sales List"
+msgstr "Listă Vânzări EC"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_account_return__l10n_ro_fax
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_fax
+msgid "Fax"
+msgstr "Fax"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,help:l10n_ro_reports_d390.field_account_return__l10n_ro_fax
+msgid "Fax number of the organization."
+msgstr "Numărul de fax al organizației."
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_fiscal_address
+msgid "Fiscal Domicile Address"
+msgstr "Adresa domiciliului fiscal"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid ""
+"Following declaration information are missing for generating the D390 XML file:\n"
+"Name, Surname, Job Role."
+msgstr ""
+"Următoarele informații despre declarație lipsesc pentru generarea fișierului "
+"XML D390:\n"
+"Nume, Prenume, Funcție."
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "Goods"
+msgstr "Bunuri"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "Goods Acquisition"
+msgstr "Achiziții de bunuri"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_account_chart_template__id
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_account_return__id
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_ec_sales_report_handler__id
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__id
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__instructions
+msgid "Instructions"
+msgstr "Instrucțiuni"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,help:l10n_ro_reports_d390.field_account_return__l10n_ro_d390_corrective_declaration
+#: model:ir.model.fields,help:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_d390_corrective_declaration
+msgid "Is this return corrected/rectified?"
+msgstr "Este această declarație corectată/rectificată?"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_declarant_role
+msgid "Job Role"
+msgstr "Funcție"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Ultima actualizare făcută de"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualizare pe"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid "Log in to"
+msgstr "Autentificare"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_declarant_name
+msgid "Name"
+msgstr "Nume"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "No VAT number associated with %s."
+msgstr "Niciun cod de TVA asociat cu %s."
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_return.py:0
+msgid "No operations to report in the current period."
+msgstr "Nu există operații de raportat în perioada curentă."
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "No vat number defined for %s."
+msgstr "Niciun cod de TVA definit pentru %s."
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid ""
+"Open the official PDF and use the 'Import XML' function to load the file you"
+" downloaded from Odoo."
+msgstr ""
+"Deschideți PDF-ul oficial și utilizați funcția „Import XML” pentru a încărca "
+"fișierul descărcat din Odoo."
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_ec_sales_list_submission_wizard__return_id
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__return_id
+msgid "Return"
+msgstr "Retur"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.module.module,shortdesc:base.module_l10n_ro_reports_d390
+msgid "Romania - EC Sales List D390 Report"
+msgstr "România - Raport D390 declarație recapitulativă"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model,name:l10n_ro_reports_d390.model_l10n_ro_reports_d390_ec_sales_list_submission_wizard
+msgid "Romanian EC Sales List Submission Wizard"
+msgstr "Asistent transmitere declarație recapitulativă România"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model,name:l10n_ro_reports_d390.model_l10n_ro_ec_sales_report_handler
+msgid "Romanian EC Sales Report Custom Handler"
+msgstr "Handler personalizat raport declarație recapitulativă România"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model,name:l10n_ro_reports_d390.model_l10n_ro_reports_d390_generate_ec_sales_report_wizard
+msgid "Romanian EC Sales Report Generation Wizard"
+msgstr "Asistent generare raport declarație recapitulativă România"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "Services"
+msgstr "Servicii"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "Services Acquisition"
+msgstr "Achiziții de servicii"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid "Spațiul Privat Virtual (SPV)"
+msgstr "Spațiul Privat Virtual (SPV)"
+
+#. module: l10n_ro_reports_d390
+#: model:ir.model.fields,field_description:l10n_ro_reports_d390.field_l10n_ro_reports_d390_generate_ec_sales_report_wizard__l10n_ro_declarant_surname
+msgid "Surname"
+msgstr "Nume de familie"
+
+#. module: l10n_ro_reports_d390
+#. odoo-python
+#: code:addons/l10n_ro_reports_d390/models/account_sales_report.py:0
+msgid "Triangular"
+msgstr "Triunghiular"
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid "Validate the data and generate the final declaration file (XML)."
+msgstr "Validați datele și generați fișierul final al declarației (XML)."
+
+#. module: l10n_ro_reports_d390
+#: model_terms:ir.ui.view,arch_db:l10n_ro_reports_d390.ec_sales_list_submission_wizard_form
+msgid "and upload the file using your qualified digital signature."
+msgstr "și încărcați fișierul folosind semnătura electronică calificată."

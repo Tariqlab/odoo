@@ -1,0 +1,216 @@
+{
+    "dmfa_1": {
+        "DmfAOriginal": {
+            "@{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "___ignore___",
+            "Form": {
+                "AttestationStatus": "0",
+                "EmployerDeclaration": {
+                    "CompanyID": "0123456749",
+                    "CompanyVehicle": {
+                        "CompanyVehicleSequenceNbr": "1",
+                        "LicensePlate": "TEST"
+                    },
+                    "ContributionUnrelatedToNP": [
+                        {
+                            "UnrelatedAmount": "00000009966",
+                            "UnrelatedEmployerClass": "010",
+                            "UnrelatedWorkerCode": "862"
+                        },
+                        {
+                            "UnrelatedAmount": "00000038856",
+                            "UnrelatedCalculationBasis": "00000297292",
+                            "UnrelatedEmployerClass": "010",
+                            "UnrelatedWorkerCode": "870"
+                        }
+                    ],
+                    "NOSSRegistrationNbr": "125482497",
+                    "NaturalPerson": {
+                        "INSS": "91111111192",
+                        "NaturalPersonSequenceNbr": "1",
+                        "NaturalPersonUserReference": "___ignore___",
+                        "WorkerRecord": {
+                            "Border": "0",
+                            "EmployerClass": "010",
+                            "NOSSQuarterEndingDate": "2025-03-31",
+                            "NOSSQuarterStartingDate": "2025-01-01",
+                            "Occupation": [
+                                {
+                                    "ContractType": "0",
+                                    "JointCommissionNbr": "200",
+                                    "LocalUnitID": "8888888176",
+                                    "MeanWorkingHours": "3800",
+                                    "OccupationEndingDate": "2025-02-10",
+                                    "OccupationInformations": {
+                                        "ServiceExemptionNotion": "0"
+                                    },
+                                    "OccupationSequenceNbr": "1",
+                                    "OccupationStartingDate": "2018-12-31",
+                                    "OccupationUserReference": "___ignore___",
+                                    "RefMeanWorkingHours": "3800",
+                                    "Remun": [
+                                        {
+                                            "RemunAmount": "00000584299",
+                                            "RemunCode": "001",
+                                            "RemunSequenceNbr": "1"
+                                        },
+                                        {
+                                            "BonusPaymentFrequency": "12",
+                                            "RemunAmount": "00000026389",
+                                            "RemunCode": "002",
+                                            "RemunSequenceNbr": "2"
+                                        },
+                                        {
+                                            "RemunAmount": "00000046840",
+                                            "RemunCode": "007",
+                                            "RemunSequenceNbr": "3"
+                                        },
+                                        {
+                                            "RemunAmount": "00000021513",
+                                            "RemunCode": "010",
+                                            "RemunSequenceNbr": "4"
+                                        }
+                                    ],
+                                    "Retired": "0",
+                                    "Service": {
+                                        "ServiceCode": "001",
+                                        "ServiceNbrDays": "02900",
+                                        "ServiceNbrHours": "22040",
+                                        "ServiceSequenceNbr": "1"
+                                    },
+                                    "WorkingDaysSystem": "500"
+                                },
+                                {
+                                    "ContractType": "0",
+                                    "JointCommissionNbr": "200",
+                                    "LocalUnitID": "8888888176",
+                                    "MeanWorkingHours": "3800",
+                                    "OccupationEndingDate": "2025-03-31",
+                                    "OccupationInformations": {
+                                        "ServiceExemptionNotion": "0"
+                                    },
+                                    "OccupationSequenceNbr": "90",
+                                    "OccupationStartingDate": "2025-02-11",
+                                    "OccupationUserReference": "___ignore___",
+                                    "RefMeanWorkingHours": "3800",
+                                    "Remun": {
+                                        "RemunAmount": "00000649460",
+                                        "RemunCode": "003",
+                                        "RemunSequenceNbr": "99"
+                                    },
+                                    "Retired": "0",
+                                    "Service": {
+                                        "ServiceCode": "001",
+                                        "ServiceNbrDays": "03500",
+                                        "ServiceNbrHours": "26600",
+                                        "ServiceSequenceNbr": "99"
+                                    },
+                                    "WorkingDaysSystem": "500"
+                                },
+                                {
+                                    "ContractType": "0",
+                                    "JointCommissionNbr": "200",
+                                    "LocalUnitID": "8888888176",
+                                    "MeanWorkingHours": "3800",
+                                    "OccupationEndingDate": "2025-07-06",
+                                    "OccupationInformations": {
+                                        "ServiceExemptionNotion": "0"
+                                    },
+                                    "OccupationSequenceNbr": "91",
+                                    "OccupationStartingDate": "2025-04-01",
+                                    "OccupationUserReference": "___ignore___",
+                                    "RefMeanWorkingHours": "3800",
+                                    "Remun": {
+                                        "RemunAmount": "00001280364",
+                                        "RemunCode": "003",
+                                        "RemunSequenceNbr": "99"
+                                    },
+                                    "Retired": "0",
+                                    "Service": {
+                                        "ServiceCode": "001",
+                                        "ServiceNbrDays": "06900",
+                                        "ServiceNbrHours": "52440",
+                                        "ServiceSequenceNbr": "99"
+                                    },
+                                    "WorkingDaysSystem": "500"
+                                }
+                            ],
+                            "WorkerCode": "495",
+                            "WorkerContribution": [
+                                {
+                                    "ContributionAmount": "00000000259",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "256"
+                                },
+                                {
+                                    "ContributionAmount": "00000043726",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "855"
+                                },
+                                {
+                                    "ContributionAmount": "00000000517",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "255"
+                                },
+                                {
+                                    "ContributionAmount": "00000985005",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "495"
+                                },
+                                {
+                                    "ContributionAmount": "00000010091",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "5",
+                                    "ContributionWorkerCode": "809"
+                                },
+                                {
+                                    "ContributionAmount": "00000002587",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "810"
+                                },
+                                {
+                                    "ContributionAmount": "00000005951",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "831"
+                                },
+                                {
+                                    "ContributionAmount": "00000026079",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "856"
+                                },
+                                {
+                                    "ContributionAmount": "00000002587",
+                                    "ContributionCalculationBasis": "00002587352",
+                                    "ContributionType": "0",
+                                    "ContributionWorkerCode": "859"
+                                }
+                            ],
+                            "WorkerDeduction": {
+                                "DeductionAmount": "00000003602",
+                                "DeductionCode": "0001"
+                            }
+                        }
+                    },
+                    "NetOwedAmount": "00001122022",
+                    "Quarter": "20251",
+                    "System5": "0",
+                    "Trusteeship": "0"
+                },
+                "FormCreationDate": "2025-04-11",
+                "FormCreationHour": "10:00:00.000",
+                "Identification": "DMFA",
+                "Reference": {
+                    "ReferenceNbr": "TESTDMFA",
+                    "ReferenceOrigin": "1",
+                    "ReferenceType": "1"
+                },
+                "TypeForm": "SU"
+            }
+        }
+    }
+}
